@@ -160,3 +160,51 @@ class TestDocsRunner:
 
         import deploynator._docs as mod
         assert "shell=True" not in inspect.getsource(mod)
+
+
+def _formal_toml(enabled, command="", timeout=30):
+    from deploynator._toml import TomlConfig
+    return TomlConfig(
+        project_name="t",
+        test_commands=["true"],
+        formal_enabled=enabled,
+        formal_command=command,
+        formal_timeout_s=timeout,
+    )
+
+
+class TestFormalRunner:
+    def test_disabled_by_default_is_a_pass(self):
+        from deploynator._config import Config
+        from deploynator._runner import FormalRunner
+        r = FormalRunner(Config.create())
+        with tempfile.TemporaryDirectory() as tmp:
+            ok, out = r.run(tmp, _formal_toml(False))
+            assert ok is True
+            assert "not enabled" in out
+
+    def test_enabled_passing_command(self):
+        from deploynator._config import Config
+        from deploynator._runner import FormalRunner
+        r = FormalRunner(Config.create())
+        with tempfile.TemporaryDirectory() as tmp:
+            ok, _out = r.run(tmp, _formal_toml(True, "true"))
+            assert ok is True
+
+    def test_enabled_failing_command_blocks(self):
+        from deploynator._config import Config
+        from deploynator._runner import FormalRunner
+        r = FormalRunner(Config.create())
+        with tempfile.TemporaryDirectory() as tmp:
+            ok, out = r.run(tmp, _formal_toml(True, "false"))
+            assert ok is False
+            assert "Formal verification failed" in out
+
+    def test_missing_command_fails(self):
+        from deploynator._config import Config
+        from deploynator._runner import FormalRunner
+        r = FormalRunner(Config.create())
+        with tempfile.TemporaryDirectory() as tmp:
+            ok, out = r.run(tmp, _formal_toml(True, "definitely-not-a-command-xyz"))
+            assert ok is False
+            assert "not found" in out

@@ -26,6 +26,13 @@ class TestCliMode:
         assert args.no_test is True
         assert args.dry_run is True
 
+    def test_release_no_formal_flag(self):
+        from deploynator.__main__ import build_parser
+        args = build_parser().parse_args(
+            ["release", "--type", "feat", "--project", "X", "--no-formal"]
+        )
+        assert args.no_formal is True
+
     def test_serve_command_exists(self):
         from deploynator.__main__ import build_parser
         args = build_parser().parse_args(["serve", "/tmp"])

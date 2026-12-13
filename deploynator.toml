@@ -10,6 +10,13 @@ commands = ["python -m pytest tests/ -q"]
 timeout_s = 300
 allow_no_tests = false
 
+[formal]
+# Pruebas formales: apagadas. Encender con enabled = true y un command
+# (por ejemplo "canything formal ." en un proyecto con port C).
+enabled = false
+command = ""
+timeout_s = 600
+
 [docs]
 auto = true
 command = "python -m readmenator . --rebuild"

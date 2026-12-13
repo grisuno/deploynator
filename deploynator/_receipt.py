@@ -517,6 +517,7 @@ def build_plan(
     run_pypi: bool = True,
     run_deb: bool = True,
     version: str = "",
+    run_formal: bool = True,
 ) -> tuple[list[EdgeRecord], list[CommandRecord]]:
     """Feasible set from effective config + CLI flags + interface contract.
 
@@ -535,6 +536,14 @@ def build_plan(
             if parts:
                 commands.append(CommandRecord(command=parts, exit_code=None, success=None,
                                               stage="tests", kind=KIND_CANDIDATE))
+
+    if run_formal and toml.formal_enabled:
+        edges.append(EdgeRecord(deploy_caller, "FormalRunner.run", KIND_CANDIDATE,
+                                "toml:formal.enabled", 0.9, "config:deploynator.toml"))
+        formal_cmd = (toml.formal_command or "canything formal .").split()
+        if formal_cmd:
+            commands.append(CommandRecord(command=formal_cmd, exit_code=None, success=None,
+                                          stage="formal", kind=KIND_CANDIDATE))
 
     if run_docs and toml.docs_command:
         edges.append(EdgeRecord(deploy_caller, "DocsRunner.run", KIND_CANDIDATE,

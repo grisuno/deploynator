@@ -216,3 +216,34 @@ class TestMultiTargetAndPyPIInference:
             with open(os.path.join(tmp, "setup.py"), "w") as f:
                 f.write("from setuptools import setup\nsetup(name='x')\n")
             assert looks_like_packaging_project(tmp) is True
+
+
+    def test_formal_section_is_off_by_default(self):
+        from deploynator._toml import load_toml_config
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = load_toml_config(tmp)
+            assert cfg.formal_enabled is False
+            assert cfg.formal_command == ""
+            assert cfg.formal_timeout_s == 600
+
+    def test_formal_section_parsed(self):
+        from deploynator._toml import load_toml_config
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "deploynator.toml"), "w") as f:
+                f.write(
+                    '[tests]\ncommands = ["pytest -q"]\n\n'
+                    '[formal]\nenabled = true\n'
+                    'command = "canything formal ."\ntimeout_s = 1200\n'
+                )
+            cfg = load_toml_config(tmp)
+            assert cfg.formal_enabled is True
+            assert cfg.formal_command == "canything formal ."
+            assert cfg.formal_timeout_s == 1200
+
+    def test_formal_timeout_clamped(self):
+        from deploynator._toml import load_toml_config
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "deploynator.toml"), "w") as f:
+                f.write('[formal]\nenabled = true\ntimeout_s = 999999\n')
+            cfg = load_toml_config(tmp)
+            assert cfg.formal_timeout_s == 3600

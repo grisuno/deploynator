@@ -18,6 +18,16 @@ timeout_s = 300
 # Si true y commands=[] → pasa sin tests. Si false y sin tests/ → falla.
 allow_no_tests = false
 
+[formal]
+# Pruebas formales opcionales (Lean 4, testme, canything...).
+# Apagadas por defecto: no todos los proyectos quieren pruebas formales.
+# enabled = true corre `command` despues de los tests; si falla, el release
+# se bloquea. `--no-formal` las apaga en una corrida sin tocar el toml.
+# Si command queda vacío se usa "canything formal .".
+enabled = false
+command = ""
+timeout_s = 600
+
 [docs]
 # Docs auto con herramienta hermana readmenator (igual que `readmenator . --rebuild`).
 auto = true

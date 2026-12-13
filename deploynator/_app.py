@@ -149,6 +149,14 @@ commands = ["python -m pytest tests/ -q"]
 timeout_s = 300
 allow_no_tests = false
 
+[formal]
+# Pruebas formales (opcionales, apagadas por defecto).
+# enabled = true corre `command` despues de los tests; si falla, el
+# release se bloquea. --no-formal lo apaga en una corrida.
+enabled = false
+command = "canything formal ."
+timeout_s = 600
+
 [docs]
 auto = true
 command = "python -m readmenator . --rebuild"
@@ -390,6 +398,7 @@ version:
         no_docs: bool = False,
         no_pypi: bool = False,
         no_deb: bool = False,
+        no_formal: bool = False,
         verbose: bool = False,
         receipt_path: str | None = None,
         trace: bool = False,
@@ -505,6 +514,7 @@ version:
                 force_bump=bump or None,
                 run_pypi=not no_pypi,
                 run_deb=not no_deb,
+                run_formal=not no_formal,
                 verbose=verbose,
                 receipt_path=receipt_path,
                 trace=trace,
@@ -665,6 +675,7 @@ version:
         no_docs = input("Skip docs? (--no-docs) (y/N): ").strip().lower() == "y"
         no_pypi = input("Skip PyPI? (--no-pypi) (y/N): ").strip().lower() == "y"
         no_deb = input("Skip .deb? (--no-deb) (y/N): ").strip().lower() == "y"
+        no_formal = input("Skip formal verification? (--no-formal) (y/N): ").strip().lower() == "y"
         all_proj = input("Deploy all projects? (y/N): ").strip().lower() == "y"
 
         results = self.release(
@@ -680,6 +691,7 @@ version:
             no_docs=no_docs,
             no_pypi=no_pypi,
             no_deb=no_deb,
+            no_formal=no_formal,
         )
 
         for r in results:

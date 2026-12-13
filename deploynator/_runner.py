@@ -49,3 +49,49 @@ class TestRunner:
             if result.returncode != 0:
                 return False, f"Tests failed: {cmd_str}\n{combined}".strip()
         return True, "\n".join(outputs)
+
+
+DEFAULT_FORMAL_COMMAND = "canything formal ."
+
+
+class FormalRunner:
+    """Runs the project's formal verification when [formal] enabled = true.
+
+    Off by default: formal proofs are opt-in per project. The command is
+    whatever the project's proof tool takes (`canything formal .`, a testme
+    script, a Lean build); its failure blocks the release, like a test.
+    """
+
+    def __init__(self, config: Config) -> None:
+        self._config = config
+
+    def run(self, project_path: str, toml: TomlConfig) -> tuple[bool, str]:
+        if not toml.formal_enabled:
+            return True, "Formal verification not enabled ([formal] enabled = false)"
+        command = (toml.formal_command or DEFAULT_FORMAL_COMMAND).strip()
+        if not command:
+            return False, "Invalid formal command: empty string"
+        try:
+            argv = shlex.split(command)
+        except ValueError as exc:
+            return False, f"Invalid formal command {command!r}: {exc}"
+        if not argv:
+            return False, f"Invalid formal command: {command!r}"
+        try:
+            result = subprocess.run(
+                argv,
+                cwd=project_path,
+                capture_output=True,
+                text=True,
+                check=False,
+                shell=False,
+                timeout=toml.formal_timeout_s,
+            )
+        except FileNotFoundError as exc:
+            return False, f"Formal command not found {argv[0]!r}: {exc}"
+        except subprocess.TimeoutExpired:
+            return False, f"Formal check timed out after {toml.formal_timeout_s}s: {command}"
+        combined = (result.stdout or "") + (result.stderr or "")
+        if result.returncode != 0:
+            return False, f"Formal verification failed: {command}\n{combined}".strip()
+        return True, f"$ {command}\n{combined}"

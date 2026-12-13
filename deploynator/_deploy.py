@@ -30,7 +30,7 @@ from deploynator._receipt import (
     build_receipt_from_result,
     default_receipt_path,
 )
-from deploynator._runner import TestRunner
+from deploynator._runner import FormalRunner, TestRunner
 from deploynator._semver import SemverManager
 from deploynator._toml import load_toml_config
 
@@ -88,6 +88,7 @@ class DeployOrchestrator:
         self._changelog = ChangelogGenerator(config)
         self._discovery = ProjectDiscovery(config)
         self._tests = TestRunner(config)
+        self._formal = FormalRunner(config)
         self._docs = DocsRunner(config)
         self._pypi = PyPIRunner(config)
         self._deb = DebRunner(config)
@@ -124,6 +125,7 @@ class DeployOrchestrator:
         force_bump: str | None = None,
         run_pypi: bool = True,
         run_deb: bool = True,
+        run_formal: bool = True,
         verbose: bool = False,
         receipt_path: str | None = None,
         trace: bool = False,
@@ -139,6 +141,7 @@ class DeployOrchestrator:
                 "no_docs": not run_docs,
                 "no_pypi": not run_pypi,
                 "no_deb": not run_deb,
+                "no_formal": not run_formal,
                 "platforms": [p.label() for p in (platforms_override or [])],
                 "verbose": verbose,
             },
@@ -151,7 +154,7 @@ class DeployOrchestrator:
                 result = self._deploy_impl(
                     project, commit_type, subject, scope, body, dry_run,
                     platforms_override, run_tests, run_docs, force_bump,
-                    run_pypi, run_deb, verbose,
+                    run_pypi, run_deb, run_formal, verbose,
                 )
         except Exception as exc:  # noqa: BLE001 -- contract boundary: receipt on crash
             error = f"{type(exc).__name__}: {exc}"
@@ -191,6 +194,7 @@ class DeployOrchestrator:
         force_bump: str | None = None,
         run_pypi: bool = True,
         run_deb: bool = True,
+        run_formal: bool = True,
         verbose: bool = False,
     ) -> DeployResult:
         collector = getattr(self, "_collector", None)
@@ -224,6 +228,9 @@ class DeployOrchestrator:
             print(f"[DRY-RUN] Would commit: {commit_type.value}{_scope}: {subject}")
             if run_tests:
                 print(f"[DRY-RUN] Would run tests: {toml_cfg.test_commands}")
+            if run_formal and toml_cfg.formal_enabled:
+                print(f"[DRY-RUN] Would run formal: "
+                      f"{toml_cfg.formal_command or 'canything formal .'}")
             if run_docs:
                 print(f"[DRY-RUN] Would run docs: {toml_cfg.docs_command}")
 
@@ -245,7 +252,7 @@ class DeployOrchestrator:
                 plan_edges, plan_commands = build_plan(
                     self._config, project, toml_cfg, platforms_override,
                     run_tests, run_docs, run_pypi, run_deb,
-                    version=str(new_version),
+                    version=str(new_version), run_formal=run_formal,
                 )
                 collector.add_edges(plan_edges)
                 collector.add_commands(plan_commands)
@@ -263,6 +270,20 @@ class DeployOrchestrator:
                     )
             collector.observe_edge("DeployOrchestrator.deploy", "TestRunner.run", "step:tests")
             print(f"[+] tests passed for {project.name}")
+
+        if run_formal and toml_cfg.formal_enabled and not dry_run:
+            with collector.stage("formal", caller="FormalRunner.run") as formal_stage:
+                ok, output = self._formal.run(repo_path, toml_cfg)
+                if not ok:
+                    formal_stage.fail(f"Formal verification failed: {output[:2000]}")
+                    return DeployResult(
+                        project=project.name,
+                        version=str(new_version),
+                        success=False,
+                        error=f"Formal verification failed: {output[:2000]}",
+                    )
+            collector.observe_edge("DeployOrchestrator.deploy", "FormalRunner.run", "step:formal")
+            print(f"[+] formal verification passed for {project.name}")
 
         if run_docs and not dry_run:
             with collector.stage("docs", caller="DocsRunner.run") as docs_stage:

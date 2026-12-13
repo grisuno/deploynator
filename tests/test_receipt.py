@@ -291,6 +291,43 @@ class TestBuildPlan:
                               run_tests=False, run_docs=False, version="1.2.4")
         assert all(e.callee not in ("TestRunner.run", "DocsRunner.run") for e in edges)
 
+    def test_formal_edge_from_toml(self):
+        config = Config.create()
+        from deploynator._toml import TomlConfig
+
+        toml = replace(TomlConfig(project_name="p"), formal_enabled=True,
+                       formal_command="canything formal .")
+        edges, commands = build_plan(config, self._project({}), toml, version="1.2.4")
+        formal_edge = [e for e in edges if e.callee == "FormalRunner.run"]
+        assert len(formal_edge) == 1 and formal_edge[0].kind == KIND_CANDIDATE
+        assert any(c.command == ["canything", "formal", "."] and c.stage == "formal"
+                   for c in commands)
+
+    def test_formal_default_command(self):
+        config = Config.create()
+        from deploynator._toml import TomlConfig
+
+        toml = replace(TomlConfig(project_name="p"), formal_enabled=True,
+                       formal_command="")
+        _, commands = build_plan(config, self._project({}), toml, version="1.2.4")
+        assert any(c.command == ["canything", "formal", "."] and c.stage == "formal"
+                   for c in commands)
+
+    def test_formal_disabled_or_skipped_drops_edges(self):
+        config = Config.create()
+        from deploynator._toml import TomlConfig
+
+        enabled = replace(TomlConfig(project_name="p"), formal_enabled=True)
+        edges, commands = build_plan(config, self._project({}), enabled,
+                                     run_formal=False, version="1.2.4")
+        assert all(e.callee != "FormalRunner.run" for e in edges)
+        assert all(c.stage != "formal" for c in commands)
+
+        edges, commands = build_plan(config, self._project({}),
+                                     TomlConfig(project_name="p"), version="1.2.4")
+        assert all(e.callee != "FormalRunner.run" for e in edges)
+        assert all(c.stage != "formal" for c in commands)
+
 
 class _DeployFixture:
     def __init__(self, base: str) -> None:

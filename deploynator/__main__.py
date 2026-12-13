@@ -58,6 +58,8 @@ def build_parser() -> argparse.ArgumentParser:
                            help="Skip readmenator docs regeneration")
     release_p.add_argument("--no-pypi", dest="no_pypi", action="store_true",
                            help="Skip PyPI build+upload")
+    release_p.add_argument("--no-formal", dest="no_formal", action="store_true",
+                           help="Skip [formal] verification even when enabled in deploynator.toml")
     release_p.add_argument("--no-deb", dest="no_deb", action="store_true",
                            help="Skip .deb build+upload (C/Makefile projects)")
     release_p.add_argument("--platforms", type=str, nargs="*",
@@ -222,6 +224,7 @@ def main(argv: list[str] | None = None) -> None:
             no_docs=getattr(args, "no_docs", False),
             no_pypi=getattr(args, "no_pypi", False),
             no_deb=getattr(args, "no_deb", False),
+            no_formal=getattr(args, "no_formal", False),
             verbose=getattr(args, "verbose", False),
             receipt_path=getattr(args, "receipt", None),
             trace=getattr(args, "trace", False),

@@ -180,6 +180,9 @@ class TomlConfig:
     test_commands: list[str] = None  # type: ignore[assignment]
     test_timeout_s: int = 300
     allow_no_tests: bool = False
+    formal_enabled: bool = False
+    formal_command: str = ""
+    formal_timeout_s: int = 600
     docs_auto: bool = True
     docs_command: str = DEFAULT_DOCS_COMMAND
     docs_timeout_s: int = 300
@@ -201,6 +204,7 @@ class TomlConfig:
         if self.test_commands is None:
             object.__setattr__(self, "test_commands", list(DEFAULT_TEST_COMMANDS))
         object.__setattr__(self, "test_timeout_s", _clamp_timeout(self.test_timeout_s))
+        object.__setattr__(self, "formal_timeout_s", _clamp_timeout(self.formal_timeout_s))
         object.__setattr__(self, "docs_timeout_s", _clamp_timeout(self.docs_timeout_s))
         object.__setattr__(self, "pypi_timeout_s", _clamp_timeout(self.pypi_timeout_s))
         object.__setattr__(self, "deb_timeout_s", _clamp_timeout(self.deb_timeout_s))
@@ -239,6 +243,7 @@ def load_toml_config(project_path: str) -> TomlConfig:
 
     project_raw = data.get("project", {}) or {}
     tests_raw = data.get("tests", {}) or {}
+    formal_raw = data.get("formal", {}) or {}
     docs_raw = data.get("docs", {}) or {}
     deploy_raw = data.get("deploy", {}) or {}
     pypi_raw = data.get("pypi", {}) or {}
@@ -249,6 +254,8 @@ def load_toml_config(project_path: str) -> TomlConfig:
     if not isinstance(docs_raw, dict) or not isinstance(deploy_raw, dict):
         raise TypeError(f"Invalid {TOML_FILENAME}: bad sections")
     if not isinstance(pypi_raw, dict) or not isinstance(deb_raw, dict):
+        raise TypeError(f"Invalid {TOML_FILENAME}: bad sections")
+    if not isinstance(formal_raw, dict):
         raise TypeError(f"Invalid {TOML_FILENAME}: bad sections")
 
     _sentinel: list[str] = []  # type: ignore[assignment]
@@ -282,6 +289,9 @@ def load_toml_config(project_path: str) -> TomlConfig:
         test_commands=list(commands),
         test_timeout_s=_clamp_timeout(raw_timeout),
         allow_no_tests=bool(tests_raw.get("allow_no_tests", False)),
+        formal_enabled=bool(formal_raw.get("enabled", False)),
+        formal_command=str(formal_raw.get("command", "") or ""),
+        formal_timeout_s=_clamp_timeout(formal_raw.get("timeout_s", 600)),
         docs_auto=bool(docs_raw.get("auto", True)),
         docs_command=str(docs_raw.get("command", DEFAULT_DOCS_COMMAND)),
         docs_timeout_s=_clamp_timeout(docs_raw.get("timeout_s", 300)),
