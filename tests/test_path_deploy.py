@@ -1,4 +1,5 @@
 """Path-direct deploy + tag prefijos + version_file toml (ReadMenator real)."""
+import json
 import os
 import subprocess
 import tempfile
@@ -46,6 +47,39 @@ class TestTomlVersionFile:
             assert str(m.get_current_version(tmp, "pyproject.toml")) == "1.3.5"
             m.write_version_file(tmp, VersionInfo.parse("1.4.0"), "pyproject.toml")
             assert str(m.get_current_version(tmp, "pyproject.toml")) == "1.4.0"
+
+
+class TestTagCollision:
+    def test_collision_bumps_version_before_write(self):
+        from deploynator._config import Config
+        from deploynator._deploy import DeployOrchestrator
+        from deploynator._models import CommitType, ProjectConfig
+        with tempfile.TemporaryDirectory() as tmp:
+            origin = os.path.join(tmp, "origin.git")
+            work = os.path.join(tmp, "work")
+            subprocess.run(["git", "init", "--bare", "-q", origin], check=True)
+            subprocess.run(["git", "init", "-q", work], check=True)
+            subprocess.run(["git", "-C", work, "config", "user.email", "t@t.t"], check=True)
+            subprocess.run(["git", "-C", work, "config", "user.name", "t"], check=True)
+            with open(os.path.join(work, "version.json"), "w") as f:
+                json.dump({"version": "1.0.0"}, f)
+            with open(os.path.join(work, "deploynator.toml"), "w") as f:
+                f.write('[tests]\ncommands = ["true"]\n[docs]\nauto = false\n')
+            subprocess.run(["git", "-C", work, "add", "-A"], check=True)
+            subprocess.run(["git", "-C", work, "commit", "-qm", "chore: init"], check=True)
+            subprocess.run(["git", "-C", work, "tag", "1.0.0"], check=True)
+            subprocess.run(["git", "-C", work, "remote", "add", "origin", origin], check=True)
+            subprocess.run(["git", "-C", work, "branch", "-M", "main"], check=True)
+            orch = DeployOrchestrator(Config.create())
+            res = orch.deploy(
+                project=ProjectConfig(name="p", path=work),
+                commit_type=CommitType.DOCS, subject="docs",
+                dry_run=False, run_tests=True, run_docs=False,
+            )
+            assert res.success is True
+            assert res.version == "1.0.1"
+            with open(os.path.join(work, "version.json")) as f:
+                assert json.load(f)["version"] == "1.0.1"
 
 
 class TestPathDirectRelease:

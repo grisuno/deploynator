@@ -237,6 +237,10 @@ class DeployOrchestrator:
         current_version = self._semver.get_current_version(repo_path, project.version.file, project.version.pattern)
         strategy = force_bump or self._semver.determine_bump(commit_type)
         new_version = self._semver.calculate_next_version(current_version, strategy)
+        # Resolve tag collisions BEFORE writing the version file: the tag, the
+        # committed version and the PyPI upload must all carry the same number.
+        while self._git.tag_exists(repo_path, str(new_version)):
+            new_version = VersionInfo(new_version.major, new_version.minor, new_version.patch + 1)
 
         if collector is not None:
             collector.set_run_context(
@@ -385,9 +389,6 @@ class DeployOrchestrator:
                                    f"commit:{self._git.head_commit(repo_path)}")
 
             tag_name = str(new_version)
-            while self._git.tag_exists(repo_path, tag_name):
-                current_ver = VersionInfo.parse(tag_name)
-                tag_name = str(VersionInfo(current_ver.major, current_ver.minor, current_ver.patch + 1))
 
             with collector.stage("tag", caller="GitOperations.tag") as tag_stage:
                 if not self._git.tag(repo_path, tag_name, f"Version {tag_name}"):

@@ -28,6 +28,12 @@ Agent ──MCP tools──> deploynator-mcp ──> release headless (~200 toke
 
 MCP es la vía primaria en harnesses (claude code, codex, opencode). CLI es fallback.
 
+## Docs
+
+Referencia escrita a mano en `docs/`: `quickstart.md`, `commands.md`,
+`configuration.md`, `release-flow.md`, `development.md`. Si algo no está ahí,
+la fuente es `deploynator/` (ver `readmenator-agent/INDEX.md`).
+
 ## Uso
 
 ```
