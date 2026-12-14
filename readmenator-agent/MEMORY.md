@@ -2,12 +2,12 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 40 files at commit `e63143b99ea4`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
+Generated from 40 files at commit `c5cd6390452b`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: Token-free, offline, multi-platform deployer for GitHub, GitLab, and Bitbucket. (`README.md:3`)
-- Domain vocabulary (term, files): `deploynator` (25), `run` (16), `deploy` (15), `release` (14), `project` (14), `git` (13), `config` (10), `tag` (9), `default` (9), `current` (9), `toml` (8), `commit` (8), `path` (8), `failure` (8), `repo` (8)
+- Domain vocabulary (term, files): `deploynator` (25), `run` (16), `release` (15), `deploy` (15), `project` (15), `git` (13), `default` (12), `config` (10), `tag` (9), `failure` (9), `current` (9), `toml` (8), `commit` (8), `build` (8), `path` (8)
 - Subsystem `deploynator: _toml`: 10 files, core `deploynator/_toml.py`: list_make_targets: Lee el Makefile y devuelve sus targets sin ejecutar nada.
 - Subsystem `deploynator: _mcp_server`: 7 files, core `deploynator/_mcp_server.py`: MCP (Model Context Protocol) stdio server for deploynator.
 - Subsystem `deploynator: _receipt`: 7 files, core `deploynator/_receipt.py`: Receipt contract: operational trace of a deploynator release.
@@ -68,7 +68,7 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- py: 38 files, 580 symbols; docstrings on 8% of symbols; functions snake_case (100%); types PascalCase (100%); median file 158 lines, max 849.
+- py: 38 files, 598 symbols; docstrings on 8% of symbols; functions snake_case (100%); types PascalCase (100%); median file 158 lines, max 871.
 - sh: 2 files, 1 symbols; docstrings on 100% of symbols; functions snake_case (100%); median file 44 lines, max 44.
 - Tests: 19 files under tests; follow the existing naming (e.g. `bdd_test_deploy.py`).
 
@@ -90,12 +90,12 @@ Measured baseline:
 ## 6. Risks to respect
 
 - God nodes (changes ripple widely): `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_models.py`, `deploynator/_toml.py`, `deploynator/_app.py`
-- Hotspots (complex and central): `tests/test_pypi.py`, `tests/test_deb.py`, `deploynator/_config.py`, `tests/test_runner.py`, `deploynator/_app.py`
+- Hotspots (complex and central): `tests/test_pypi.py`, `tests/test_runner.py`, `tests/test_deb.py`, `deploynator/_config.py`, `tests/test_toml.py`
 - Full blast radius: `readmenator-agent/GOTCHAS.md`; findings: `readmenator-agent/SECURITY.md`.
 
 ## 7. Session log (preserved across rebuilds)
 
-Append with `readmenator . remember "<note>" --kind <kind>` (kinds: business, decision, rule, workflow, style, deliverable, gotcha, todo, note) or the MCP tool `readmenator.remember`. Record business rules, decisions and their reasons, workflow changes, and anything the next session must not rediscover.
+Append with `readmenator . remember "<note>" --kind <kind> --sem "synonym, synonym"` (kinds: business, decision, rule, workflow, style, deliverable, gotcha, todo, note) or the MCP tool `readmenator.remember`. Record business rules, decisions and their reasons, workflow changes, and anything the next session must not rediscover. `--sem` seeds 3-5 synonyms at write time so `readmenator . recall` finds the note without embeddings.
 
 <!-- readmenator:memory:notes:begin -->
 - 2026-10-21 [decision] Added _receipt.py contract: release receipts (schema deploynator/receipt@v1) written on ALL deploy exits via ReceiptCollector + subprocess.run capture wrapper; --receipt [path] and --trace (feasible plan w/ candidate edges) flags added to release CLI/MCP. Evidence rule: observed=fact, candidate=feasible, predicted=model.

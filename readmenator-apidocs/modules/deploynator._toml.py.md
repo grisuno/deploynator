@@ -49,6 +49,9 @@ class TomlConfig
 | [`test_commands`](#tomlconfig-test_commands) | `list[str]` | `None` |  |
 | [`test_timeout_s`](#tomlconfig-test_timeout_s) | `int` | `300` |  |
 | [`allow_no_tests`](#tomlconfig-allow_no_tests) | `bool` | `False` |  |
+| [`formal_enabled`](#tomlconfig-formal_enabled) | `bool` | `False` |  |
+| [`formal_command`](#tomlconfig-formal_command) | `str` | `''` |  |
+| [`formal_timeout_s`](#tomlconfig-formal_timeout_s) | `int` | `600` |  |
 | [`docs_auto`](#tomlconfig-docs_auto) | `bool` | `True` |  |
 | [`docs_command`](#tomlconfig-docs_command) | `str` | `DEFAULT_DOCS_COMMAND` |  |
 | [`docs_timeout_s`](#tomlconfig-docs_timeout_s) | `int` | `300` |  |
@@ -165,7 +168,7 @@ Devuelve None si no hay nada detectable (caller usa pytest default).
 
 ### `load_toml_config`
 
-`function` | [deploynator/_toml.py:217](../../deploynator/_toml.py#L217)
+`function` | [deploynator/_toml.py:221](../../deploynator/_toml.py#L221)
 
 ```python
 def load_toml_config(project_path: str) -> TomlConfig

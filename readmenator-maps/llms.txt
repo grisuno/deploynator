@@ -1,13 +1,13 @@
 # deploynator
 
-> Static analysis knowledge base for deploynator: 5 communities, 40 files, 442 imports, 2 languages, 581 symbols.
+> Static analysis knowledge base for deploynator: 5 communities, 40 files, 462 imports, 2 languages, 599 symbols.
 
 Generated offline by readmenator (zero LLM tokens). Start with the wiki index for the big picture, then the agent INDEX for file lookup.
 
 ## Wiki
 
 - [readmenator-wiki/index.md](md/readmenator-wiki/index.md): The codebase centres on config.py, deploy.py, models.py. Architecturally it is 4 layers, dominant utility (19 files) across 6 import-based communities....
-- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: deploynator | 2026-10-21 | offline, deterministic
+- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: deploynator | 2026-12-14 | offline, deterministic
 - [readmenator-wiki/community_0_deploynator_toml.md](md/readmenator-wiki/community_0_deploynator_toml.md): Community 0 | 10 files | cohesion 0.37
 - [readmenator-wiki/community_1_deploynator_mcp_server.md](md/readmenator-wiki/community_1_deploynator_mcp_server.md): Community 1 | 7 files | cohesion 0.50
 - [readmenator-wiki/community_2_deploynator_receipt.md](md/readmenator-wiki/community_2_deploynator_receipt.md): Community 2 | 7 files | cohesion 0.26
@@ -19,7 +19,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 
 ## GraphRAG
 
-- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 702 | Relationships: 2069 | Communities: 6 | Themes: 2 | Text units: 597
+- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 720 | Relationships: 2125 | Communities: 6 | Themes: 2 | Text units: 616
 
 ## Agent Docs
 
@@ -31,7 +31,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 - [readmenator-agent/KB_deploynator.md](md/readmenator-agent/KB_deploynator.md): Depends on: deploynator/app.py
 - [readmenator-agent/KB_root.md](md/readmenator-agent/KB_root.md): Doc: example: use deploynator programmatically as a library.
 - [readmenator-agent/KB_tests.md](md/readmenator-agent/KB_tests.md): Doc: BDD-style tests for deploynator using behavior-driven patterns.
-- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 40 files at commit e63143b99ea4. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
+- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 40 files at commit c5cd6390452b. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
 - [readmenator-agent/SECURITY.md](md/readmenator-agent/SECURITY.md)
 - [readmenator-agent/SYMBOLS.md](md/readmenator-agent/SYMBOLS.md)
 - [readmenator-agent/SYMBOLS_p2.md](md/readmenator-agent/SYMBOLS_p2.md)
@@ -43,6 +43,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 
 ## Project Docs
 
+- [CONTRIBUTING.md](md/CONTRIBUTING.md): First off, thanks for taking the time to contribute! ❤️
 - [KNOWLEDGE_BASE.md](md/KNOWLEDGE_BASE.md): Start here: Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer readmenator-agent/INDEX.md +...
 - [README.md](md/README.md): Token-free, offline, multi-platform deployer for GitHub, GitLab, and Bitbucket.
 - [SECURITY.md](md/SECURITY.md): Use this section to tell people about which versions of your project are

@@ -1,6 +1,6 @@
 # Documentation Coverage
 
-Overall: **12.5%** (30 of 240 public modules, types, and callables). Data members are excluded from the ratio.
+Overall: **12.8%** (31 of 243 public modules, types, and callables). Data members are excluded from the ratio.
 
 [Back to index](index.md)
 
@@ -8,12 +8,12 @@ Overall: **12.5%** (30 of 240 public modules, types, and callables). Data member
 
 | Kind | Documented | Total | Coverage |
 |---|---|---|---|
-| class | 3 | 34 | 8.8% |
+| class | 4 | 35 | 11.4% |
 | classmethod | 0 | 12 | 0.0% |
-| constructor | 0 | 17 | 0.0% |
+| constructor | 0 | 18 | 0.0% |
 | enum | 0 | 2 | 0.0% |
 | function | 11 | 18 | 61.1% |
-| method | 12 | 130 | 9.2% |
+| method | 12 | 131 | 9.2% |
 | module | 4 | 21 | 19.0% |
 | property | 0 | 4 | 0.0% |
 | staticmethod | 0 | 2 | 0.0% |
@@ -29,7 +29,6 @@ Overall: **12.5%** (30 of 240 public modules, types, and callables). Data member
 | [`deploynator._deploy`](modules/deploynator._deploy.py.md) | 0 | 12 | 0.0% |
 | [`deploynator._docs`](modules/deploynator._docs.py.md) | 0 | 4 | 0.0% |
 | [`deploynator._models`](modules/deploynator._models.py.md) | 0 | 27 | 0.0% |
-| [`deploynator._runner`](modules/deploynator._runner.py.md) | 0 | 4 | 0.0% |
 | [`deploynator._semver`](modules/deploynator._semver.py.md) | 0 | 9 | 0.0% |
 | [`install.sh`](modules/install.sh.md) | 0 | 1 | 0.0% |
 | [`deploynator._git`](modules/deploynator._git.py.md) | 1 | 26 | 3.8% |
@@ -37,6 +36,7 @@ Overall: **12.5%** (30 of 240 public modules, types, and callables). Data member
 | [`deploynator._platforms`](modules/deploynator._platforms.py.md) | 2 | 36 | 5.6% |
 | [`deploynator._app`](modules/deploynator._app.py.md) | 1 | 16 | 6.2% |
 | [`deploynator._deb`](modules/deploynator._deb.py.md) | 1 | 8 | 12.5% |
+| [`deploynator._runner`](modules/deploynator._runner.py.md) | 1 | 7 | 14.3% |
 | [`deploynator._pypi`](modules/deploynator._pypi.py.md) | 2 | 9 | 22.2% |
 | [`deploynator._receipt`](modules/deploynator._receipt.py.md) | 13 | 33 | 39.4% |
 | [`app`](modules/app.py.md) | 1 | 2 | 50.0% |
@@ -48,29 +48,29 @@ Overall: **12.5%** (30 of 240 public modules, types, and callables). Data member
 
 DOC001 undocumented public item, DOC002 parameter not documented, DOC003 documented parameter missing from the signature (stale doc), DOC004 return value not documented, DOC005 raised exception not documented.
 
-DOC001: 207
+DOC001: 208
 
 - DOC001 `app.py:12` function main is not documented
 - DOC001 `deploynator/__init__.py:1` module deploynator/__init__.py is not documented
 - DOC001 `deploynator/__main__.py:1` module deploynator/__main__.py is not documented
 - DOC001 `deploynator/__main__.py:16` function build_parser is not documented
-- DOC001 `deploynator/__main__.py:151` function preprocess_argv is not documented
-- DOC001 `deploynator/__main__.py:185` function main is not documented
+- DOC001 `deploynator/__main__.py:153` function preprocess_argv is not documented
+- DOC001 `deploynator/__main__.py:187` function main is not documented
 - DOC001 `deploynator/_app.py:1` module deploynator/_app.py is not documented
 - DOC001 `deploynator/_app.py:18` class DeploynatorApp is not documented
 - DOC001 `deploynator/_app.py:19` constructor DeploynatorApp.__init__ is not documented
 - DOC001 `deploynator/_app.py:29` method DeploynatorApp.auth_login is not documented
 - DOC001 `deploynator/_app.py:43` method DeploynatorApp.auth_status is not documented
-- DOC001 `deploynator/_app.py:185` method DeploynatorApp.init_project is not documented
-- DOC001 `deploynator/_app.py:262` method DeploynatorApp.start_branch is not documented
-- DOC001 `deploynator/_app.py:318` method DeploynatorApp.commit is not documented
-- DOC001 `deploynator/_app.py:377` method DeploynatorApp.release is not documented
-- DOC001 `deploynator/_app.py:519` method DeploynatorApp.generate_docs is not documented
-- DOC001 `deploynator/_app.py:525` method DeploynatorApp.status is not documented
-- DOC001 `deploynator/_app.py:545` method DeploynatorApp.list_projects is not documented
-- DOC001 `deploynator/_app.py:550` method DeploynatorApp.generate_ci is not documented
-- DOC001 `deploynator/_app.py:566` method DeploynatorApp.install_deps is not documented
-- DOC001 `deploynator/_app.py:604` method DeploynatorApp.interactive_menu is not documented
+- DOC001 `deploynator/_app.py:193` method DeploynatorApp.init_project is not documented
+- DOC001 `deploynator/_app.py:270` method DeploynatorApp.start_branch is not documented
+- DOC001 `deploynator/_app.py:326` method DeploynatorApp.commit is not documented
+- DOC001 `deploynator/_app.py:385` method DeploynatorApp.release is not documented
+- DOC001 `deploynator/_app.py:529` method DeploynatorApp.generate_docs is not documented
+- DOC001 `deploynator/_app.py:535` method DeploynatorApp.status is not documented
+- DOC001 `deploynator/_app.py:555` method DeploynatorApp.list_projects is not documented
+- DOC001 `deploynator/_app.py:560` method DeploynatorApp.generate_ci is not documented
+- DOC001 `deploynator/_app.py:576` method DeploynatorApp.install_deps is not documented
+- DOC001 `deploynator/_app.py:614` method DeploynatorApp.interactive_menu is not documented
 - DOC001 `deploynator/_changelog.py:1` module deploynator/_changelog.py is not documented
 - DOC001 `deploynator/_changelog.py:11` class ChangelogGenerator is not documented
 - DOC001 `deploynator/_changelog.py:12` constructor ChangelogGenerator.__init__ is not documented
@@ -99,11 +99,11 @@ DOC001: 207
 - DOC001 `deploynator/_deploy.py:63` method ProjectDiscovery.find_by_name is not documented
 - DOC001 `deploynator/_deploy.py:83` class DeployOrchestrator is not documented
 - DOC001 `deploynator/_deploy.py:84` constructor DeployOrchestrator.__init__ is not documented
-- DOC001 `deploynator/_deploy.py:113` method DeployOrchestrator.deploy is not documented
-- DOC001 `deploynator/_deploy.py:715` method DeployOrchestrator.generate_workflows is not documented
-- DOC001 `deploynator/_deploy.py:782` method DeployOrchestrator.install_dependencies is not documented
-- DOC001 `deploynator/_deploy.py:792` method DeployOrchestrator.integrate_readmenator is not documented
-- DOC001 `deploynator/_deploy.py:828` method DeployOrchestrator.install_lazygit is not documented
+- DOC001 `deploynator/_deploy.py:114` method DeployOrchestrator.deploy is not documented
+- DOC001 `deploynator/_deploy.py:737` method DeployOrchestrator.generate_workflows is not documented
+- DOC001 `deploynator/_deploy.py:804` method DeployOrchestrator.install_dependencies is not documented
+- DOC001 `deploynator/_deploy.py:814` method DeployOrchestrator.integrate_readmenator is not documented
+- DOC001 `deploynator/_deploy.py:850` method DeployOrchestrator.install_lazygit is not documented
 - DOC001 `deploynator/_docs.py:1` module deploynator/_docs.py is not documented
 - DOC001 `deploynator/_docs.py:10` class DocsRunner is not documented
 - DOC001 `deploynator/_docs.py:11` constructor DocsRunner.__init__ is not documented
@@ -244,6 +244,7 @@ DOC001: 207
 - DOC001 `deploynator/_runner.py:11` class TestRunner is not documented
 - DOC001 `deploynator/_runner.py:12` constructor TestRunner.__init__ is not documented
 - DOC001 `deploynator/_runner.py:15` method TestRunner.run is not documented
+- DOC001 `deploynator/_runner.py:68` method FormalRunner.run is not documented
 - DOC001 `deploynator/_semver.py:1` module deploynator/_semver.py is not documented
 - DOC001 `deploynator/_semver.py:11` class SemverManager is not documented
 - DOC001 `deploynator/_semver.py:12` constructor SemverManager.__init__ is not documented
@@ -255,5 +256,5 @@ DOC001: 207
 - DOC001 `deploynator/_semver.py:117` staticmethod SemverManager.is_valid_version is not documented
 - DOC001 `deploynator/_toml.py:1` module deploynator/_toml.py is not documented
 - DOC001 `deploynator/_toml.py:177` class TomlConfig is not documented
-- DOC001 `deploynator/_toml.py:217` function load_toml_config is not documented
+- DOC001 `deploynator/_toml.py:221` function load_toml_config is not documented
 - DOC001 `install.sh:1` module install.sh is not documented

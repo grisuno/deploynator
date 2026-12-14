@@ -81,7 +81,7 @@ def build_parser() -> argparse.ArgumentParser
 
 ### `preprocess_argv`
 
-`function` | [deploynator/__main__.py:151](../../deploynator/__main__.py#L151)
+`function` | [deploynator/__main__.py:153](../../deploynator/__main__.py#L153)
 
 ```python
 def preprocess_argv(argv: list[str]) -> tuple[argparse.Namespace, str]
@@ -105,7 +105,7 @@ def preprocess_argv(argv: list[str]) -> tuple[argparse.Namespace, str]
 
 ### `main`
 
-`function` | [deploynator/__main__.py:185](../../deploynator/__main__.py#L185)
+`function` | [deploynator/__main__.py:187](../../deploynator/__main__.py#L187)
 
 ```python
 def main(argv: list[str] | None = None) -> None

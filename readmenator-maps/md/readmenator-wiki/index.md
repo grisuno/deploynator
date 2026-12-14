@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-21 | 40 files | 6 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-14 | 40 files | 6 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (38% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 40 |
-| Symbols | 581 |
-| Resolved imports | 272 |
+| Symbols | 599 |
+| Resolved imports | 291 |
 | Languages | py, sh |
 | Communities | 6 |
 | Doc coverage | 38% (15/40 files) |
 | Security findings | 0 |
-| Estimated read cost | ~6207 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~6387 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 

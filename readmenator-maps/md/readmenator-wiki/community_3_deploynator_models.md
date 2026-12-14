@@ -14,7 +14,7 @@ This community groups 7 file(s) rooted at `tests` with dominant language py (coh
 | `deploynator/_semver.py` | py | utility | 9 | no |
 | `tests/test_deploy.py` | py | testing | 11 | no |
 | `tests/test_models.py` | py | testing | 44 | no |
-| `tests/test_path_deploy.py` | py | testing | 10 | yes |
+| `tests/test_path_deploy.py` | py | testing | 12 | yes |
 | `tests/test_pipeline.py` | py | testing | 12 | yes |
 | `tests/test_semver.py` | py | testing | 11 | no |
 
@@ -53,8 +53,8 @@ This community groups 7 file(s) rooted at `tests` with dominant language py (coh
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 14
-- Cross-boundary resolved imports (EXTRACTED): 43
+- Internal resolved imports (EXTRACTED): 15
+- Cross-boundary resolved imports (EXTRACTED): 45
 
 ## Connections
 

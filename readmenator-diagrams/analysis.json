@@ -1,7 +1,7 @@
 {
  "metadata": {
-  "generated_at": "2026-10-21T13:09:50.252371+00:00",
-  "source_tree_hash": "382543ca39f9b95b3a99583c2c9ef3e458c0f674ad67d8845f86b734dce69fd7",
+  "generated_at": "2026-12-14T18:24:20.250822+00:00",
+  "source_tree_hash": "ecca85b0622fa10ee7d525e0ffa03d64f27d7d9cbfc1fee526af23166301104f",
   "repo_name": "deploynator",
   "depth_level": 2,
   "depth_cap": 3,
@@ -85,7 +85,7 @@
   },
   "deploynator/_runner.py": {
    "language": "py",
-   "symbols": 3
+   "symbols": 6
   },
   "deploynator/_semver.py": {
    "language": "py",
@@ -113,7 +113,7 @@
   },
   "tests/test_cli_mcp.py": {
    "language": "py",
-   "symbols": 11
+   "symbols": 12
   },
   "tests/test_config.py": {
    "language": "py",
@@ -145,7 +145,7 @@
   },
   "tests/test_path_deploy.py": {
    "language": "py",
-   "symbols": 10
+   "symbols": 12
   },
   "tests/test_pipeline.py": {
    "language": "py",
@@ -161,11 +161,11 @@
   },
   "tests/test_receipt.py": {
    "language": "py",
-   "symbols": 47
+   "symbols": 50
   },
   "tests/test_runner.py": {
    "language": "py",
-   "symbols": 16
+   "symbols": 22
   },
   "tests/test_semver.py": {
    "language": "py",
@@ -173,7 +173,7 @@
   },
   "tests/test_toml.py": {
    "language": "py",
-   "symbols": 27
+   "symbols": 30
   }
  },
  "methods_index": {
@@ -197,25 +197,25 @@
    "file_path": "deploynator/__main__.py",
    "qualified_name": "deploynator/__main__.py::build_parser",
    "start_line": 16,
-   "end_line": 150,
+   "end_line": 152,
    "type": "FUNCTION",
    "content_hash": "bcb21c5b7db7348d"
   },
   "deploynator/__main__.py|deploynator/__main__.py::preprocess_argv": {
    "file_path": "deploynator/__main__.py",
    "qualified_name": "deploynator/__main__.py::preprocess_argv",
-   "start_line": 151,
-   "end_line": 184,
+   "start_line": 153,
+   "end_line": 186,
    "type": "FUNCTION",
-   "content_hash": "e257b3045531e922"
+   "content_hash": "12bcc5ed515bd0bf"
   },
   "deploynator/__main__.py|deploynator/__main__.py::main": {
    "file_path": "deploynator/__main__.py",
    "qualified_name": "deploynator/__main__.py::main",
-   "start_line": 185,
-   "end_line": 316,
+   "start_line": 187,
+   "end_line": 319,
    "type": "FUNCTION",
-   "content_hash": "7df5d581015442b4"
+   "content_hash": "90e04dd04797d6fc"
   },
   "deploynator/_app.py|deploynator/_app.py::DeploynatorApp": {
    "file_path": "deploynator/_app.py",
@@ -269,217 +269,217 @@
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_auth_bitbucket",
    "start_line": 84,
-   "end_line": 184,
+   "end_line": 192,
    "type": "FUNCTION",
    "content_hash": "1f6d38cefb1dfb29"
   },
   "deploynator/_app.py|deploynator/_app.py::init_project": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::init_project",
-   "start_line": 185,
-   "end_line": 261,
+   "start_line": 193,
+   "end_line": 269,
    "type": "FUNCTION",
-   "content_hash": "ee8de3d0a443277b"
+   "content_hash": "8dd14b31eff8379e"
   },
   "deploynator/_app.py|deploynator/_app.py::start_branch": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::start_branch",
-   "start_line": 262,
-   "end_line": 279,
+   "start_line": 270,
+   "end_line": 287,
    "type": "FUNCTION",
-   "content_hash": "78982f0e8463864c"
+   "content_hash": "70e6f88f03936d2c"
   },
   "deploynator/_app.py|deploynator/_app.py::_is_path_like": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_is_path_like",
-   "start_line": 280,
-   "end_line": 283,
+   "start_line": 288,
+   "end_line": 291,
    "type": "FUNCTION",
-   "content_hash": "153f1bedaef0185d"
+   "content_hash": "a2be6eddf07e7df6"
   },
   "deploynator/_app.py|deploynator/_app.py::_looks_like_path": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_looks_like_path",
-   "start_line": 284,
-   "end_line": 290,
+   "start_line": 292,
+   "end_line": 298,
    "type": "FUNCTION",
-   "content_hash": "55130ad04128250b"
+   "content_hash": "959075da70eb68a2"
   },
   "deploynator/_app.py|deploynator/_app.py::_resolve_project_path": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_resolve_project_path",
-   "start_line": 291,
-   "end_line": 302,
+   "start_line": 299,
+   "end_line": 310,
    "type": "FUNCTION",
-   "content_hash": "5f1e43df287ea381"
+   "content_hash": "99a504c4dbda3779"
   },
   "deploynator/_app.py|deploynator/_app.py::_smart_prepare": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_smart_prepare",
-   "start_line": 303,
-   "end_line": 317,
+   "start_line": 311,
+   "end_line": 325,
    "type": "FUNCTION",
-   "content_hash": "792667213338a53a"
+   "content_hash": "d505d2eb7634ed34"
   },
   "deploynator/_app.py|deploynator/_app.py::commit": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::commit",
-   "start_line": 318,
-   "end_line": 358,
+   "start_line": 326,
+   "end_line": 366,
    "type": "FUNCTION",
-   "content_hash": "6325d316cb683d84"
+   "content_hash": "38a8ec6f80baa2ef"
   },
   "deploynator/_app.py|deploynator/_app.py::_parse_release_message": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_parse_release_message",
-   "start_line": 359,
-   "end_line": 376,
+   "start_line": 367,
+   "end_line": 384,
    "type": "FUNCTION",
-   "content_hash": "20f523fcbbd1acd5"
+   "content_hash": "7e9116320ee3ac78"
   },
   "deploynator/_app.py|deploynator/_app.py::release": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::release",
-   "start_line": 377,
-   "end_line": 518,
+   "start_line": 385,
+   "end_line": 528,
    "type": "FUNCTION",
-   "content_hash": "932d20f0ca623f44"
+   "content_hash": "1aa1ff5cd0e2824b"
   },
   "deploynator/_app.py|deploynator/_app.py::generate_docs": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::generate_docs",
-   "start_line": 519,
-   "end_line": 524,
+   "start_line": 529,
+   "end_line": 534,
    "type": "FUNCTION",
-   "content_hash": "b51834ac9d8185d9"
+   "content_hash": "3bbf9e636718ff6b"
   },
   "deploynator/_app.py|deploynator/_app.py::status": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::status",
-   "start_line": 525,
-   "end_line": 544,
+   "start_line": 535,
+   "end_line": 554,
    "type": "FUNCTION",
-   "content_hash": "4a9b6f2fd994e349"
+   "content_hash": "ef4a75f0ae20fa3d"
   },
   "deploynator/_app.py|deploynator/_app.py::list_projects": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::list_projects",
-   "start_line": 545,
-   "end_line": 549,
+   "start_line": 555,
+   "end_line": 559,
    "type": "FUNCTION",
-   "content_hash": "456a195a8b8540a2"
+   "content_hash": "73fcdbf621049b26"
   },
   "deploynator/_app.py|deploynator/_app.py::generate_ci": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::generate_ci",
-   "start_line": 550,
-   "end_line": 565,
+   "start_line": 560,
+   "end_line": 575,
    "type": "FUNCTION",
-   "content_hash": "73d4e93c04722bc1"
+   "content_hash": "86f7f1ab112629af"
   },
   "deploynator/_app.py|deploynator/_app.py::install_deps": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::install_deps",
-   "start_line": 566,
-   "end_line": 576,
+   "start_line": 576,
+   "end_line": 586,
    "type": "FUNCTION",
-   "content_hash": "2409d942adb4a227"
+   "content_hash": "ef9494a616a96bee"
   },
   "deploynator/_app.py|deploynator/_app.py::install_packages": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::install_packages",
-   "start_line": 577,
-   "end_line": 603,
+   "start_line": 587,
+   "end_line": 613,
    "type": "FUNCTION",
-   "content_hash": "97cfc4563cf5de25"
+   "content_hash": "577a3d91c06e8b3c"
   },
   "deploynator/_app.py|deploynator/_app.py::interactive_menu": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::interactive_menu",
-   "start_line": 604,
-   "end_line": 639,
+   "start_line": 614,
+   "end_line": 649,
    "type": "FUNCTION",
-   "content_hash": "74c0537704a33e59"
+   "content_hash": "f9b6c6f7d1f7c550"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_release": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_release",
-   "start_line": 640,
-   "end_line": 687,
+   "start_line": 650,
+   "end_line": 699,
    "type": "FUNCTION",
-   "content_hash": "657832a251bb2804"
+   "content_hash": "f2c3cde182fa1238"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_commit": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_commit",
-   "start_line": 688,
-   "end_line": 714,
+   "start_line": 700,
+   "end_line": 726,
    "type": "FUNCTION",
-   "content_hash": "4853c82f16c77480"
+   "content_hash": "d542b8be130de798"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_start": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_start",
-   "start_line": 715,
-   "end_line": 738,
+   "start_line": 727,
+   "end_line": 750,
    "type": "FUNCTION",
-   "content_hash": "e9fba394d583aada"
+   "content_hash": "a20c9cd384e92ea8"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_auth": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_auth",
-   "start_line": 739,
-   "end_line": 761,
+   "start_line": 751,
+   "end_line": 773,
    "type": "FUNCTION",
-   "content_hash": "b1e0334c47eac97b"
+   "content_hash": "17d61828452044df"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_auth_status": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_auth_status",
-   "start_line": 762,
-   "end_line": 767,
+   "start_line": 774,
+   "end_line": 779,
    "type": "FUNCTION",
-   "content_hash": "430c78de82b71412"
+   "content_hash": "081473978309648c"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_docs": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_docs",
-   "start_line": 768,
-   "end_line": 774,
+   "start_line": 780,
+   "end_line": 786,
    "type": "FUNCTION",
-   "content_hash": "aca065f9d9e05dc0"
+   "content_hash": "c5b97cef1ff87138"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_ci": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_ci",
-   "start_line": 775,
-   "end_line": 783,
+   "start_line": 787,
+   "end_line": 795,
    "type": "FUNCTION",
-   "content_hash": "11438aaf8b14bc8b"
+   "content_hash": "b634b02befa46689"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_status": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_status",
-   "start_line": 784,
-   "end_line": 788,
+   "start_line": 796,
+   "end_line": 800,
    "type": "FUNCTION",
-   "content_hash": "28ffaba8010941e4"
+   "content_hash": "3ef7f5b648560ec3"
   },
   "deploynator/_app.py|deploynator/_app.py::_interactive_init": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_interactive_init",
-   "start_line": 789,
-   "end_line": 794,
+   "start_line": 801,
+   "end_line": 806,
    "type": "FUNCTION",
-   "content_hash": "ab034259ad067b19"
+   "content_hash": "44e2ab2de901533a"
   },
   "deploynator/_app.py|deploynator/_app.py::_print_result": {
    "file_path": "deploynator/_app.py",
    "qualified_name": "deploynator/_app.py::_print_result",
-   "start_line": 795,
-   "end_line": 803,
+   "start_line": 807,
+   "end_line": 815,
    "type": "FUNCTION",
-   "content_hash": "b7b51b293a5d617d"
+   "content_hash": "d59e50a38b539f9d"
   },
   "deploynator/_changelog.py|deploynator/_changelog.py::ChangelogGenerator": {
    "file_path": "deploynator/_changelog.py",
@@ -685,7 +685,7 @@
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::__init__",
    "start_line": 84,
-   "end_line": 95,
+   "end_line": 96,
    "type": "FUNCTION",
    "content_hash": "492b39c44ba5eb89"
   },
@@ -724,130 +724,130 @@
   "deploynator/_deploy.py|deploynator/_deploy.py::_resolve_project_path": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_resolve_project_path",
-   "start_line": 96,
-   "end_line": 112,
+   "start_line": 97,
+   "end_line": 113,
    "type": "FUNCTION",
-   "content_hash": "975ddd46b7075600"
+   "content_hash": "ab967e189577cece"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::deploy": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::deploy",
-   "start_line": 113,
-   "end_line": 179,
+   "start_line": 114,
+   "end_line": 182,
    "type": "FUNCTION",
-   "content_hash": "325d452e88610a48"
+   "content_hash": "fae8717044de8ff7"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_deploy_impl",
-   "start_line": 180,
-   "end_line": 319,
+   "start_line": 183,
+   "end_line": 344,
    "type": "FUNCTION",
-   "content_hash": "bd718cc7910ede9a"
+   "content_hash": "beacf17954acbdaf"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_listed": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_listed",
-   "start_line": 320,
-   "end_line": 611,
+   "start_line": 345,
+   "end_line": 633,
    "type": "FUNCTION",
-   "content_hash": "d2d1795937b5e4cd"
+   "content_hash": "246f2f51cb1872ac"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_gh_release_in_repo": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_gh_release_in_repo",
-   "start_line": 612,
-   "end_line": 644,
+   "start_line": 634,
+   "end_line": 666,
    "type": "FUNCTION",
-   "content_hash": "991b8a7a3f329f93"
+   "content_hash": "615cb1b1fe85316a"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_gh_upload_assets": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_gh_upload_assets",
-   "start_line": 645,
-   "end_line": 659,
+   "start_line": 667,
+   "end_line": 681,
    "type": "FUNCTION",
-   "content_hash": "3e54c51a7216c36d"
+   "content_hash": "2ce4d966d5dda323"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_add_temp_remote": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_add_temp_remote",
-   "start_line": 660,
-   "end_line": 668,
+   "start_line": 682,
+   "end_line": 690,
    "type": "FUNCTION",
-   "content_hash": "c9d067d11dad554f"
+   "content_hash": "7f4ff0b107c51c7f"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_remove_temp_remote": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_remove_temp_remote",
-   "start_line": 669,
-   "end_line": 677,
+   "start_line": 691,
+   "end_line": 699,
    "type": "FUNCTION",
-   "content_hash": "0b588ca57fb20af9"
+   "content_hash": "66901d9850f0718f"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_sync_dev_to_main": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_sync_dev_to_main",
-   "start_line": 678,
-   "end_line": 705,
+   "start_line": 700,
+   "end_line": 727,
    "type": "FUNCTION",
-   "content_hash": "cbb44c0221d0f0e9"
+   "content_hash": "489dd6baaf114208"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_get_remote_url": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_get_remote_url",
-   "start_line": 706,
-   "end_line": 714,
+   "start_line": 728,
+   "end_line": 736,
    "type": "FUNCTION",
-   "content_hash": "bb90159817cf2bde"
+   "content_hash": "11540836a3f4b706"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::generate_workflows": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::generate_workflows",
-   "start_line": 715,
-   "end_line": 733,
+   "start_line": 737,
+   "end_line": 755,
    "type": "FUNCTION",
-   "content_hash": "af2e949546065345"
+   "content_hash": "2ba34101d2f99f97"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_ci_workflow_content": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_ci_workflow_content",
-   "start_line": 734,
-   "end_line": 754,
+   "start_line": 756,
+   "end_line": 776,
    "type": "FUNCTION",
-   "content_hash": "ce5bb3f769b05482"
+   "content_hash": "4e2c4cb25dd67df3"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::_release_workflow_content": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::_release_workflow_content",
-   "start_line": 755,
-   "end_line": 781,
+   "start_line": 777,
+   "end_line": 803,
    "type": "FUNCTION",
-   "content_hash": "a003a82eef4863f3"
+   "content_hash": "062a4530355ba052"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::install_dependencies": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::install_dependencies",
-   "start_line": 782,
-   "end_line": 791,
+   "start_line": 804,
+   "end_line": 813,
    "type": "FUNCTION",
-   "content_hash": "2aeacc35c93e047c"
+   "content_hash": "63d5f47ab41255e8"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::integrate_readmenator": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::integrate_readmenator",
-   "start_line": 792,
-   "end_line": 827,
+   "start_line": 814,
+   "end_line": 849,
    "type": "FUNCTION",
-   "content_hash": "b10c69475380987c"
+   "content_hash": "2922da063c829830"
   },
   "deploynator/_deploy.py|deploynator/_deploy.py::install_lazygit": {
    "file_path": "deploynator/_deploy.py",
    "qualified_name": "deploynator/_deploy.py::install_lazygit",
-   "start_line": 828,
-   "end_line": 849,
+   "start_line": 850,
+   "end_line": 871,
    "type": "FUNCTION",
-   "content_hash": "6fe528c3f9643fe6"
+   "content_hash": "3104dfe92e48737d"
   },
   "deploynator/_docs.py|deploynator/_docs.py::DocsRunner": {
    "file_path": "deploynator/_docs.py",
@@ -1997,17 +1997,17 @@
    "file_path": "deploynator/_receipt.py",
    "qualified_name": "deploynator/_receipt.py::build_plan",
    "start_line": 510,
-   "end_line": 603,
+   "end_line": 612,
    "type": "FUNCTION",
    "content_hash": "7004ec2b4edb83e0"
   },
   "deploynator/_receipt.py|deploynator/_receipt.py::_platform_cli": {
    "file_path": "deploynator/_receipt.py",
    "qualified_name": "deploynator/_receipt.py::_platform_cli",
-   "start_line": 604,
-   "end_line": 613,
+   "start_line": 613,
+   "end_line": 622,
    "type": "FUNCTION",
-   "content_hash": "2d7ea322fa76f0c9"
+   "content_hash": "08b419d81eb892c0"
   },
   "deploynator/_runner.py|deploynator/_runner.py::TestRunner": {
    "file_path": "deploynator/_runner.py",
@@ -2020,18 +2020,26 @@
   "deploynator/_runner.py|deploynator/_runner.py::__init__": {
    "file_path": "deploynator/_runner.py",
    "qualified_name": "deploynator/_runner.py::__init__",
-   "start_line": 12,
-   "end_line": 14,
+   "start_line": 65,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "3b7a97834b16ba34"
+   "content_hash": "5e432041b0e9b31d"
   },
   "deploynator/_runner.py|deploynator/_runner.py::run": {
    "file_path": "deploynator/_runner.py",
    "qualified_name": "deploynator/_runner.py::run",
-   "start_line": 15,
-   "end_line": 51,
+   "start_line": 68,
+   "end_line": 97,
    "type": "FUNCTION",
-   "content_hash": "7399b62a44e0d9e4"
+   "content_hash": "395c8e005ab14036"
+  },
+  "deploynator/_runner.py|deploynator/_runner.py::FormalRunner": {
+   "file_path": "deploynator/_runner.py",
+   "qualified_name": "deploynator/_runner.py::FormalRunner",
+   "start_line": 57,
+   "end_line": 64,
+   "type": "CLASS",
+   "content_hash": "965c26d5d4b00a66"
   },
   "deploynator/_semver.py|deploynator/_semver.py::SemverManager": {
    "file_path": "deploynator/_semver.py",
@@ -2157,33 +2165,33 @@
    "file_path": "deploynator/_toml.py",
    "qualified_name": "deploynator/_toml.py::TomlConfig",
    "start_line": 177,
-   "end_line": 199,
+   "end_line": 202,
    "type": "CLASS",
    "content_hash": "a20913ed31877b07"
   },
   "deploynator/_toml.py|deploynator/_toml.py::__post_init__": {
    "file_path": "deploynator/_toml.py",
    "qualified_name": "deploynator/_toml.py::__post_init__",
-   "start_line": 200,
-   "end_line": 208,
+   "start_line": 203,
+   "end_line": 212,
    "type": "FUNCTION",
-   "content_hash": "c4eb793e70ae03e3"
+   "content_hash": "fe665d1971ffb9d4"
   },
   "deploynator/_toml.py|deploynator/_toml.py::_clamp_timeout": {
    "file_path": "deploynator/_toml.py",
    "qualified_name": "deploynator/_toml.py::_clamp_timeout",
-   "start_line": 209,
-   "end_line": 216,
+   "start_line": 213,
+   "end_line": 220,
    "type": "FUNCTION",
-   "content_hash": "a90a4d3537d895a5"
+   "content_hash": "be4c903819e3dfe2"
   },
   "deploynator/_toml.py|deploynator/_toml.py::load_toml_config": {
    "file_path": "deploynator/_toml.py",
    "qualified_name": "deploynator/_toml.py::load_toml_config",
-   "start_line": 217,
-   "end_line": 301,
+   "start_line": 221,
+   "end_line": 311,
    "type": "FUNCTION",
-   "content_hash": "50367d58294d7fab"
+   "content_hash": "3fb9f4ee392f1e06"
   },
   "tests/bdd_test_deploy.py|tests/bdd_test_deploy.py::TestBDDDeployScenarios": {
    "file_path": "tests/bdd_test_deploy.py",
@@ -2361,61 +2369,69 @@
    "type": "FUNCTION",
    "content_hash": "19b1efc281f9be4e"
   },
+  "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_release_no_formal_flag": {
+   "file_path": "tests/test_cli_mcp.py",
+   "qualified_name": "tests/test_cli_mcp.py::test_release_no_formal_flag",
+   "start_line": 29,
+   "end_line": 35,
+   "type": "FUNCTION",
+   "content_hash": "5968f254b96af84c"
+  },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_serve_command_exists": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::test_serve_command_exists",
-   "start_line": 29,
-   "end_line": 34,
+   "start_line": 36,
+   "end_line": 41,
    "type": "FUNCTION",
-   "content_hash": "fd4783be9df5cc45"
+   "content_hash": "63ed7d13181182bd"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::TestMCPServer": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::TestMCPServer",
-   "start_line": 35,
-   "end_line": 35,
+   "start_line": 42,
+   "end_line": 42,
    "type": "CLASS",
-   "content_hash": "9d7384fad0b3b3d2"
+   "content_hash": "73122ee783267c0a"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::_server": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::_server",
-   "start_line": 36,
-   "end_line": 42,
+   "start_line": 43,
+   "end_line": 49,
    "type": "FUNCTION",
-   "content_hash": "759d8e4e0e3c8595"
+   "content_hash": "d686044dbe36b3f9"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_initialize_and_list": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::test_initialize_and_list",
-   "start_line": 43,
-   "end_line": 54,
+   "start_line": 50,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "13ab2b9f9f1072f8"
+   "content_hash": "b9d4f887956b2b20"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::test_call_status_and_projects",
-   "start_line": 55,
-   "end_line": 70,
+   "start_line": 62,
+   "end_line": 77,
    "type": "FUNCTION",
-   "content_hash": "fe2473a4632ce334"
+   "content_hash": "26f053aab7d3edb6"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_unknown_tool_errors": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::test_unknown_tool_errors",
-   "start_line": 71,
-   "end_line": 81,
+   "start_line": 78,
+   "end_line": 88,
    "type": "FUNCTION",
-   "content_hash": "6146303f1dd501aa"
+   "content_hash": "751d59b30d0e1b22"
   },
   "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_resources_list": {
    "file_path": "tests/test_cli_mcp.py",
    "qualified_name": "tests/test_cli_mcp.py::test_resources_list",
-   "start_line": 82,
-   "end_line": 89,
+   "start_line": 89,
+   "end_line": 96,
    "type": "FUNCTION",
-   "content_hash": "6b5a929b6a78081c"
+   "content_hash": "95ad0c0d209d4a40"
   },
   "tests/test_config.py|tests/test_config.py::TestConfigContract": {
    "file_path": "tests/test_config.py",
@@ -3292,82 +3308,98 @@
   "tests/test_path_deploy.py|tests/test_path_deploy.py::_git_init": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::_git_init",
-   "start_line": 7,
-   "end_line": 16,
+   "start_line": 8,
+   "end_line": 17,
    "type": "FUNCTION",
-   "content_hash": "b117c47a9f899da1"
+   "content_hash": "47b30bd218cbfbe2"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::TestTagPrefixes": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::TestTagPrefixes",
-   "start_line": 17,
-   "end_line": 17,
+   "start_line": 18,
+   "end_line": 18,
    "type": "CLASS",
-   "content_hash": "29fe302047bc61de"
+   "content_hash": "9b2c239db0208045"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_release_v_prefix": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_release_v_prefix",
-   "start_line": 18,
-   "end_line": 26,
+   "start_line": 19,
+   "end_line": 27,
    "type": "FUNCTION",
-   "content_hash": "8fca311e75d4ecb4"
+   "content_hash": "69ac8a5a0b94c158"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_v_prefix": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_v_prefix",
-   "start_line": 27,
-   "end_line": 36,
+   "start_line": 28,
+   "end_line": 37,
    "type": "FUNCTION",
-   "content_hash": "b22d7c8403685c2f"
+   "content_hash": "a9e4be513ac07d78"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::TestTomlVersionFile": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::TestTomlVersionFile",
-   "start_line": 37,
-   "end_line": 37,
+   "start_line": 38,
+   "end_line": 38,
    "type": "CLASS",
-   "content_hash": "3d0f8159c2af6440"
+   "content_hash": "c3a0dfb9438c1bcf"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_write_pyproject_toml": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_write_pyproject_toml",
-   "start_line": 38,
-   "end_line": 50,
+   "start_line": 39,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "c80acd7c1138f96b"
+   "content_hash": "9251969877fdfbe5"
+  },
+  "tests/test_path_deploy.py|tests/test_path_deploy.py::TestTagCollision": {
+   "file_path": "tests/test_path_deploy.py",
+   "qualified_name": "tests/test_path_deploy.py::TestTagCollision",
+   "start_line": 52,
+   "end_line": 52,
+   "type": "CLASS",
+   "content_hash": "228a263a4c327eeb"
+  },
+  "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write": {
+   "file_path": "tests/test_path_deploy.py",
+   "qualified_name": "tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+   "start_line": 53,
+   "end_line": 84,
+   "type": "FUNCTION",
+   "content_hash": "14db4c3355715c55"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::TestPathDirectRelease": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::TestPathDirectRelease",
-   "start_line": 51,
-   "end_line": 51,
+   "start_line": 85,
+   "end_line": 85,
    "type": "CLASS",
-   "content_hash": "22e32e3ad257f037"
+   "content_hash": "b4ff9c3b3245581a"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_release_by_path_dry_run": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_release_by_path_dry_run",
-   "start_line": 52,
-   "end_line": 62,
+   "start_line": 86,
+   "end_line": 96,
    "type": "FUNCTION",
-   "content_hash": "943793d80272c49a"
+   "content_hash": "1dc2e99011c27cc8"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_no_platforms_pushes_to_origin": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_no_platforms_pushes_to_origin",
-   "start_line": 63,
-   "end_line": 93,
+   "start_line": 97,
+   "end_line": 127,
    "type": "FUNCTION",
-   "content_hash": "75966b782b3f5af3"
+   "content_hash": "0a39f1e2305a2cd2"
   },
   "tests/test_path_deploy.py|tests/test_path_deploy.py::test_name_wins_over_cwd_subdir": {
    "file_path": "tests/test_path_deploy.py",
    "qualified_name": "tests/test_path_deploy.py::test_name_wins_over_cwd_subdir",
-   "start_line": 94,
-   "end_line": 108,
+   "start_line": 128,
+   "end_line": 142,
    "type": "FUNCTION",
-   "content_hash": "c8cf2354045cf1d3"
+   "content_hash": "ed0f3449e57064af"
   },
   "tests/test_pipeline.py|tests/test_pipeline.py::_git_init": {
    "file_path": "tests/test_pipeline.py",
@@ -4029,65 +4061,89 @@
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::test_no_test_docs_flag_drops_edges",
    "start_line": 288,
-   "end_line": 294,
+   "end_line": 293,
    "type": "FUNCTION",
    "content_hash": "e7597d2f50d9a35d"
+  },
+  "tests/test_receipt.py|tests/test_receipt.py::test_formal_edge_from_toml": {
+   "file_path": "tests/test_receipt.py",
+   "qualified_name": "tests/test_receipt.py::test_formal_edge_from_toml",
+   "start_line": 294,
+   "end_line": 305,
+   "type": "FUNCTION",
+   "content_hash": "b39b76ed38e24604"
+  },
+  "tests/test_receipt.py|tests/test_receipt.py::test_formal_default_command": {
+   "file_path": "tests/test_receipt.py",
+   "qualified_name": "tests/test_receipt.py::test_formal_default_command",
+   "start_line": 306,
+   "end_line": 315,
+   "type": "FUNCTION",
+   "content_hash": "172907928ee0e794"
+  },
+  "tests/test_receipt.py|tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges": {
+   "file_path": "tests/test_receipt.py",
+   "qualified_name": "tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
+   "start_line": 316,
+   "end_line": 331,
+   "type": "FUNCTION",
+   "content_hash": "6bd27918350c1049"
   },
   "tests/test_receipt.py|tests/test_receipt.py::_DeployFixture": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::_DeployFixture",
-   "start_line": 295,
-   "end_line": 295,
+   "start_line": 332,
+   "end_line": 332,
    "type": "CLASS",
-   "content_hash": "5b71767ae4011297"
+   "content_hash": "7f7eec8c0f45d145"
   },
   "tests/test_receipt.py|tests/test_receipt.py::__init__": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::__init__",
-   "start_line": 296,
-   "end_line": 300,
+   "start_line": 333,
+   "end_line": 337,
    "type": "FUNCTION",
-   "content_hash": "074987ae2e577c1b"
+   "content_hash": "044b6417d849dc97"
   },
   "tests/test_receipt.py|tests/test_receipt.py::_make_repo": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::_make_repo",
-   "start_line": 301,
-   "end_line": 320,
+   "start_line": 338,
+   "end_line": 357,
    "type": "FUNCTION",
-   "content_hash": "b4cd24046869acfd"
+   "content_hash": "be20171bbdcf3893"
   },
   "tests/test_receipt.py|tests/test_receipt.py::TestDeployReceipts": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::TestDeployReceipts",
-   "start_line": 321,
-   "end_line": 321,
+   "start_line": 358,
+   "end_line": 358,
    "type": "CLASS",
-   "content_hash": "8e0e9a31125c91ae"
+   "content_hash": "7d4880f432c168d7"
   },
   "tests/test_receipt.py|tests/test_receipt.py::test_dry_run_trace_writes_plan": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::test_dry_run_trace_writes_plan",
-   "start_line": 322,
-   "end_line": 350,
+   "start_line": 359,
+   "end_line": 387,
    "type": "FUNCTION",
-   "content_hash": "4ca01a139932623c"
+   "content_hash": "2d3d18eec26e347f"
   },
   "tests/test_receipt.py|tests/test_receipt.py::test_failed_run_records_guard": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::test_failed_run_records_guard",
-   "start_line": 351,
-   "end_line": 374,
+   "start_line": 388,
+   "end_line": 411,
    "type": "FUNCTION",
-   "content_hash": "1e67240fd6ac963d"
+   "content_hash": "e7f1625d84a6a852"
   },
   "tests/test_receipt.py|tests/test_receipt.py::test_full_run_observed_edges": {
    "file_path": "tests/test_receipt.py",
    "qualified_name": "tests/test_receipt.py::test_full_run_observed_edges",
-   "start_line": 375,
-   "end_line": 406,
+   "start_line": 412,
+   "end_line": 443,
    "type": "FUNCTION",
-   "content_hash": "4d4bedcceb47e635"
+   "content_hash": "c74c42e6e448150b"
   },
   "tests/test_runner.py|tests/test_runner.py::_toml": {
    "file_path": "tests/test_runner.py",
@@ -4149,7 +4205,7 @@
    "file_path": "tests/test_runner.py",
    "qualified_name": "tests/test_runner.py::test_no_shell_injection",
    "start_line": 158,
-   "end_line": 162,
+   "end_line": 164,
    "type": "FUNCTION",
    "content_hash": "7313967a653a2b39"
   },
@@ -4208,6 +4264,54 @@
    "end_line": 157,
    "type": "FUNCTION",
    "content_hash": "bd523df066cba1ba"
+  },
+  "tests/test_runner.py|tests/test_runner.py::_formal_toml": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::_formal_toml",
+   "start_line": 165,
+   "end_line": 175,
+   "type": "FUNCTION",
+   "content_hash": "9cf80d5c22e59359"
+  },
+  "tests/test_runner.py|tests/test_runner.py::TestFormalRunner": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::TestFormalRunner",
+   "start_line": 176,
+   "end_line": 176,
+   "type": "CLASS",
+   "content_hash": "1ad0e4561925fa9e"
+  },
+  "tests/test_runner.py|tests/test_runner.py::test_disabled_by_default_is_a_pass": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::test_disabled_by_default_is_a_pass",
+   "start_line": 177,
+   "end_line": 185,
+   "type": "FUNCTION",
+   "content_hash": "667d65b418b40682"
+  },
+  "tests/test_runner.py|tests/test_runner.py::test_enabled_passing_command": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::test_enabled_passing_command",
+   "start_line": 186,
+   "end_line": 193,
+   "type": "FUNCTION",
+   "content_hash": "5c131d1bc982a83e"
+  },
+  "tests/test_runner.py|tests/test_runner.py::test_enabled_failing_command_blocks": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::test_enabled_failing_command_blocks",
+   "start_line": 194,
+   "end_line": 202,
+   "type": "FUNCTION",
+   "content_hash": "b0728920662395de"
+  },
+  "tests/test_runner.py|tests/test_runner.py::test_missing_command_fails": {
+   "file_path": "tests/test_runner.py",
+   "qualified_name": "tests/test_runner.py::test_missing_command_fails",
+   "start_line": 203,
+   "end_line": 210,
+   "type": "FUNCTION",
+   "content_hash": "931c292939fa41bb"
   },
   "tests/test_semver.py|tests/test_semver.py::TestSemverManager": {
    "file_path": "tests/test_semver.py",
@@ -4501,9 +4605,33 @@
    "file_path": "tests/test_toml.py",
    "qualified_name": "tests/test_toml.py::test_looks_like_packaging_setup_py",
    "start_line": 212,
-   "end_line": 218,
+   "end_line": 220,
    "type": "FUNCTION",
    "content_hash": "c7ed919dc7252e91"
+  },
+  "tests/test_toml.py|tests/test_toml.py::test_formal_section_is_off_by_default": {
+   "file_path": "tests/test_toml.py",
+   "qualified_name": "tests/test_toml.py::test_formal_section_is_off_by_default",
+   "start_line": 221,
+   "end_line": 228,
+   "type": "FUNCTION",
+   "content_hash": "88b6da492ca61b06"
+  },
+  "tests/test_toml.py|tests/test_toml.py::test_formal_section_parsed": {
+   "file_path": "tests/test_toml.py",
+   "qualified_name": "tests/test_toml.py::test_formal_section_parsed",
+   "start_line": 229,
+   "end_line": 242,
+   "type": "FUNCTION",
+   "content_hash": "3b02154a039e4c64"
+  },
+  "tests/test_toml.py|tests/test_toml.py::test_formal_timeout_clamped": {
+   "file_path": "tests/test_toml.py",
+   "qualified_name": "tests/test_toml.py::test_formal_timeout_clamped",
+   "start_line": 243,
+   "end_line": 249,
+   "type": "FUNCTION",
+   "content_hash": "29bb4a35258a11dd"
   }
  },
  "components": [
@@ -4551,13 +4679,13 @@
      "qualified_name": "deploynator/_toml.py::TomlConfig",
      "reference_file": "deploynator/_toml.py",
      "reference_start_line": 177,
-     "reference_end_line": 199
+     "reference_end_line": 202
     },
     {
      "qualified_name": "deploynator/_toml.py::__post_init__",
      "reference_file": "deploynator/_toml.py",
-     "reference_start_line": 200,
-     "reference_end_line": 208
+     "reference_start_line": 203,
+     "reference_end_line": 212
     }
    ],
    "source_cluster_ids": [],
@@ -4601,6 +4729,9 @@
      "file_path": "deploynator/_runner.py",
      "methods": [
       "deploynator/_runner.py::TestRunner",
+      "deploynator/_runner.py::__init__",
+      "deploynator/_runner.py::run",
+      "deploynator/_runner.py::FormalRunner",
       "deploynator/_runner.py::__init__",
       "deploynator/_runner.py::run"
      ]
@@ -4712,7 +4843,13 @@
       "tests/test_runner.py::test_passing_docs",
       "tests/test_runner.py::test_failing_docs_returns_false",
       "tests/test_runner.py::test_auto_false_skips",
-      "tests/test_runner.py::test_no_shell_injection"
+      "tests/test_runner.py::test_no_shell_injection",
+      "tests/test_runner.py::_formal_toml",
+      "tests/test_runner.py::TestFormalRunner",
+      "tests/test_runner.py::test_disabled_by_default_is_a_pass",
+      "tests/test_runner.py::test_enabled_passing_command",
+      "tests/test_runner.py::test_enabled_failing_command_blocks",
+      "tests/test_runner.py::test_missing_command_fails"
      ]
     },
     {
@@ -4744,7 +4881,10 @@
       "tests/test_toml.py::test_detect_bare_tests_alone_kept",
       "tests/test_toml.py::test_auto_pypi_enabled_for_packaging",
       "tests/test_toml.py::test_auto_pypi_disabled_for_plain_c",
-      "tests/test_toml.py::test_looks_like_packaging_setup_py"
+      "tests/test_toml.py::test_looks_like_packaging_setup_py",
+      "tests/test_toml.py::test_formal_section_is_off_by_default",
+      "tests/test_toml.py::test_formal_section_parsed",
+      "tests/test_toml.py::test_formal_timeout_clamped"
      ]
     }
    ],
@@ -4795,13 +4935,13 @@
        "qualified_name": "deploynator/_toml.py::TomlConfig",
        "reference_file": "deploynator/_toml.py",
        "reference_start_line": 177,
-       "reference_end_line": 199
+       "reference_end_line": 202
       },
       {
        "qualified_name": "deploynator/_toml.py::__post_init__",
        "reference_file": "deploynator/_toml.py",
-       "reference_start_line": 200,
-       "reference_end_line": 208
+       "reference_start_line": 203,
+       "reference_end_line": 212
       }
      ],
      "source_cluster_ids": [],
@@ -4846,6 +4986,9 @@
        "methods": [
         "deploynator/_runner.py::TestRunner",
         "deploynator/_runner.py::__init__",
+        "deploynator/_runner.py::run",
+        "deploynator/_runner.py::FormalRunner",
+        "deploynator/_runner.py::__init__",
         "deploynator/_runner.py::run"
        ]
       },
@@ -4870,7 +5013,7 @@
      "components": [],
      "components_relations": [],
      "layer": "utility",
-     "symbol_count": 33,
+     "symbol_count": 36,
      "top_symbols": [
       {
        "n": "_target_regex",
@@ -4885,7 +5028,7 @@
        "k": "function"
       }
      ],
-     "top_symbols_more": 23
+     "top_symbols_more": 24
     },
     {
      "name": "tests",
@@ -5034,7 +5177,13 @@
         "tests/test_runner.py::test_passing_docs",
         "tests/test_runner.py::test_failing_docs_returns_false",
         "tests/test_runner.py::test_auto_false_skips",
-        "tests/test_runner.py::test_no_shell_injection"
+        "tests/test_runner.py::test_no_shell_injection",
+        "tests/test_runner.py::_formal_toml",
+        "tests/test_runner.py::TestFormalRunner",
+        "tests/test_runner.py::test_disabled_by_default_is_a_pass",
+        "tests/test_runner.py::test_enabled_passing_command",
+        "tests/test_runner.py::test_enabled_failing_command_blocks",
+        "tests/test_runner.py::test_missing_command_fails"
        ]
       },
       {
@@ -5066,7 +5215,10 @@
         "tests/test_toml.py::test_detect_bare_tests_alone_kept",
         "tests/test_toml.py::test_auto_pypi_enabled_for_packaging",
         "tests/test_toml.py::test_auto_pypi_disabled_for_plain_c",
-        "tests/test_toml.py::test_looks_like_packaging_setup_py"
+        "tests/test_toml.py::test_looks_like_packaging_setup_py",
+        "tests/test_toml.py::test_formal_section_is_off_by_default",
+        "tests/test_toml.py::test_formal_section_parsed",
+        "tests/test_toml.py::test_formal_timeout_clamped"
        ]
       }
      ],
@@ -5075,7 +5227,7 @@
      "components": [],
      "components_relations": [],
      "layer": "testing",
-     "symbol_count": 102,
+     "symbol_count": 111,
      "top_symbols": [
       {
        "n": "TestBDDDeployScenarios",
@@ -5090,7 +5242,7 @@
        "k": "method"
       }
      ],
-     "top_symbols_more": 89
+     "top_symbols_more": 98
     }
    ],
    "components_relations": [
@@ -5098,9 +5250,9 @@
      "relation": "calls into",
      "src_name": "tests",
      "dst_name": "deploynator",
-     "evidence": "73 imports, 180 calls across the boundary",
-     "import_count": 73,
-     "call_count": 180,
+     "evidence": "81 imports, 192 calls across the boundary",
+     "import_count": 81,
+     "call_count": 192,
      "key_edges": [
       {
        "source": "tests/bdd_test_deploy.py|tests/bdd_test_deploy.py::test_tests_failure_blocks_release",
@@ -5749,7 +5901,7 @@
     }
    ],
    "layer": "testing",
-   "symbol_count": 135,
+   "symbol_count": 147,
    "top_symbols": [
     {
      "n": "_target_regex",
@@ -5764,7 +5916,7 @@
      "k": "function"
     }
    ],
-   "top_symbols_more": 115,
+   "top_symbols_more": 125,
    "hub": false
   },
   {
@@ -5884,6 +6036,7 @@
       "tests/test_cli_mcp.py::test_bare_invokes_interactive",
       "tests/test_cli_mcp.py::test_explicit_interactive_still_works",
       "tests/test_cli_mcp.py::test_release_flags_headless",
+      "tests/test_cli_mcp.py::test_release_no_formal_flag",
       "tests/test_cli_mcp.py::test_serve_command_exists",
       "tests/test_cli_mcp.py::TestMCPServer",
       "tests/test_cli_mcp.py::_server",
@@ -6088,7 +6241,7 @@
     },
     {
      "name": "tests",
-     "description": "tests groups 3 files (py) around TestCliMode, test_bare_invokes_interactive, test_explicit_interactive_still_works, test_release_flags_headless, test_serve_command_exists. RED: bare = interactive, flags = headless + MCP server.",
+     "description": "tests groups 3 files (py) around TestCliMode, test_bare_invokes_interactive, test_explicit_interactive_still_works, test_release_flags_headless, test_release_no_formal_flag. RED: bare = interactive, flags = headless + MCP server.",
      "key_entities": [
       {
        "qualified_name": "tests/test_cli_mcp.py::TestCliMode",
@@ -6115,28 +6268,28 @@
        "reference_end_line": 28
       },
       {
-       "qualified_name": "tests/test_cli_mcp.py::test_serve_command_exists",
+       "qualified_name": "tests/test_cli_mcp.py::test_release_no_formal_flag",
        "reference_file": "tests/test_cli_mcp.py",
        "reference_start_line": 29,
-       "reference_end_line": 34
+       "reference_end_line": 35
+      },
+      {
+       "qualified_name": "tests/test_cli_mcp.py::test_serve_command_exists",
+       "reference_file": "tests/test_cli_mcp.py",
+       "reference_start_line": 36,
+       "reference_end_line": 41
       },
       {
        "qualified_name": "tests/test_cli_mcp.py::TestMCPServer",
        "reference_file": "tests/test_cli_mcp.py",
-       "reference_start_line": 35,
-       "reference_end_line": 35
+       "reference_start_line": 42,
+       "reference_end_line": 42
       },
       {
        "qualified_name": "tests/test_cli_mcp.py::_server",
        "reference_file": "tests/test_cli_mcp.py",
-       "reference_start_line": 36,
-       "reference_end_line": 42
-      },
-      {
-       "qualified_name": "tests/test_cli_mcp.py::test_initialize_and_list",
-       "reference_file": "tests/test_cli_mcp.py",
        "reference_start_line": 43,
-       "reference_end_line": 54
+       "reference_end_line": 49
       }
      ],
      "source_cluster_ids": [],
@@ -6148,6 +6301,7 @@
         "tests/test_cli_mcp.py::test_bare_invokes_interactive",
         "tests/test_cli_mcp.py::test_explicit_interactive_still_works",
         "tests/test_cli_mcp.py::test_release_flags_headless",
+        "tests/test_cli_mcp.py::test_release_no_formal_flag",
         "tests/test_cli_mcp.py::test_serve_command_exists",
         "tests/test_cli_mcp.py::TestMCPServer",
         "tests/test_cli_mcp.py::_server",
@@ -6191,7 +6345,7 @@
      "components": [],
      "components_relations": [],
      "layer": "testing",
-     "symbol_count": 29,
+     "symbol_count": 30,
      "top_symbols": [
       {
        "n": "TestCliMode",
@@ -6206,7 +6360,7 @@
        "k": "method"
       }
      ],
-     "top_symbols_more": 25
+     "top_symbols_more": 26
     }
    ],
    "components_relations": [
@@ -6227,9 +6381,9 @@
      "relation": "calls into",
      "src_name": "tests",
      "dst_name": "deploynator",
-     "evidence": "20 imports, 32 calls across the boundary",
-     "import_count": 20,
-     "call_count": 32,
+     "evidence": "21 imports, 33 calls across the boundary",
+     "import_count": 21,
+     "call_count": 33,
      "key_edges": [
       {
        "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_bare_invokes_interactive",
@@ -6265,7 +6419,7 @@
        "description": ""
       },
       {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_serve_command_exists",
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_release_no_formal_flag",
        "target": "deploynator/__main__.py|deploynator/__main__.py::build_parser",
        "call_sites": [
         {
@@ -6276,11 +6430,22 @@
        "description": ""
       },
       {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_serve_command_exists",
+       "target": "deploynator/__main__.py|deploynator/__main__.py::build_parser",
+       "call_sites": [
+        {
+         "line": 38,
+         "column": 15
+        }
+       ],
+       "description": ""
+      },
+      {
        "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::_server",
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPServer",
        "call_sites": [
         {
-         "line": 41,
+         "line": 48,
          "column": 15
         }
        ],
@@ -6291,7 +6456,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::_register_all",
        "call_sites": [
         {
-         "line": 46,
+         "line": 53,
          "column": 8
         }
        ],
@@ -6302,19 +6467,8 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 47,
+         "line": 54,
          "column": 23
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_initialize_and_list",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
-       "call_sites": [
-        {
-         "line": 47,
-         "column": 12
         }
        ],
        "description": ""
@@ -6358,7 +6512,7 @@
        "description": ""
       },
       {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_serve_command_exists",
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_release_no_formal_flag",
        "target": "deploynator/__main__.py|deploynator/__main__.py::build_parser",
        "call_sites": [
         {
@@ -6369,11 +6523,22 @@
        "description": ""
       },
       {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_serve_command_exists",
+       "target": "deploynator/__main__.py|deploynator/__main__.py::build_parser",
+       "call_sites": [
+        {
+         "line": 38,
+         "column": 15
+        }
+       ],
+       "description": ""
+      },
+      {
        "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::_server",
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPServer",
        "call_sites": [
         {
-         "line": 41,
+         "line": 48,
          "column": 15
         }
        ],
@@ -6384,7 +6549,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::_register_all",
        "call_sites": [
         {
-         "line": 46,
+         "line": 53,
          "column": 8
         }
        ],
@@ -6395,7 +6560,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 47,
+         "line": 54,
          "column": 23
         }
        ],
@@ -6406,7 +6571,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 47,
+         "line": 54,
          "column": 12
         }
        ],
@@ -6417,7 +6582,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 49,
+         "line": 56,
          "column": 23
         }
        ],
@@ -6428,7 +6593,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 49,
+         "line": 56,
          "column": 12
         }
        ],
@@ -6437,64 +6602,42 @@
       {
        "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::_register_all",
-       "call_sites": [
-        {
-         "line": 58,
-         "column": 8
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
-       "call_sites": [
-        {
-         "line": 59,
-         "column": 19
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
-       "call_sites": [
-        {
-         "line": 59,
-         "column": 8
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
-       "call_sites": [
-        {
-         "line": 60,
-         "column": 23
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
-       "call_sites": [
-        {
-         "line": 60,
-         "column": 12
-        }
-       ],
-       "description": ""
-      },
-      {
-       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
-       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
          "line": 65,
+         "column": 8
+        }
+       ],
+       "description": ""
+      },
+      {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
+       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
+       "call_sites": [
+        {
+         "line": 66,
+         "column": 19
+        }
+       ],
+       "description": ""
+      },
+      {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
+       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
+       "call_sites": [
+        {
+         "line": 66,
+         "column": 8
+        }
+       ],
+       "description": ""
+      },
+      {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
+       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
+       "call_sites": [
+        {
+         "line": 67,
          "column": 23
         }
        ],
@@ -6505,7 +6648,29 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 65,
+         "line": 67,
+         "column": 12
+        }
+       ],
+       "description": ""
+      },
+      {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
+       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
+       "call_sites": [
+        {
+         "line": 72,
+         "column": 23
+        }
+       ],
+       "description": ""
+      },
+      {
+       "source": "tests/test_cli_mcp.py|tests/test_cli_mcp.py::test_call_status_and_projects",
+       "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
+       "call_sites": [
+        {
+         "line": 72,
          "column": 12
         }
        ],
@@ -6516,7 +6681,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::_register_all",
        "call_sites": [
         {
-         "line": 74,
+         "line": 81,
          "column": 8
         }
        ],
@@ -6527,7 +6692,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 75,
+         "line": 82,
          "column": 19
         }
        ],
@@ -6538,7 +6703,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 75,
+         "line": 82,
          "column": 8
         }
        ],
@@ -6549,7 +6714,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 76,
+         "line": 83,
          "column": 23
         }
        ],
@@ -6560,7 +6725,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 76,
+         "line": 83,
          "column": 12
         }
        ],
@@ -6571,7 +6736,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::_register_all",
        "call_sites": [
         {
-         "line": 85,
+         "line": 92,
          "column": 8
         }
        ],
@@ -6582,7 +6747,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 86,
+         "line": 93,
          "column": 19
         }
        ],
@@ -6593,7 +6758,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 86,
+         "line": 93,
          "column": 8
         }
        ],
@@ -6604,7 +6769,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::MCPRequest",
        "call_sites": [
         {
-         "line": 87,
+         "line": 94,
          "column": 23
         }
        ],
@@ -6615,7 +6780,7 @@
        "target": "deploynator/_mcp_server.py|deploynator/_mcp_server.py::dispatch",
        "call_sites": [
         {
-         "line": 87,
+         "line": 94,
          "column": 12
         }
        ],
@@ -6680,7 +6845,7 @@
     }
    ],
    "layer": "utility",
-   "symbol_count": 65,
+   "symbol_count": 66,
    "top_symbols": [
     {
      "n": "MCPRequest",
@@ -6695,7 +6860,7 @@
      "k": "method"
     }
    ],
-   "top_symbols_more": 55,
+   "top_symbols_more": 56,
    "hub": false
   },
   {
@@ -6742,13 +6907,13 @@
      "qualified_name": "deploynator/_app.py::_auth_bitbucket",
      "reference_file": "deploynator/_app.py",
      "reference_start_line": 84,
-     "reference_end_line": 184
+     "reference_end_line": 192
     },
     {
      "qualified_name": "deploynator/_app.py::init_project",
      "reference_file": "deploynator/_app.py",
-     "reference_start_line": 185,
-     "reference_end_line": 261
+     "reference_start_line": 193,
+     "reference_end_line": 269
     }
    ],
    "source_cluster_ids": [],
@@ -6992,6 +7157,9 @@
       "tests/test_receipt.py::test_override_changes_evidence_and_confidence",
       "tests/test_receipt.py::test_test_docs_edges_from_toml",
       "tests/test_receipt.py::test_no_test_docs_flag_drops_edges",
+      "tests/test_receipt.py::test_formal_edge_from_toml",
+      "tests/test_receipt.py::test_formal_default_command",
+      "tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
       "tests/test_receipt.py::_DeployFixture",
       "tests/test_receipt.py::__init__",
       "tests/test_receipt.py::_make_repo",
@@ -7049,13 +7217,13 @@
        "qualified_name": "deploynator/_app.py::_auth_bitbucket",
        "reference_file": "deploynator/_app.py",
        "reference_start_line": 84,
-       "reference_end_line": 184
+       "reference_end_line": 192
       },
       {
        "qualified_name": "deploynator/_app.py::init_project",
        "reference_file": "deploynator/_app.py",
-       "reference_start_line": 185,
-       "reference_end_line": 261
+       "reference_start_line": 193,
+       "reference_end_line": 269
       }
      ],
      "source_cluster_ids": [],
@@ -7377,6 +7545,9 @@
         "tests/test_receipt.py::test_override_changes_evidence_and_confidence",
         "tests/test_receipt.py::test_test_docs_edges_from_toml",
         "tests/test_receipt.py::test_no_test_docs_flag_drops_edges",
+        "tests/test_receipt.py::test_formal_edge_from_toml",
+        "tests/test_receipt.py::test_formal_default_command",
+        "tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
         "tests/test_receipt.py::_DeployFixture",
         "tests/test_receipt.py::__init__",
         "tests/test_receipt.py::_make_repo",
@@ -7392,7 +7563,7 @@
      "components": [],
      "components_relations": [],
      "layer": "testing",
-     "symbol_count": 53,
+     "symbol_count": 56,
      "top_symbols": [
       {
        "n": "_config_git",
@@ -7407,7 +7578,7 @@
        "k": "method"
       }
      ],
-     "top_symbols_more": 49
+     "top_symbols_more": 52
     }
    ],
    "components_relations": [
@@ -7415,9 +7586,9 @@
      "relation": "calls into",
      "src_name": "tests",
      "dst_name": "deploynator",
-     "evidence": "5 imports, 88 calls across the boundary",
+     "evidence": "5 imports, 92 calls across the boundary",
      "import_count": 5,
-     "call_count": 88,
+     "call_count": 92,
      "key_edges": [
       {
        "source": "tests/test_git_sync.py|tests/test_git_sync.py::test_branch_exists_is_behind",
@@ -8066,7 +8237,7 @@
     }
    ],
    "layer": "utility",
-   "symbol_count": 213,
+   "symbol_count": 216,
    "top_symbols": [
     {
      "n": "DeploynatorApp",
@@ -8081,7 +8252,7 @@
      "k": "method"
     }
    ],
-   "top_symbols_more": 176,
+   "top_symbols_more": 179,
    "hub": false
   },
   {
@@ -8259,6 +8430,8 @@
       "tests/test_path_deploy.py::test_v_prefix",
       "tests/test_path_deploy.py::TestTomlVersionFile",
       "tests/test_path_deploy.py::test_write_pyproject_toml",
+      "tests/test_path_deploy.py::TestTagCollision",
+      "tests/test_path_deploy.py::test_collision_bumps_version_before_write",
       "tests/test_path_deploy.py::TestPathDirectRelease",
       "tests/test_path_deploy.py::test_release_by_path_dry_run",
       "tests/test_path_deploy.py::test_no_platforms_pushes_to_origin",
@@ -8555,6 +8728,8 @@
         "tests/test_path_deploy.py::test_v_prefix",
         "tests/test_path_deploy.py::TestTomlVersionFile",
         "tests/test_path_deploy.py::test_write_pyproject_toml",
+        "tests/test_path_deploy.py::TestTagCollision",
+        "tests/test_path_deploy.py::test_collision_bumps_version_before_write",
         "tests/test_path_deploy.py::TestPathDirectRelease",
         "tests/test_path_deploy.py::test_release_by_path_dry_run",
         "tests/test_path_deploy.py::test_no_platforms_pushes_to_origin",
@@ -8600,7 +8775,7 @@
      "components": [],
      "components_relations": [],
      "layer": "testing",
-     "symbol_count": 88,
+     "symbol_count": 90,
      "top_symbols": [
       {
        "n": "TestProjectDiscovery",
@@ -8615,7 +8790,7 @@
        "k": "method"
       }
      ],
-     "top_symbols_more": 81
+     "top_symbols_more": 83
     }
    ],
    "components_relations": [
@@ -8623,9 +8798,9 @@
      "relation": "calls into",
      "src_name": "tests",
      "dst_name": "deploynator",
-     "evidence": "13 imports, 96 calls across the boundary",
-     "import_count": 13,
-     "call_count": 96,
+     "evidence": "14 imports, 97 calls across the boundary",
+     "import_count": 14,
+     "call_count": 97,
      "key_edges": [
       {
        "source": "tests/test_deploy.py|tests/test_deploy.py::test_install_dependencies_file_not_found",
@@ -9274,7 +9449,7 @@
     }
    ],
    "layer": "testing",
-   "symbol_count": 124,
+   "symbol_count": 126,
    "top_symbols": [
     {
      "n": "Platform",
@@ -9289,7 +9464,7 @@
      "k": "method"
     }
    ],
-   "top_symbols_more": 113,
+   "top_symbols_more": 115,
    "hub": false
   },
   {
@@ -10228,9 +10403,9 @@
    "relation": "calls into",
    "src_name": "deploynator: _toml",
    "dst_name": "deploynator: _receipt",
-   "evidence": "7 imports, 67 calls across the boundary",
+   "evidence": "7 imports, 69 calls across the boundary",
    "import_count": 7,
-   "call_count": 67,
+   "call_count": 69,
    "key_edges": [
     {
      "source": "deploynator/_pypi.py|deploynator/_pypi.py::save_pypirc",
@@ -11182,9 +11357,9 @@
    "relation": "depends on",
    "src_name": "deploynator: _toml",
    "dst_name": "deploynator: _changelog",
-   "evidence": "51 imports, 48 calls across the boundary",
-   "import_count": 51,
-   "call_count": 48,
+   "evidence": "55 imports, 52 calls across the boundary",
+   "import_count": 55,
+   "call_count": 52,
    "key_edges": [
     {
      "source": "deploynator/_toml.py|deploynator/_toml.py::list_make_targets",
@@ -11202,7 +11377,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 226,
+       "line": 230,
        "column": 36
       }
      ],
@@ -11295,7 +11470,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 226,
+       "line": 230,
        "column": 36
       }
      ],
@@ -11806,6 +11981,28 @@
       }
      ],
      "description": ""
+    },
+    {
+     "source": "tests/test_runner.py|tests/test_runner.py::test_disabled_by_default_is_a_pass",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 180,
+       "column": 25
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_runner.py|tests/test_runner.py::test_enabled_passing_command",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 189,
+       "column": 25
+      }
+     ],
+     "description": ""
     }
    ]
   },
@@ -11903,7 +12100,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 191,
+       "line": 193,
        "column": 8
       }
      ],
@@ -11914,7 +12111,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::interactive_menu",
      "call_sites": [
       {
-       "line": 191,
+       "line": 193,
        "column": 8
       }
      ],
@@ -11925,7 +12122,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 197,
+       "line": 199,
        "column": 10
       }
      ],
@@ -11936,7 +12133,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::release",
      "call_sites": [
       {
-       "line": 210,
+       "line": 212,
        "column": 18
       }
      ],
@@ -11996,7 +12193,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 191,
+       "line": 193,
        "column": 8
       }
      ],
@@ -12007,7 +12204,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::interactive_menu",
      "call_sites": [
       {
-       "line": 191,
+       "line": 193,
        "column": 8
       }
      ],
@@ -12018,7 +12215,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 197,
+       "line": 199,
        "column": 10
       }
      ],
@@ -12029,7 +12226,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::release",
      "call_sites": [
       {
-       "line": 210,
+       "line": 212,
        "column": 18
       }
      ],
@@ -12040,7 +12237,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::start_branch",
      "call_sites": [
       {
-       "line": 243,
+       "line": 246,
        "column": 17
       }
      ],
@@ -12051,7 +12248,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::auth_login",
      "call_sites": [
       {
-       "line": 254,
+       "line": 257,
        "column": 22
       }
      ],
@@ -12062,7 +12259,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::auth_status",
      "call_sites": [
       {
-       "line": 258,
+       "line": 261,
        "column": 21
       }
      ],
@@ -12073,7 +12270,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::generate_docs",
      "call_sites": [
       {
-       "line": 265,
+       "line": 268,
        "column": 13
       }
      ],
@@ -12084,7 +12281,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::init_project",
      "call_sites": [
       {
-       "line": 269,
+       "line": 272,
        "column": 17
       }
      ],
@@ -12095,7 +12292,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::status",
      "call_sites": [
       {
-       "line": 273,
+       "line": 276,
        "column": 15
       }
      ],
@@ -12106,7 +12303,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::list_projects",
      "call_sites": [
       {
-       "line": 278,
+       "line": 281,
        "column": 19
       }
      ],
@@ -12117,7 +12314,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::generate_ci",
      "call_sites": [
       {
-       "line": 289,
+       "line": 292,
        "column": 18
       }
      ],
@@ -12128,7 +12325,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::install_deps",
      "call_sites": [
       {
-       "line": 298,
+       "line": 301,
        "column": 19
       }
      ],
@@ -12139,7 +12336,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::install_packages",
      "call_sites": [
       {
-       "line": 302,
+       "line": 305,
        "column": 22
       }
      ],
@@ -12150,7 +12347,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::interactive_menu",
      "call_sites": [
       {
-       "line": 307,
+       "line": 310,
        "column": 8
       }
      ],
@@ -12249,7 +12446,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 40,
+       "line": 47,
        "column": 14
       }
      ],
@@ -12479,7 +12676,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 82,
+       "line": 84,
        "column": 16
       }
      ],
@@ -12490,7 +12687,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 95,
+       "line": 97,
        "column": 16
       }
      ],
@@ -12501,7 +12698,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 284,
+       "line": 287,
        "column": 19
       }
      ],
@@ -12539,7 +12736,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 82,
+       "line": 84,
        "column": 16
       }
      ],
@@ -12550,7 +12747,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 95,
+       "line": 97,
        "column": 16
       }
      ],
@@ -12561,7 +12758,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 284,
+       "line": 287,
        "column": 19
       }
      ],
@@ -12604,7 +12801,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 190,
+       "line": 192,
        "column": 17
       }
      ],
@@ -12615,7 +12812,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 196,
+       "line": 198,
        "column": 13
       }
      ],
@@ -12637,7 +12834,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 40,
+       "line": 47,
        "column": 29
       }
      ],
@@ -12697,7 +12894,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 190,
+       "line": 192,
        "column": 17
       }
      ],
@@ -12708,7 +12905,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 196,
+       "line": 198,
        "column": 13
       }
      ],
@@ -12730,7 +12927,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 40,
+       "line": 47,
        "column": 29
       }
      ],
@@ -12830,16 +13027,16 @@
    "relation": "calls into",
    "src_name": "deploynator: _receipt",
    "dst_name": "deploynator: _toml",
-   "evidence": "10 imports, 30 calls across the boundary",
-   "import_count": 10,
-   "call_count": 30,
+   "evidence": "13 imports, 36 calls across the boundary",
+   "import_count": 13,
+   "call_count": 36,
    "key_edges": [
     {
      "source": "deploynator/_app.py|deploynator/_app.py::init_project",
      "target": "deploynator/_toml.py|deploynator/_toml.py::detect_test_commands",
      "call_sites": [
       {
-       "line": 218,
+       "line": 226,
        "column": 27
       }
      ],
@@ -12850,7 +13047,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::_has_python_tests",
      "call_sites": [
       {
-       "line": 222,
+       "line": 230,
        "column": 24
       }
      ],
@@ -12861,7 +13058,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::load_toml_config",
      "call_sites": [
       {
-       "line": 414,
+       "line": 423,
        "column": 35
       }
      ],
@@ -12880,18 +13077,18 @@
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_docs.py|deploynator/_docs.py::DocsRunner",
+     "target": "deploynator/_runner.py|deploynator/_runner.py::FormalRunner",
      "call_sites": [
       {
        "line": 91,
-       "column": 21
+       "column": 23
       }
      ],
      "description": ""
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_pypi.py|deploynator/_pypi.py::PyPIRunner",
+     "target": "deploynator/_docs.py|deploynator/_docs.py::DocsRunner",
      "call_sites": [
       {
        "line": 92,
@@ -12902,22 +13099,22 @@
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_deb.py|deploynator/_deb.py::DebRunner",
+     "target": "deploynator/_pypi.py|deploynator/_pypi.py::PyPIRunner",
      "call_sites": [
       {
        "line": 93,
-       "column": 20
+       "column": 21
       }
      ],
      "description": ""
     },
     {
-     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
-     "target": "deploynator/_toml.py|deploynator/_toml.py::load_toml_config",
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
+     "target": "deploynator/_deb.py|deploynator/_deb.py::DebRunner",
      "call_sites": [
       {
-       "line": 211,
-       "column": 23
+       "line": 94,
+       "column": 20
       }
      ],
      "description": ""
@@ -12932,7 +13129,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::detect_test_commands",
      "call_sites": [
       {
-       "line": 218,
+       "line": 226,
        "column": 27
       }
      ],
@@ -12943,7 +13140,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::_has_python_tests",
      "call_sites": [
       {
-       "line": 222,
+       "line": 230,
        "column": 24
       }
      ],
@@ -12954,7 +13151,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::load_toml_config",
      "call_sites": [
       {
-       "line": 414,
+       "line": 423,
        "column": 35
       }
      ],
@@ -12973,18 +13170,18 @@
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_docs.py|deploynator/_docs.py::DocsRunner",
+     "target": "deploynator/_runner.py|deploynator/_runner.py::FormalRunner",
      "call_sites": [
       {
        "line": 91,
-       "column": 21
+       "column": 23
       }
      ],
      "description": ""
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_pypi.py|deploynator/_pypi.py::PyPIRunner",
+     "target": "deploynator/_docs.py|deploynator/_docs.py::DocsRunner",
      "call_sites": [
       {
        "line": 92,
@@ -12995,10 +13192,21 @@
     },
     {
      "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
-     "target": "deploynator/_deb.py|deploynator/_deb.py::DebRunner",
+     "target": "deploynator/_pypi.py|deploynator/_pypi.py::PyPIRunner",
      "call_sites": [
       {
        "line": 93,
+       "column": 21
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::__init__",
+     "target": "deploynator/_deb.py|deploynator/_deb.py::DebRunner",
+     "call_sites": [
+      {
+       "line": 94,
        "column": 20
       }
      ],
@@ -13009,7 +13217,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::load_toml_config",
      "call_sites": [
       {
-       "line": 211,
+       "line": 215,
        "column": 23
       }
      ],
@@ -13020,7 +13228,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 255,
+       "line": 266,
        "column": 29
       }
      ],
@@ -13031,7 +13239,18 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 269,
+       "line": 280,
+       "column": 29
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
+     "target": "deploynator/_deb.py|deploynator/_deb.py::run",
+     "call_sites": [
+      {
+       "line": 294,
        "column": 26
       }
      ],
@@ -13042,7 +13261,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::is_deb_project",
      "call_sites": [
       {
-       "line": 410,
+       "line": 432,
        "column": 42
       }
      ],
@@ -13053,7 +13272,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 418,
+       "line": 440,
        "column": 41
       }
      ],
@@ -13064,7 +13283,7 @@
      "target": "deploynator/_pypi.py|deploynator/_pypi.py::is_packaging_project",
      "call_sites": [
       {
-       "line": 557,
+       "line": 579,
        "column": 50
       }
      ],
@@ -13075,7 +13294,7 @@
      "target": "deploynator/_pypi.py|deploynator/_pypi.py::has_credentials",
      "call_sites": [
       {
-       "line": 560,
+       "line": 582,
        "column": 21
       }
      ],
@@ -13086,7 +13305,7 @@
      "target": "deploynator/_pypi.py|deploynator/_pypi.py::prompt_for_credentials",
      "call_sites": [
       {
-       "line": 561,
+       "line": 583,
        "column": 24
       }
      ],
@@ -13097,7 +13316,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 569,
+       "line": 591,
        "column": 34
       }
      ],
@@ -13108,7 +13327,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 587,
+       "line": 609,
        "column": 30
       }
      ],
@@ -13119,7 +13338,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 623,
+       "line": 645,
        "column": 21
       }
      ],
@@ -13130,7 +13349,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 651,
+       "line": 673,
        "column": 21
       }
      ],
@@ -13141,7 +13360,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 662,
+       "line": 684,
        "column": 12
       }
      ],
@@ -13152,7 +13371,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 671,
+       "line": 693,
        "column": 12
       }
      ],
@@ -13163,7 +13382,7 @@
      "target": "deploynator/_toml.py|deploynator/_toml.py::load_toml_config",
      "call_sites": [
       {
-       "line": 794,
+       "line": 816,
        "column": 23
       }
      ],
@@ -13174,7 +13393,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 798,
+       "line": 820,
        "column": 19
       }
      ],
@@ -13185,7 +13404,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 803,
+       "line": 825,
        "column": 21
       }
      ],
@@ -13196,7 +13415,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 816,
+       "line": 838,
        "column": 29
       }
      ],
@@ -13207,7 +13426,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 818,
+       "line": 840,
        "column": 33
       }
      ],
@@ -13218,7 +13437,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 830,
+       "line": 852,
        "column": 21
       }
      ],
@@ -13229,7 +13448,7 @@
      "target": "deploynator/_deb.py|deploynator/_deb.py::run",
      "call_sites": [
       {
-       "line": 842,
+       "line": 864,
        "column": 29
       }
      ],
@@ -13253,6 +13472,50 @@
       {
        "line": 282,
        "column": 23
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_edge_from_toml",
+     "target": "deploynator/_toml.py|deploynator/_toml.py::TomlConfig",
+     "call_sites": [
+      {
+       "line": 298,
+       "column": 23
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_default_command",
+     "target": "deploynator/_toml.py|deploynator/_toml.py::TomlConfig",
+     "call_sites": [
+      {
+       "line": 310,
+       "column": 23
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
+     "target": "deploynator/_toml.py|deploynator/_toml.py::TomlConfig",
+     "call_sites": [
+      {
+       "line": 320,
+       "column": 26
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
+     "target": "deploynator/_toml.py|deploynator/_toml.py::TomlConfig",
+     "call_sites": [
+      {
+       "line": 327,
+       "column": 37
       }
      ],
      "description": ""
@@ -13283,7 +13546,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 266,
+       "line": 274,
        "column": 27
       }
      ],
@@ -13294,7 +13557,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 323,
+       "line": 331,
        "column": 16
       }
      ],
@@ -13305,7 +13568,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::CommitMessage",
      "call_sites": [
       {
-       "line": 341,
+       "line": 349,
        "column": 21
       }
      ],
@@ -13316,7 +13579,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 371,
+       "line": 379,
        "column": 25
       }
      ],
@@ -13327,7 +13590,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 398,
+       "line": 407,
        "column": 16
       }
      ],
@@ -13338,7 +13601,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::ProjectConfig",
      "call_sites": [
       {
-       "line": 418,
+       "line": 427,
        "column": 32
       }
      ],
@@ -13349,7 +13612,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::VersionConfig",
      "call_sites": [
       {
-       "line": 422,
+       "line": 431,
        "column": 32
       }
      ],
@@ -13376,7 +13639,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 266,
+       "line": 274,
        "column": 27
       }
      ],
@@ -13387,7 +13650,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 323,
+       "line": 331,
        "column": 16
       }
      ],
@@ -13398,7 +13661,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::CommitMessage",
      "call_sites": [
       {
-       "line": 341,
+       "line": 349,
        "column": 21
       }
      ],
@@ -13409,7 +13672,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 371,
+       "line": 379,
        "column": 25
       }
      ],
@@ -13420,7 +13683,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 398,
+       "line": 407,
        "column": 16
       }
      ],
@@ -13431,7 +13694,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::ProjectConfig",
      "call_sites": [
       {
-       "line": 418,
+       "line": 427,
        "column": 32
       }
      ],
@@ -13442,7 +13705,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::VersionConfig",
      "call_sites": [
       {
-       "line": 422,
+       "line": 431,
        "column": 32
       }
      ],
@@ -13453,7 +13716,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 436,
+       "line": 445,
        "column": 20
       }
      ],
@@ -13464,7 +13727,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 445,
+       "line": 454,
        "column": 29
       }
      ],
@@ -13475,7 +13738,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 453,
+       "line": 462,
        "column": 29
       }
      ],
@@ -13486,7 +13749,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::from_string",
      "call_sites": [
       {
-       "line": 488,
+       "line": 497,
        "column": 37
       }
      ],
@@ -13497,7 +13760,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 642,
+       "line": 652,
        "column": 31
       }
      ],
@@ -13508,7 +13771,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 646,
+       "line": 656,
        "column": 20
       }
      ],
@@ -13519,7 +13782,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 690,
+       "line": 702,
        "column": 31
       }
      ],
@@ -13530,7 +13793,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 694,
+       "line": 706,
        "column": 20
       }
      ],
@@ -13541,7 +13804,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 717,
+       "line": 729,
        "column": 31
       }
      ],
@@ -13552,7 +13815,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::valid_types",
      "call_sites": [
       {
-       "line": 721,
+       "line": 733,
        "column": 20
       }
      ],
@@ -13585,7 +13848,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 142,
+       "line": 145,
        "column": 30
       }
      ],
@@ -13596,7 +13859,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 158,
+       "line": 161,
        "column": 21
       }
      ],
@@ -13607,7 +13870,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 203,
+       "line": 207,
        "column": 19
       }
      ],
@@ -13618,7 +13881,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 214,
+       "line": 218,
        "column": 19
       }
      ],
@@ -13629,7 +13892,7 @@
      "target": "deploynator/_semver.py|deploynator/_semver.py::get_current_version",
      "call_sites": [
       {
-       "line": 230,
+       "line": 237,
        "column": 26
       }
      ],
@@ -13640,7 +13903,7 @@
      "target": "deploynator/_semver.py|deploynator/_semver.py::determine_bump",
      "call_sites": [
       {
-       "line": 231,
+       "line": 238,
        "column": 33
       }
      ],
@@ -13651,8 +13914,19 @@
      "target": "deploynator/_semver.py|deploynator/_semver.py::calculate_next_version",
      "call_sites": [
       {
-       "line": 232,
+       "line": 239,
        "column": 22
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
+     "target": "deploynator/_models.py|deploynator/_models.py::VersionInfo",
+     "call_sites": [
+      {
+       "line": 243,
+       "column": 26
       }
      ],
      "description": ""
@@ -13662,7 +13936,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 243,
+       "line": 254,
        "column": 40
       }
      ],
@@ -13673,7 +13947,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 258,
+       "line": 269,
        "column": 27
       }
      ],
@@ -13684,7 +13958,18 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 289,
+       "line": 283,
+       "column": 27
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
+     "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
+     "call_sites": [
+      {
+       "line": 314,
        "column": 19
       }
      ],
@@ -13695,7 +13980,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 300,
+       "line": 325,
        "column": 19
       }
      ],
@@ -13706,7 +13991,7 @@
      "target": "deploynator/_semver.py|deploynator/_semver.py::write_version_file",
      "call_sites": [
       {
-       "line": 309,
+       "line": 334,
        "column": 16
       }
      ],
@@ -13717,7 +14002,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 336,
+       "line": 361,
        "column": 36
       }
      ],
@@ -13728,7 +14013,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::CommitMessage",
      "call_sites": [
       {
-       "line": 339,
+       "line": 364,
        "column": 21
       }
      ],
@@ -13739,40 +14024,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 356,
-       "column": 27
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
-     "target": "deploynator/_models.py|deploynator/_models.py::parse",
-     "call_sites": [
-      {
-       "line": 368,
-       "column": 30
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
-     "target": "deploynator/_models.py|deploynator/_models.py::VersionInfo",
-     "call_sites": [
-      {
-       "line": 369,
-       "column": 31
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
-     "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
-     "call_sites": [
-      {
-       "line": 374,
+       "line": 381,
        "column": 27
       }
      ],
@@ -13783,7 +14035,18 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 423,
+       "line": 396,
+       "column": 27
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "deploynator/_deploy.py|deploynator/_deploy.py::_deploy_impl",
+     "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
+     "call_sites": [
+      {
+       "line": 445,
        "column": 31
       }
      ],
@@ -13794,7 +14057,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 474,
+       "line": 496,
        "column": 49
       }
      ],
@@ -13805,7 +14068,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 475,
+       "line": 497,
        "column": 40
       }
      ],
@@ -13816,7 +14079,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 478,
+       "line": 500,
        "column": 20
       }
      ],
@@ -13827,7 +14090,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 488,
+       "line": 510,
        "column": 29
       }
      ],
@@ -13838,7 +14101,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 506,
+       "line": 528,
        "column": 40
       }
      ],
@@ -13849,7 +14112,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::ReleaseInfo",
      "call_sites": [
       {
-       "line": 516,
+       "line": 538,
        "column": 22
       }
      ],
@@ -13860,7 +14123,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 547,
+       "line": 569,
        "column": 61
       }
      ],
@@ -13871,7 +14134,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::label",
      "call_sites": [
       {
-       "line": 550,
+       "line": 572,
        "column": 66
       }
      ],
@@ -13882,7 +14145,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 573,
+       "line": 595,
        "column": 35
       }
      ],
@@ -13893,7 +14156,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 590,
+       "line": 612,
        "column": 31
       }
      ],
@@ -13904,7 +14167,7 @@
      "target": "deploynator/_models.py|deploynator/_models.py::DeployResult",
      "call_sites": [
       {
-       "line": 603,
+       "line": 625,
        "column": 15
       }
      ],
@@ -13916,9 +14179,9 @@
    "relation": "calls into",
    "src_name": "deploynator: _receipt",
    "dst_name": "deploynator: _changelog",
-   "evidence": "9 imports, 28 calls across the boundary",
+   "evidence": "9 imports, 31 calls across the boundary",
    "import_count": 9,
-   "call_count": 28,
+   "call_count": 31,
    "key_edges": [
     {
      "source": "deploynator/_app.py|deploynator/_app.py::__init__",
@@ -13958,7 +14221,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::write_changelog",
      "call_sites": [
       {
-       "line": 311,
+       "line": 319,
        "column": 12
       }
      ],
@@ -13969,7 +14232,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::generate_from_messages",
      "call_sites": [
       {
-       "line": 332,
+       "line": 340,
        "column": 20
       }
      ],
@@ -14002,7 +14265,7 @@
      "target": "deploynator/_readme.py|deploynator/_readme.py::ensure_deployed_footer",
      "call_sites": [
       {
-       "line": 284,
+       "line": 309,
        "column": 23
       }
      ],
@@ -14051,7 +14314,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::write_changelog",
      "call_sites": [
       {
-       "line": 311,
+       "line": 319,
        "column": 12
       }
      ],
@@ -14062,7 +14325,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::generate_from_messages",
      "call_sites": [
       {
-       "line": 332,
+       "line": 340,
        "column": 20
       }
      ],
@@ -14095,7 +14358,7 @@
      "target": "deploynator/_readme.py|deploynator/_readme.py::ensure_deployed_footer",
      "call_sites": [
       {
-       "line": 284,
+       "line": 309,
        "column": 23
       }
      ],
@@ -14106,7 +14369,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::generate_from_log",
      "call_sites": [
       {
-       "line": 312,
+       "line": 337,
        "column": 28
       }
      ],
@@ -14117,7 +14380,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::write_changelog",
      "call_sites": [
       {
-       "line": 349,
+       "line": 374,
        "column": 12
       }
      ],
@@ -14128,7 +14391,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::format_for_release",
      "call_sites": [
       {
-       "line": 454,
+       "line": 476,
        "column": 28
       }
      ],
@@ -14139,7 +14402,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 480,
+       "line": 502,
        "column": 25
       }
      ],
@@ -14150,7 +14413,7 @@
      "target": "deploynator/_changelog.py|deploynator/_changelog.py::format_for_release",
      "call_sites": [
       {
-       "line": 515,
+       "line": 537,
        "column": 28
       }
      ],
@@ -14161,7 +14424,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 787,
+       "line": 809,
        "column": 21
       }
      ],
@@ -14205,7 +14468,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 605,
+       "line": 614,
        "column": 13
       }
      ],
@@ -14289,11 +14552,44 @@
      "description": ""
     },
     {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_edge_from_toml",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 295,
+       "column": 17
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_default_command",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 307,
+       "column": 17
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_receipt.py|tests/test_receipt.py::test_formal_disabled_or_skipped_drops_edges",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 317,
+       "column": 17
+      }
+     ],
+     "description": ""
+    },
+    {
      "source": "tests/test_receipt.py|tests/test_receipt.py::test_dry_run_trace_writes_plan",
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 323,
+       "line": 360,
        "column": 17
       }
      ],
@@ -14304,7 +14600,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 352,
+       "line": 389,
        "column": 17
       }
      ],
@@ -14315,7 +14611,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 376,
+       "line": 413,
        "column": 17
       }
      ],
@@ -14430,9 +14726,9 @@
    "relation": "calls into",
    "src_name": "deploynator: _models",
    "dst_name": "deploynator: _receipt",
-   "evidence": "8 imports, 47 calls across the boundary",
-   "import_count": 8,
-   "call_count": 47,
+   "evidence": "9 imports, 50 calls across the boundary",
+   "import_count": 9,
+   "call_count": 50,
    "key_edges": [
     {
      "source": "deploynator/_semver.py|deploynator/_semver.py::write_version_file",
@@ -14763,7 +15059,7 @@
      "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
      "call_sites": [
       {
-       "line": 12,
+       "line": 13,
        "column": 8
       }
      ],
@@ -14774,8 +15070,41 @@
      "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
      "call_sites": [
       {
-       "line": 45,
+       "line": 46,
        "column": 16
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+     "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
+     "call_sites": [
+      {
+       "line": 67,
+       "column": 16
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+     "target": "deploynator/_deploy.py|deploynator/_deploy.py::DeployOrchestrator",
+     "call_sites": [
+      {
+       "line": 73,
+       "column": 19
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+     "target": "deploynator/_deploy.py|deploynator/_deploy.py::deploy",
+     "call_sites": [
+      {
+       "line": 74,
+       "column": 18
       }
      ],
      "description": ""
@@ -14785,7 +15114,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 57,
+       "line": 91,
        "column": 18
       }
      ],
@@ -14796,7 +15125,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::release",
      "call_sites": [
       {
-       "line": 58,
+       "line": 92,
        "column": 18
       }
      ],
@@ -14807,7 +15136,7 @@
      "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
      "call_sites": [
       {
-       "line": 75,
+       "line": 109,
        "column": 16
       }
      ],
@@ -14818,7 +15147,7 @@
      "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
      "call_sites": [
       {
-       "line": 81,
+       "line": 115,
        "column": 16
       }
      ],
@@ -14829,7 +15158,7 @@
      "target": "deploynator/_deploy.py|deploynator/_deploy.py::DeployOrchestrator",
      "call_sites": [
       {
-       "line": 82,
+       "line": 116,
        "column": 19
       }
      ],
@@ -14840,7 +15169,7 @@
      "target": "deploynator/_deploy.py|deploynator/_deploy.py::deploy",
      "call_sites": [
       {
-       "line": 83,
+       "line": 117,
        "column": 18
       }
      ],
@@ -14851,7 +15180,7 @@
      "target": "deploynator/_receipt.py|deploynator/_receipt.py::write",
      "call_sites": [
       {
-       "line": 103,
+       "line": 137,
        "column": 16
       }
      ],
@@ -14862,7 +15191,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::DeploynatorApp",
      "call_sites": [
       {
-       "line": 104,
+       "line": 138,
        "column": 18
       }
      ],
@@ -14873,7 +15202,7 @@
      "target": "deploynator/_app.py|deploynator/_app.py::release",
      "call_sites": [
       {
-       "line": 105,
+       "line": 139,
        "column": 18
       }
      ],
@@ -15050,9 +15379,9 @@
    "relation": "calls into",
    "src_name": "deploynator: _models",
    "dst_name": "deploynator: _changelog",
-   "evidence": "10 imports, 17 calls across the boundary",
-   "import_count": 10,
-   "call_count": 17,
+   "evidence": "11 imports, 18 calls across the boundary",
+   "import_count": 11,
+   "call_count": 18,
    "key_edges": [
     {
      "source": "tests/test_deploy.py|tests/test_deploy.py::discovery",
@@ -15081,7 +15410,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 21,
+       "line": 22,
        "column": 26
       }
      ],
@@ -15092,7 +15421,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 30,
+       "line": 31,
        "column": 26
       }
      ],
@@ -15103,8 +15432,19 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 42,
+       "line": 43,
        "column": 26
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 73,
+       "column": 38
       }
      ],
      "description": ""
@@ -15114,7 +15454,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 57,
+       "line": 91,
        "column": 33
       }
      ],
@@ -15125,19 +15465,8 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 82,
+       "line": 116,
        "column": 38
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_name_wins_over_cwd_subdir",
-     "target": "deploynator/_config.py|deploynator/_config.py::create",
-     "call_sites": [
-      {
-       "line": 104,
-       "column": 33
       }
      ],
      "description": ""
@@ -15174,7 +15503,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 21,
+       "line": 22,
        "column": 26
       }
      ],
@@ -15185,7 +15514,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 30,
+       "line": 31,
        "column": 26
       }
      ],
@@ -15196,8 +15525,19 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 42,
+       "line": 43,
        "column": 26
+      }
+     ],
+     "description": ""
+    },
+    {
+     "source": "tests/test_path_deploy.py|tests/test_path_deploy.py::test_collision_bumps_version_before_write",
+     "target": "deploynator/_config.py|deploynator/_config.py::create",
+     "call_sites": [
+      {
+       "line": 73,
+       "column": 38
       }
      ],
      "description": ""
@@ -15207,7 +15547,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 57,
+       "line": 91,
        "column": 33
       }
      ],
@@ -15218,7 +15558,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 82,
+       "line": 116,
        "column": 38
       }
      ],
@@ -15229,7 +15569,7 @@
      "target": "deploynator/_config.py|deploynator/_config.py::create",
      "call_sites": [
       {
-       "line": 104,
+       "line": 138,
        "column": 33
       }
      ],

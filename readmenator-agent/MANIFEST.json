@@ -1,19 +1,19 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-10-21T13:08:58Z",
+  "generated_at": "2026-12-14T18:22:49Z",
   "project_root": ".",
   "project_name": "deploynator",
-  "git_commit": "e63143b99ea43bb9eea2131803c0c97c6b74b0d9",
+  "git_commit": "c5cd6390452b7d72027a99668c28c17c750b5cea",
   "git_branch": "main",
-  "source_fingerprint": "382543ca39f9b95b3a99583c2c9ef3e458c0f674ad67d8845f86b734dce69fd7",
+  "source_fingerprint": "ecca85b0622fa10ee7d525e0ffa03d64f27d7d9cbfc1fee526af23166301104f",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
   "files": 40,
-  "symbols": 581,
-  "imports": 442,
-  "calls": 2997,
+  "symbols": 599,
+  "imports": 462,
+  "calls": 3115,
   "inherits": 6,
-  "resolved_imports": 272,
+  "resolved_imports": 291,
   "security_findings": 0,
   "languages": {
     "py": 38,
@@ -46,18 +46,18 @@
   "documents": [
     {
       "path": "API.md",
-      "lines": 258,
-      "approx_tokens": 6370
+      "lines": 260,
+      "approx_tokens": 6420
     },
     {
       "path": "ARCHITECTURE.md",
       "lines": 147,
-      "approx_tokens": 2013
+      "approx_tokens": 2014
     },
     {
       "path": "CONCEPTS.md",
       "lines": 120,
-      "approx_tokens": 3775
+      "approx_tokens": 3805
     },
     {
       "path": "GOTCHAS.md",
@@ -67,12 +67,12 @@
     {
       "path": "INDEX.md",
       "lines": 44,
-      "approx_tokens": 906
+      "approx_tokens": 926
     },
     {
       "path": "KB_deploynator.md",
-      "lines": 417,
-      "approx_tokens": 6893
+      "lines": 421,
+      "approx_tokens": 6964
     },
     {
       "path": "KB_root.md",
@@ -81,13 +81,13 @@
     },
     {
       "path": "KB_tests.md",
-      "lines": 420,
-      "approx_tokens": 7427
+      "lines": 435,
+      "approx_tokens": 7786
     },
     {
       "path": "MEMORY.md",
-      "lines": 102,
-      "approx_tokens": 1680
+      "lines": 103,
+      "approx_tokens": 1768
     },
     {
       "path": "SECURITY.md",
@@ -97,12 +97,12 @@
     {
       "path": "SYMBOLS.md",
       "lines": 500,
-      "approx_tokens": 12577
+      "approx_tokens": 12610
     },
     {
       "path": "SYMBOLS_p2.md",
-      "lines": 94,
-      "approx_tokens": 2542
+      "lines": 112,
+      "approx_tokens": 3015
     },
     {
       "path": "recipes/add-function.md",

@@ -11,8 +11,8 @@
 - Language: py
 - Symbols:
   - `build_parser` (function, line 16) `def build_parser()`
-  - `preprocess_argv` (function, line 151) `def preprocess_argv(argv)`
-  - `main` (function, line 185) `def main(argv)`
+  - `preprocess_argv` (function, line 153) `def preprocess_argv(argv)`
+  - `main` (function, line 187) `def main(argv)`
 - Depends on: `deploynator/__init__.py`, `deploynator/_config.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`
 - Imported by: `tests/test_cli_mcp.py`, `tests/test_install_example.py`
 
@@ -28,32 +28,32 @@
   - `_auth_github` (method, line 54) `def _auth_github()`
   - `_auth_gitlab` (method, line 67) `def _auth_gitlab()`
   - `_auth_bitbucket` (method, line 84) `def _auth_bitbucket()`
-  - `init_project` (method, line 185) `def init_project(self, project_path, name)`
-  - `start_branch` (method, line 262) `def start_branch(self, commit_type, description, project_path, project_name, remote)`
-  - `_is_path_like` (method, line 280) `def _is_path_like(value)`
-  - `_looks_like_path` (method, line 284) `def _looks_like_path(value)`
-  - `_resolve_project_path` (method, line 291) `def _resolve_project_path(self, project_name)`
-  - `_smart_prepare` (method, line 303) `def _smart_prepare(self, base, changelog_content, dry_run)`
-  - `commit` (method, line 318) `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)`
-  - `_parse_release_message` (method, line 359) `def _parse_release_message(raw)`
-  - `release` (method, line 377) `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...`
-  - `generate_docs` (method, line 519) `def generate_docs(self, project_path, project_name)`
-  - `status` (method, line 525) `def status(self, project_path, project_name)`
-  - `list_projects` (method, line 545) `def list_projects(self, search_path)`
-  - `generate_ci` (method, line 550) `def generate_ci(self, project_name, all_projects)`
-  - `install_deps` (method, line 566) `def install_deps(self, project_name)`
-  - `install_packages` (method, line 577) `def install_packages(self, packages)`
-  - `interactive_menu` (method, line 604) `def interactive_menu(self)`
-  - `_interactive_release` (method, line 640) `def _interactive_release(self)`
-  - `_interactive_commit` (method, line 688) `def _interactive_commit(self)`
-  - `_interactive_start` (method, line 715) `def _interactive_start(self)`
-  - `_interactive_auth` (method, line 739) `def _interactive_auth(self)`
-  - `_interactive_auth_status` (method, line 762) `def _interactive_auth_status(self)`
-  - `_interactive_docs` (method, line 768) `def _interactive_docs(self)`
-  - `_interactive_ci` (method, line 775) `def _interactive_ci(self)`
-  - `_interactive_status` (method, line 784) `def _interactive_status(self)`
-  - `_interactive_init` (method, line 789) `def _interactive_init(self)`
-  - `_print_result` (method, line 795) `def _print_result(result)`
+  - `init_project` (method, line 193) `def init_project(self, project_path, name)`
+  - `start_branch` (method, line 270) `def start_branch(self, commit_type, description, project_path, project_name, remote)`
+  - `_is_path_like` (method, line 288) `def _is_path_like(value)`
+  - `_looks_like_path` (method, line 292) `def _looks_like_path(value)`
+  - `_resolve_project_path` (method, line 299) `def _resolve_project_path(self, project_name)`
+  - `_smart_prepare` (method, line 311) `def _smart_prepare(self, base, changelog_content, dry_run)`
+  - `commit` (method, line 326) `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)`
+  - `_parse_release_message` (method, line 367) `def _parse_release_message(raw)`
+  - `release` (method, line 385) `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...`
+  - `generate_docs` (method, line 529) `def generate_docs(self, project_path, project_name)`
+  - `status` (method, line 535) `def status(self, project_path, project_name)`
+  - `list_projects` (method, line 555) `def list_projects(self, search_path)`
+  - `generate_ci` (method, line 560) `def generate_ci(self, project_name, all_projects)`
+  - `install_deps` (method, line 576) `def install_deps(self, project_name)`
+  - `install_packages` (method, line 587) `def install_packages(self, packages)`
+  - `interactive_menu` (method, line 614) `def interactive_menu(self)`
+  - `_interactive_release` (method, line 650) `def _interactive_release(self)`
+  - `_interactive_commit` (method, line 700) `def _interactive_commit(self)`
+  - `_interactive_start` (method, line 727) `def _interactive_start(self)`
+  - `_interactive_auth` (method, line 751) `def _interactive_auth(self)`
+  - `_interactive_auth_status` (method, line 774) `def _interactive_auth_status(self)`
+  - `_interactive_docs` (method, line 780) `def _interactive_docs(self)`
+  - `_interactive_ci` (method, line 787) `def _interactive_ci(self)`
+  - `_interactive_status` (method, line 796) `def _interactive_status(self)`
+  - `_interactive_init` (method, line 801) `def _interactive_init(self)`
+  - `_print_result` (method, line 807) `def _print_result(result)`
 - Depends on: `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_git.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_toml.py`
 - Imported by: `deploynator/__init__.py`
 
@@ -114,22 +114,22 @@
   - `find_by_name` (method, line 63) `def find_by_name(self, name, search_path)`
   - `_load_single` (method, line 70) `def _load_single(yaml_path)`
   - `__init__` (method, line 84) `def __init__(self, config)`
-  - `_resolve_project_path` (method, line 96) `def _resolve_project_path(project, config)`
-  - `deploy` (method, line 113) `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
-  - `_deploy_impl` (method, line 180) `def _deploy_impl(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
-  - `_gh_release_in_repo` (method, line 612) `def _gh_release_in_repo(self, repo_path, project_name, version, notes, branch)`
-  - `_gh_upload_assets` (method, line 645) `def _gh_upload_assets(self, repo_path, version, assets)`
-  - `_add_temp_remote` (method, line 660) `def _add_temp_remote(self, repo_path, name, url)`
-  - `_remove_temp_remote` (method, line 669) `def _remove_temp_remote(self, repo_path, name)`
-  - `_sync_dev_to_main` (method, line 678) `def _sync_dev_to_main(self, repo_path)`
-  - `_get_remote_url` (method, line 706) `def _get_remote_url(repo_path, pc)`
-  - `generate_workflows` (method, line 715) `def generate_workflows(self, project, output_dir)`
-  - `_ci_workflow_content` (method, line 734) `def _ci_workflow_content(self, project)`
-  - `_release_workflow_content` (method, line 755) `def _release_workflow_content(self, project)`
-  - `install_dependencies` (method, line 782) `def install_dependencies(self, project)`
-  - `integrate_readmenator` (method, line 792) `def integrate_readmenator(self, project_path)`
-  - `install_lazygit` (method, line 828) `def install_lazygit(self)`
-  - `_listed` (function, line 320) `def _listed(files)`
+  - `_resolve_project_path` (method, line 97) `def _resolve_project_path(project, config)`
+  - `deploy` (method, line 114) `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
+  - `_deploy_impl` (method, line 183) `def _deploy_impl(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
+  - `_gh_release_in_repo` (method, line 634) `def _gh_release_in_repo(self, repo_path, project_name, version, notes, branch)`
+  - `_gh_upload_assets` (method, line 667) `def _gh_upload_assets(self, repo_path, version, assets)`
+  - `_add_temp_remote` (method, line 682) `def _add_temp_remote(self, repo_path, name, url)`
+  - `_remove_temp_remote` (method, line 691) `def _remove_temp_remote(self, repo_path, name)`
+  - `_sync_dev_to_main` (method, line 700) `def _sync_dev_to_main(self, repo_path)`
+  - `_get_remote_url` (method, line 728) `def _get_remote_url(repo_path, pc)`
+  - `generate_workflows` (method, line 737) `def generate_workflows(self, project, output_dir)`
+  - `_ci_workflow_content` (method, line 756) `def _ci_workflow_content(self, project)`
+  - `_release_workflow_content` (method, line 777) `def _release_workflow_content(self, project)`
+  - `install_dependencies` (method, line 804) `def install_dependencies(self, project)`
+  - `integrate_readmenator` (method, line 814) `def integrate_readmenator(self, project_path)`
+  - `install_lazygit` (method, line 850) `def install_lazygit(self)`
+  - `_listed` (function, line 345) `def _listed(files)`
 - Depends on: `deploynator/_changelog.py`, `deploynator/_config.py`, `deploynator/_deb.py`, `deploynator/_docs.py`, `deploynator/_git.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_pypi.py`, `deploynator/_readme.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `deploynator/_semver.py`, `deploynator/_toml.py`
 - Imported by: `deploynator/_app.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_deploy.py`, `tests/test_git_sync.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`, `tests/test_pypi.py`, `tests/test_receipt.py`
 
@@ -340,8 +340,8 @@
   - `_build_step` (function, line 462) `def _build_step(label, caller, error, started_at, started, secrets)`
   - `default_receipt_path` (function, line 476) `def default_receipt_path(base_dir, project, mode, status, version)`
   - `build_receipt_from_result` (function, line 491) `def build_receipt_from_result(receipt, result, error)`
-  - `build_plan` (function, line 510) `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version)`
-  - `_platform_cli` (function, line 604) `def _platform_cli(label)`
+  - `build_plan` (function, line 510) `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version, run_formal)`
+  - `_platform_cli` (function, line 613) `def _platform_cli(label)`
   - `to_dict` (method, line 114) `def to_dict(self)`
   - `to_dict` (method, line 132) `def to_dict(self)`
   - `to_dict` (method, line 145) `def to_dict(self)`
@@ -373,12 +373,16 @@
 - Imported by: `deploynator/_deploy.py`, `tests/test_receipt.py`
 
 ## deploynator/_runner.py
+- Doc: FormalRunner: Runs the project's formal verification when [formal] enabled = true.
 - Layer: utility
 - Language: py
 - Symbols:
   - `TestRunner` (class, line 11) `class TestRunner`
+  - `FormalRunner` (class, line 57) `class FormalRunner`
   - `__init__` (method, line 12) `def __init__(self, config)`
   - `run` (method, line 15) `def run(self, project_path, toml)`
+  - `__init__` (method, line 65) `def __init__(self, config)`
+  - `run` (method, line 68) `def run(self, project_path, toml)`
 - Depends on: `deploynator/_config.py`, `deploynator/_toml.py`
 - Imported by: `deploynator/_deploy.py`, `tests/test_runner.py`
 
@@ -410,8 +414,8 @@
   - `detect_test_commands` (function, line 101) `def detect_test_commands(project_path)`
   - `_auto_toml_config` (function, line 150) `def _auto_toml_config(project_path)`
   - `TomlConfig` (class, line 177) `class TomlConfig`
-  - `_clamp_timeout` (function, line 209) `def _clamp_timeout(value)`
-  - `load_toml_config` (function, line 217) `def load_toml_config(project_path)`
-  - `__post_init__` (method, line 200) `def __post_init__(self)`
+  - `_clamp_timeout` (function, line 213) `def _clamp_timeout(value)`
+  - `load_toml_config` (function, line 221) `def load_toml_config(project_path)`
+  - `__post_init__` (method, line 203) `def __post_init__(self)`
 - Depends on: `deploynator/_config.py`
 - Imported by: `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_deploy.py`, `deploynator/_docs.py`, `deploynator/_pypi.py`, `deploynator/_runner.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_init.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`

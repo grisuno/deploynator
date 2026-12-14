@@ -21,7 +21,7 @@ root groups 1 files (py) around main. example: use deploynator programmatically 
 
 ## tests (2.3)
 
-tests groups 3 files (py) around TestCliMode, test_bare_invokes_interactive, test_explicit_interactive_still_works, test_release_flags_headless, test_serve_command_exists. RED: bare = interactive, flags = headless + MCP server.
+tests groups 3 files (py) around TestCliMode, test_bare_invokes_interactive, test_explicit_interactive_still_works, test_release_flags_headless, test_release_no_formal_flag. RED: bare = interactive, flags = headless + MCP server.
 
 **Files**:
 

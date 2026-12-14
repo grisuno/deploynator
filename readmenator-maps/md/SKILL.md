@@ -28,6 +28,12 @@ Agent ──MCP tools──> deploynator-mcp ──> release headless (~200 toke
 
 MCP es la vía primaria en harnesses (claude code, codex, opencode). CLI es fallback.
 
+## Docs
+
+Referencia escrita a mano en `docs/`: `quickstart.md`, `commands.md`,
+`configuration.md`, `release-flow.md`, `development.md`. Si algo no está ahí,
+la fuente es `deploynator/` (ver `readmenator-agent/INDEX.md`).
+
 ## Uso
 
 ```
@@ -118,6 +124,10 @@ version: {file: version.json, file_type: json}
 [tests]
 commands = ["python -m pytest tests/ -q"]
 timeout_s = 300
+[formal]
+enabled = false
+command = "canything formal ."
+timeout_s = 600
 [docs]
 auto = true
 command = "python -m readmenator . --rebuild"
@@ -137,10 +147,11 @@ command = "python -m readmenator . --rebuild"
 ## Pipeline
 
 1. tests (bloquea si falla, salvo `--no-test` / `dry_run` simula)
-2. docs readmenator (no bloquea, solo warning, salvo `--no-docs`)
-3. bump → version.json → changelog → commit → tag → push → release
-4. PyPI (solo si hay packaging + credenciales, salvo `--no-pypi`): limpia `dist/`, `python -m build`, `twine upload`. Falla → error.
-5. receipt (`--receipt [path]`, default `<cwd>/release-receipts/`): JSON con steps, comandos capturados (tails con tokens redactados) y edges.
+2. formal (solo si `[formal] enabled = true`: corre `command`, bloquea si falla, salvo `--no-formal`)
+3. docs readmenator (no bloquea, solo warning, salvo `--no-docs`)
+4. bump → version.json → changelog → commit → tag → push → release
+5. PyPI (solo si hay packaging + credenciales, salvo `--no-pypi`): limpia `dist/`, `python -m build`, `twine upload`. Falla → error.
+6. receipt (`--receipt [path]`, default `<cwd>/release-receipts/`): JSON con steps, comandos capturados (tails con tokens redactados) y edges.
 
 ## Receipts: evidencia, no prosa
 

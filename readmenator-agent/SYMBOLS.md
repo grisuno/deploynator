@@ -6,41 +6,41 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `main` | function | `app.py:12` | `def main()` |
 | `ensure_pkg` | function | `deploy.sh:22` | `` |
 | `build_parser` | function | `deploynator/__main__.py:16` | `def build_parser()` |
-| `main` | function | `deploynator/__main__.py:185` | `def main(argv)` |
-| `preprocess_argv` | function | `deploynator/__main__.py:151` | `def preprocess_argv(argv)` |
+| `main` | function | `deploynator/__main__.py:187` | `def main(argv)` |
+| `preprocess_argv` | function | `deploynator/__main__.py:153` | `def preprocess_argv(argv)` |
 | `DeploynatorApp` | class | `deploynator/_app.py:18` | `class DeploynatorApp` |
 | `__init__` | method | `deploynator/_app.py:19` | `def __init__(self, config, workdir)` |
 | `_auth_bitbucket` | method | `deploynator/_app.py:84` | `def _auth_bitbucket()` |
 | `_auth_github` | method | `deploynator/_app.py:54` | `def _auth_github()` |
 | `_auth_gitlab` | method | `deploynator/_app.py:67` | `def _auth_gitlab()` |
-| `_interactive_auth` | method | `deploynator/_app.py:739` | `def _interactive_auth(self)` |
-| `_interactive_auth_status` | method | `deploynator/_app.py:762` | `def _interactive_auth_status(self)` |
-| `_interactive_ci` | method | `deploynator/_app.py:775` | `def _interactive_ci(self)` |
-| `_interactive_commit` | method | `deploynator/_app.py:688` | `def _interactive_commit(self)` |
-| `_interactive_docs` | method | `deploynator/_app.py:768` | `def _interactive_docs(self)` |
-| `_interactive_init` | method | `deploynator/_app.py:789` | `def _interactive_init(self)` |
-| `_interactive_release` | method | `deploynator/_app.py:640` | `def _interactive_release(self)` |
-| `_interactive_start` | method | `deploynator/_app.py:715` | `def _interactive_start(self)` |
-| `_interactive_status` | method | `deploynator/_app.py:784` | `def _interactive_status(self)` |
-| `_is_path_like` | method | `deploynator/_app.py:280` | `def _is_path_like(value)` |
-| `_looks_like_path` | method | `deploynator/_app.py:284` | `def _looks_like_path(value)` |
-| `_parse_release_message` | method | `deploynator/_app.py:359` | `def _parse_release_message(raw)` |
-| `_print_result` | method | `deploynator/_app.py:795` | `def _print_result(result)` |
-| `_resolve_project_path` | method | `deploynator/_app.py:291` | `def _resolve_project_path(self, project_name)` |
-| `_smart_prepare` | method | `deploynator/_app.py:303` | `def _smart_prepare(self, base, changelog_content, dry_run)` |
+| `_interactive_auth` | method | `deploynator/_app.py:751` | `def _interactive_auth(self)` |
+| `_interactive_auth_status` | method | `deploynator/_app.py:774` | `def _interactive_auth_status(self)` |
+| `_interactive_ci` | method | `deploynator/_app.py:787` | `def _interactive_ci(self)` |
+| `_interactive_commit` | method | `deploynator/_app.py:700` | `def _interactive_commit(self)` |
+| `_interactive_docs` | method | `deploynator/_app.py:780` | `def _interactive_docs(self)` |
+| `_interactive_init` | method | `deploynator/_app.py:801` | `def _interactive_init(self)` |
+| `_interactive_release` | method | `deploynator/_app.py:650` | `def _interactive_release(self)` |
+| `_interactive_start` | method | `deploynator/_app.py:727` | `def _interactive_start(self)` |
+| `_interactive_status` | method | `deploynator/_app.py:796` | `def _interactive_status(self)` |
+| `_is_path_like` | method | `deploynator/_app.py:288` | `def _is_path_like(value)` |
+| `_looks_like_path` | method | `deploynator/_app.py:292` | `def _looks_like_path(value)` |
+| `_parse_release_message` | method | `deploynator/_app.py:367` | `def _parse_release_message(raw)` |
+| `_print_result` | method | `deploynator/_app.py:807` | `def _print_result(result)` |
+| `_resolve_project_path` | method | `deploynator/_app.py:299` | `def _resolve_project_path(self, project_name)` |
+| `_smart_prepare` | method | `deploynator/_app.py:311` | `def _smart_prepare(self, base, changelog_content, dry_run)` |
 | `auth_login` | method | `deploynator/_app.py:29` | `def auth_login(self, platforms)` |
 | `auth_status` | method | `deploynator/_app.py:43` | `def auth_status(self)` |
-| `commit` | method | `deploynator/_app.py:318` | `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)` |
-| `generate_ci` | method | `deploynator/_app.py:550` | `def generate_ci(self, project_name, all_projects)` |
-| `generate_docs` | method | `deploynator/_app.py:519` | `def generate_docs(self, project_path, project_name)` |
-| `init_project` | method | `deploynator/_app.py:185` | `def init_project(self, project_path, name)` |
-| `install_deps` | method | `deploynator/_app.py:566` | `def install_deps(self, project_name)` |
-| `install_packages` | method | `deploynator/_app.py:577` | `def install_packages(self, packages)` |
-| `interactive_menu` | method | `deploynator/_app.py:604` | `def interactive_menu(self)` |
-| `list_projects` | method | `deploynator/_app.py:545` | `def list_projects(self, search_path)` |
-| `release` | method | `deploynator/_app.py:377` | `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...` |
-| `start_branch` | method | `deploynator/_app.py:262` | `def start_branch(self, commit_type, description, project_path, project_name, remote)` |
-| `status` | method | `deploynator/_app.py:525` | `def status(self, project_path, project_name)` |
+| `commit` | method | `deploynator/_app.py:326` | `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)` |
+| `generate_ci` | method | `deploynator/_app.py:560` | `def generate_ci(self, project_name, all_projects)` |
+| `generate_docs` | method | `deploynator/_app.py:529` | `def generate_docs(self, project_path, project_name)` |
+| `init_project` | method | `deploynator/_app.py:193` | `def init_project(self, project_path, name)` |
+| `install_deps` | method | `deploynator/_app.py:576` | `def install_deps(self, project_name)` |
+| `install_packages` | method | `deploynator/_app.py:587` | `def install_packages(self, packages)` |
+| `interactive_menu` | method | `deploynator/_app.py:614` | `def interactive_menu(self)` |
+| `list_projects` | method | `deploynator/_app.py:555` | `def list_projects(self, search_path)` |
+| `release` | method | `deploynator/_app.py:385` | `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...` |
+| `start_branch` | method | `deploynator/_app.py:270` | `def start_branch(self, commit_type, description, project_path, project_name, remote)` |
+| `status` | method | `deploynator/_app.py:535` | `def status(self, project_path, project_name)` |
 | `ChangelogGenerator` | class | `deploynator/_changelog.py:11` | `class ChangelogGenerator` |
 | `__init__` | method | `deploynator/_changelog.py:12` | `def __init__(self, config)` |
 | `_collect_entries` | method | `deploynator/_changelog.py:47` | `def _collect_entries(self, repo_path, from_ref, to_ref)` |
@@ -69,25 +69,25 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `ProjectDiscovery` | class | `deploynator/_deploy.py:38` | `class ProjectDiscovery` |
 | `__init__` | method | `deploynator/_deploy.py:39` | `def __init__(self, config)` |
 | `__init__` | method | `deploynator/_deploy.py:84` | `def __init__(self, config)` |
-| `_add_temp_remote` | method | `deploynator/_deploy.py:660` | `def _add_temp_remote(self, repo_path, name, url)` |
-| `_ci_workflow_content` | method | `deploynator/_deploy.py:734` | `def _ci_workflow_content(self, project)` |
-| `_deploy_impl` | method | `deploynator/_deploy.py:180` | `def _deploy_impl(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...` |
-| `_get_remote_url` | method | `deploynator/_deploy.py:706` | `def _get_remote_url(repo_path, pc)` |
-| `_gh_release_in_repo` | method | `deploynator/_deploy.py:612` | `def _gh_release_in_repo(self, repo_path, project_name, version, notes, branch)` |
-| `_gh_upload_assets` | method | `deploynator/_deploy.py:645` | `def _gh_upload_assets(self, repo_path, version, assets)` |
-| `_listed` | function | `deploynator/_deploy.py:320` | `def _listed(files)` |
+| `_add_temp_remote` | method | `deploynator/_deploy.py:682` | `def _add_temp_remote(self, repo_path, name, url)` |
+| `_ci_workflow_content` | method | `deploynator/_deploy.py:756` | `def _ci_workflow_content(self, project)` |
+| `_deploy_impl` | method | `deploynator/_deploy.py:183` | `def _deploy_impl(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...` |
+| `_get_remote_url` | method | `deploynator/_deploy.py:728` | `def _get_remote_url(repo_path, pc)` |
+| `_gh_release_in_repo` | method | `deploynator/_deploy.py:634` | `def _gh_release_in_repo(self, repo_path, project_name, version, notes, branch)` |
+| `_gh_upload_assets` | method | `deploynator/_deploy.py:667` | `def _gh_upload_assets(self, repo_path, version, assets)` |
+| `_listed` | function | `deploynator/_deploy.py:345` | `def _listed(files)` |
 | `_load_single` | method | `deploynator/_deploy.py:70` | `def _load_single(yaml_path)` |
-| `_release_workflow_content` | method | `deploynator/_deploy.py:755` | `def _release_workflow_content(self, project)` |
-| `_remove_temp_remote` | method | `deploynator/_deploy.py:669` | `def _remove_temp_remote(self, repo_path, name)` |
-| `_resolve_project_path` | method | `deploynator/_deploy.py:96` | `def _resolve_project_path(project, config)` |
-| `_sync_dev_to_main` | method | `deploynator/_deploy.py:678` | `def _sync_dev_to_main(self, repo_path)` |
-| `deploy` | method | `deploynator/_deploy.py:113` | `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...` |
+| `_release_workflow_content` | method | `deploynator/_deploy.py:777` | `def _release_workflow_content(self, project)` |
+| `_remove_temp_remote` | method | `deploynator/_deploy.py:691` | `def _remove_temp_remote(self, repo_path, name)` |
+| `_resolve_project_path` | method | `deploynator/_deploy.py:97` | `def _resolve_project_path(project, config)` |
+| `_sync_dev_to_main` | method | `deploynator/_deploy.py:700` | `def _sync_dev_to_main(self, repo_path)` |
+| `deploy` | method | `deploynator/_deploy.py:114` | `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...` |
 | `discover` | method | `deploynator/_deploy.py:42` | `def discover(self, search_path)` |
 | `find_by_name` | method | `deploynator/_deploy.py:63` | `def find_by_name(self, name, search_path)` |
-| `generate_workflows` | method | `deploynator/_deploy.py:715` | `def generate_workflows(self, project, output_dir)` |
-| `install_dependencies` | method | `deploynator/_deploy.py:782` | `def install_dependencies(self, project)` |
-| `install_lazygit` | method | `deploynator/_deploy.py:828` | `def install_lazygit(self)` |
-| `integrate_readmenator` | method | `deploynator/_deploy.py:792` | `def integrate_readmenator(self, project_path)` |
+| `generate_workflows` | method | `deploynator/_deploy.py:737` | `def generate_workflows(self, project, output_dir)` |
+| `install_dependencies` | method | `deploynator/_deploy.py:804` | `def install_dependencies(self, project)` |
+| `install_lazygit` | method | `deploynator/_deploy.py:850` | `def install_lazygit(self)` |
+| `integrate_readmenator` | method | `deploynator/_deploy.py:814` | `def integrate_readmenator(self, project_path)` |
 | `DocsRunner` | class | `deploynator/_docs.py:10` | `class DocsRunner` |
 | `__init__` | method | `deploynator/_docs.py:11` | `def __init__(self, config)` |
 | `run` | method | `deploynator/_docs.py:14` | `def run(self, project_path, toml)` |
@@ -233,7 +233,7 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `__init__` | method | `deploynator/_receipt.py:251` | `def __init__(self)` |
 | `__init__` | method | `deploynator/_receipt.py:274` | `def __init__(self, project, mode, dry_run, trace, flags, secrets, tail_chars)` |
 | `_build_step` | function | `deploynator/_receipt.py:462` | `def _build_step(label, caller, error, started_at, started, secrets)` |
-| `_platform_cli` | function | `deploynator/_receipt.py:604` | `def _platform_cli(label)` |
+| `_platform_cli` | function | `deploynator/_receipt.py:613` | `def _platform_cli(label)` |
 | `_record_command` | method | `deploynator/_receipt.py:418` | `def _record_command(self, argv, exit_code, success, cwd_value, output, errors, exception, started_at, elapsed)` |
 | `_run_recorded` | function | `deploynator/_receipt.py:387` | `def _run_recorded()` |
 | `_safe_name` | function | `deploynator/_receipt.py:75` | `def _safe_name(value)` |
@@ -242,7 +242,7 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `add_commands` | method | `deploynator/_receipt.py:348` | `def add_commands(self, commands)` |
 | `add_edge` | method | `deploynator/_receipt.py:342` | `def add_edge(self, edge)` |
 | `add_edges` | method | `deploynator/_receipt.py:345` | `def add_edges(self, edges)` |
-| `build_plan` | function | `deploynator/_receipt.py:510` | `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version)` |
+| `build_plan` | function | `deploynator/_receipt.py:510` | `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version, run_formal)` |
 | `build_receipt_from_result` | function | `deploynator/_receipt.py:491` | `def build_receipt_from_result(receipt, result, error)` |
 | `capture` | method | `deploynator/_receipt.py:380` | `def capture(self)` |
 | `collect_secret_values` | function | `deploynator/_receipt.py:80` | `def collect_secret_values()` |
@@ -266,9 +266,12 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `to_dict` | method | `deploynator/_receipt.py:145` | `def to_dict(self)` |
 | `to_dict` | method | `deploynator/_receipt.py:213` | `def to_dict(self)` |
 | `write` | method | `deploynator/_receipt.py:438` | `def write(self, path)` |
+| `FormalRunner` | class | `deploynator/_runner.py:57` | `class FormalRunner` |
 | `TestRunner` | class | `deploynator/_runner.py:11` | `class TestRunner` |
 | `__init__` | method | `deploynator/_runner.py:12` | `def __init__(self, config)` |
+| `__init__` | method | `deploynator/_runner.py:65` | `def __init__(self, config)` |
 | `run` | method | `deploynator/_runner.py:15` | `def run(self, project_path, toml)` |
+| `run` | method | `deploynator/_runner.py:68` | `def run(self, project_path, toml)` |
 | `SemverManager` | class | `deploynator/_semver.py:11` | `class SemverManager` |
 | `__init__` | method | `deploynator/_semver.py:12` | `def __init__(self, config)` |
 | `_get_latest_tag` | method | `deploynator/_semver.py:121` | `def _get_latest_tag(self, project_path)` |
@@ -279,14 +282,14 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `max_version` | method | `deploynator/_semver.py:15` | `def max_version(self, a, b)` |
 | `write_version_file` | method | `deploynator/_semver.py:65` | `def write_version_file(self, project_path, version, version_file)` |
 | `TomlConfig` | class | `deploynator/_toml.py:177` | `class TomlConfig` |
-| `__post_init__` | method | `deploynator/_toml.py:200` | `def __post_init__(self)` |
+| `__post_init__` | method | `deploynator/_toml.py:203` | `def __post_init__(self)` |
 | `_auto_toml_config` | function | `deploynator/_toml.py:150` | `def _auto_toml_config(project_path)` |
-| `_clamp_timeout` | function | `deploynator/_toml.py:209` | `def _clamp_timeout(value)` |
+| `_clamp_timeout` | function | `deploynator/_toml.py:213` | `def _clamp_timeout(value)` |
 | `_has_python_tests` | function | `deploynator/_toml.py:63` | `def _has_python_tests(project_path)` |
 | `_target_regex` | function | `deploynator/_toml.py:23` | `def _target_regex()` |
 | `detect_test_commands` | function | `deploynator/_toml.py:101` | `def detect_test_commands(project_path)` |
 | `list_make_targets` | function | `deploynator/_toml.py:31` | `def list_make_targets(project_path)` |
-| `load_toml_config` | function | `deploynator/_toml.py:217` | `def load_toml_config(project_path)` |
+| `load_toml_config` | function | `deploynator/_toml.py:221` | `def load_toml_config(project_path)` |
 | `looks_like_packaging_project` | function | `deploynator/_toml.py:75` | `def looks_like_packaging_project(project_path)` |
 | `TestBDDDeployScenarios` | class | `tests/bdd_test_deploy.py:29` | `class TestBDDDeployScenarios` |
 | `TestBDDPipeline` | class | `tests/bdd_test_deploy.py:85` | `class TestBDDPipeline` |
@@ -307,16 +310,17 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `test_generate_from_messages_organizes_by_type` | method | `tests/test_changelog.py:32` | `def test_generate_from_messages_organizes_by_type(self, generator)` |
 | `test_generate_header` | method | `tests/test_changelog.py:13` | `def test_generate_header(self, generator)` |
 | `TestCliMode` | class | `tests/test_cli_mcp.py:4` | `class TestCliMode` |
-| `TestMCPServer` | class | `tests/test_cli_mcp.py:35` | `class TestMCPServer` |
-| `_server` | method | `tests/test_cli_mcp.py:36` | `def _server(self, tmp)` |
+| `TestMCPServer` | class | `tests/test_cli_mcp.py:42` | `class TestMCPServer` |
+| `_server` | method | `tests/test_cli_mcp.py:43` | `def _server(self, tmp)` |
 | `test_bare_invokes_interactive` | method | `tests/test_cli_mcp.py:5` | `def test_bare_invokes_interactive(self, monkeypatch)` |
-| `test_call_status_and_projects` | method | `tests/test_cli_mcp.py:55` | `def test_call_status_and_projects(self, tmp_path)` |
+| `test_call_status_and_projects` | method | `tests/test_cli_mcp.py:62` | `def test_call_status_and_projects(self, tmp_path)` |
 | `test_explicit_interactive_still_works` | method | `tests/test_cli_mcp.py:15` | `def test_explicit_interactive_still_works(self)` |
-| `test_initialize_and_list` | method | `tests/test_cli_mcp.py:43` | `def test_initialize_and_list(self, tmp_path)` |
+| `test_initialize_and_list` | method | `tests/test_cli_mcp.py:50` | `def test_initialize_and_list(self, tmp_path)` |
 | `test_release_flags_headless` | method | `tests/test_cli_mcp.py:20` | `def test_release_flags_headless(self)` |
-| `test_resources_list` | method | `tests/test_cli_mcp.py:82` | `def test_resources_list(self, tmp_path)` |
-| `test_serve_command_exists` | method | `tests/test_cli_mcp.py:29` | `def test_serve_command_exists(self)` |
-| `test_unknown_tool_errors` | method | `tests/test_cli_mcp.py:71` | `def test_unknown_tool_errors(self, tmp_path)` |
+| `test_release_no_formal_flag` | method | `tests/test_cli_mcp.py:29` | `def test_release_no_formal_flag(self)` |
+| `test_resources_list` | method | `tests/test_cli_mcp.py:89` | `def test_resources_list(self, tmp_path)` |
+| `test_serve_command_exists` | method | `tests/test_cli_mcp.py:36` | `def test_serve_command_exists(self)` |
+| `test_unknown_tool_errors` | method | `tests/test_cli_mcp.py:78` | `def test_unknown_tool_errors(self, tmp_path)` |
 | `TestConfigContract` | class | `tests/test_config.py:8` | `class TestConfigContract` |
 | `test_auth_checks` | method | `tests/test_config.py:37` | `def test_auth_checks(self, monkeypatch)` |
 | `test_commit_type_pattern_valid` | method | `tests/test_config.py:55` | `def test_commit_type_pattern_valid(self)` |
@@ -430,16 +434,18 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `test_section_header` | method | `tests/test_models.py:67` | `def test_section_header(self)` |
 | `test_str` | method | `tests/test_models.py:122` | `def test_str(self)` |
 | `test_with_data` | method | `tests/test_models.py:247` | `def test_with_data(self)` |
-| `TestPathDirectRelease` | class | `tests/test_path_deploy.py:51` | `class TestPathDirectRelease` |
-| `TestTagPrefixes` | class | `tests/test_path_deploy.py:17` | `class TestTagPrefixes` |
-| `TestTomlVersionFile` | class | `tests/test_path_deploy.py:37` | `class TestTomlVersionFile` |
-| `_git_init` | function | `tests/test_path_deploy.py:7` | `def _git_init(tmp)` |
-| `test_name_wins_over_cwd_subdir` | method | `tests/test_path_deploy.py:94` | `def test_name_wins_over_cwd_subdir(self)` |
-| `test_no_platforms_pushes_to_origin` | method | `tests/test_path_deploy.py:63` | `def test_no_platforms_pushes_to_origin(self)` |
-| `test_release_by_path_dry_run` | method | `tests/test_path_deploy.py:52` | `def test_release_by_path_dry_run(self)` |
-| `test_release_v_prefix` | method | `tests/test_path_deploy.py:18` | `def test_release_v_prefix(self)` |
-| `test_v_prefix` | method | `tests/test_path_deploy.py:27` | `def test_v_prefix(self)` |
-| `test_write_pyproject_toml` | method | `tests/test_path_deploy.py:38` | `def test_write_pyproject_toml(self)` |
+| `TestPathDirectRelease` | class | `tests/test_path_deploy.py:85` | `class TestPathDirectRelease` |
+| `TestTagCollision` | class | `tests/test_path_deploy.py:52` | `class TestTagCollision` |
+| `TestTagPrefixes` | class | `tests/test_path_deploy.py:18` | `class TestTagPrefixes` |
+| `TestTomlVersionFile` | class | `tests/test_path_deploy.py:38` | `class TestTomlVersionFile` |
+| `_git_init` | function | `tests/test_path_deploy.py:8` | `def _git_init(tmp)` |
+| `test_collision_bumps_version_before_write` | method | `tests/test_path_deploy.py:53` | `def test_collision_bumps_version_before_write(self)` |
+| `test_name_wins_over_cwd_subdir` | method | `tests/test_path_deploy.py:128` | `def test_name_wins_over_cwd_subdir(self)` |
+| `test_no_platforms_pushes_to_origin` | method | `tests/test_path_deploy.py:97` | `def test_no_platforms_pushes_to_origin(self)` |
+| `test_release_by_path_dry_run` | method | `tests/test_path_deploy.py:86` | `def test_release_by_path_dry_run(self)` |
+| `test_release_v_prefix` | method | `tests/test_path_deploy.py:19` | `def test_release_v_prefix(self)` |
+| `test_v_prefix` | method | `tests/test_path_deploy.py:28` | `def test_v_prefix(self)` |
+| `test_write_pyproject_toml` | method | `tests/test_path_deploy.py:39` | `def test_write_pyproject_toml(self)` |
 | `TestDeployPipeline` | class | `tests/test_pipeline.py:53` | `class TestDeployPipeline` |
 | `TestSemverMax` | class | `tests/test_pipeline.py:21` | `class TestSemverMax` |
 | `_git_init` | function | `tests/test_pipeline.py:11` | `def _git_init(tmp)` |
@@ -485,16 +491,10 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `test_footer_line_is_english_without_emoji` | function | `tests/test_readme_footer.py:15` | `def test_footer_line_is_english_without_emoji()` |
 | `TestBuildPlan` | class | `tests/test_receipt.py:241` | `class TestBuildPlan` |
 | `TestCapture` | class | `tests/test_receipt.py:153` | `class TestCapture` |
-| `TestDeployReceipts` | class | `tests/test_receipt.py:321` | `class TestDeployReceipts` |
+| `TestDeployReceipts` | class | `tests/test_receipt.py:358` | `class TestDeployReceipts` |
 | `TestRecords` | class | `tests/test_receipt.py:56` | `class TestRecords` |
 | `TestRedact` | class | `tests/test_receipt.py:30` | `class TestRedact` |
 | `TestReleaseReceipt` | class | `tests/test_receipt.py:76` | `class TestReleaseReceipt` |
 | `TestStages` | class | `tests/test_receipt.py:109` | `class TestStages` |
-| `TestWrite` | class | `tests/test_receipt.py:200` | `class TestWrite` |
-| `_DeployFixture` | class | `tests/test_receipt.py:295` | `class _DeployFixture` |
-| `__init__` | method | `tests/test_receipt.py:296` | `def __init__(self, base)` |
-| `_make_repo` | function | `tests/test_receipt.py:301` | `def _make_repo(base)` |
-| `_project` | method | `tests/test_receipt.py:242` | `def _project(self, platforms)` |
-| `_toml` | method | `tests/test_receipt.py:248` | `def _toml(self)` |
 
 Next: [SYMBOLS_p2.md](SYMBOLS_p2.md)

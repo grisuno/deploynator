@@ -137,7 +137,7 @@
 - `tests/test_init.py` -> os, stat, subprocess, tempfile
 - `tests/test_install_example.py` -> inspect, os, py_compile, subprocess
 - `tests/test_models.py` -> pytest
-- `tests/test_path_deploy.py` -> os, subprocess, tempfile
+- `tests/test_path_deploy.py` -> json, os, subprocess, tempfile
 - `tests/test_pipeline.py` -> json, os, subprocess, tempfile
 - `tests/test_pypi.py` -> configparser, inspect, os, pytest, subprocess, sys, tempfile
 - `tests/test_readme_footer.py` -> __future__

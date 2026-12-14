@@ -14,7 +14,7 @@ This community groups 7 file(s) rooted at `deploynator` with dominant language p
 | `deploynator/__init__.py` | py | utility | 0 | no |
 | `deploynator/__main__.py` | py | utility | 3 | no |
 | `deploynator/_mcp_server.py` | py | utility | 32 | yes |
-| `tests/test_cli_mcp.py` | py | testing | 11 | yes |
+| `tests/test_cli_mcp.py` | py | testing | 12 | yes |
 | `tests/test_init.py` | py | testing | 6 | yes |
 | `tests/test_install_example.py` | py | testing | 12 | yes |
 
@@ -22,8 +22,8 @@ This community groups 7 file(s) rooted at `deploynator` with dominant language p
 
 - `main` (function, `app.py:12`) `def main()`
 - `build_parser` (function, `deploynator/__main__.py:16`) `def build_parser()`
-- `preprocess_argv` (function, `deploynator/__main__.py:151`) `def preprocess_argv(argv)`
-- `main` (function, `deploynator/__main__.py:185`) `def main(argv)`
+- `preprocess_argv` (function, `deploynator/__main__.py:153`) `def preprocess_argv(argv)`
+- `main` (function, `deploynator/__main__.py:187`) `def main(argv)`
 - `MCPRequest` (class, `deploynator/_mcp_server.py:36`) `class MCPRequest`
 - `__init__` (method, `deploynator/_mcp_server.py:37`) `def __init__(self, msg)`
 - `is_notification` (method, `deploynator/_mcp_server.py:44`) `def is_notification(self)`
@@ -53,7 +53,7 @@ This community groups 7 file(s) rooted at `deploynator` with dominant language p
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 24
+- Internal resolved imports (EXTRACTED): 25
 - Cross-boundary resolved imports (EXTRACTED): 17
 
 ## Connections

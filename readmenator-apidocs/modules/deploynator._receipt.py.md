@@ -814,7 +814,7 @@ Stay consistent with the DeployResult before writing.
 `function` | [deploynator/_receipt.py:510](../../deploynator/_receipt.py#L510)
 
 ```python
-def build_plan(config: Config, project, toml, platforms_override: list | None = None, run_tests: bool = True, run_docs: bool = True, run_pypi: bool = True, run_deb: bool = True, version: str = '') -> tuple[list[EdgeRecord], list[CommandRecord]]
+def build_plan(config: Config, project, toml, platforms_override: list | None = None, run_tests: bool = True, run_docs: bool = True, run_pypi: bool = True, run_deb: bool = True, version: str = '', run_formal: bool = True) -> tuple[list[EdgeRecord], list[CommandRecord]]
 ```
 
 Feasible set from effective config + CLI flags + interface contract.
@@ -834,6 +834,7 @@ Never claims what ran: every result is a candidate with provenance.
 | `run_pypi` | `bool` | `True` |  |
 | `run_deb` | `bool` | `True` |  |
 | `version` | `str` | `''` |  |
+| `run_formal` | `bool` | `True` |  |
 
 **Returns:** `tuple[list[EdgeRecord], list[CommandRecord]]`
 

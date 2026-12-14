@@ -11,8 +11,8 @@ Depends on: `deploynator/__init__.py`, `deploynator/_config.py`
 Depends on: `deploynator/__init__.py`, `deploynator/_config.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`
 Imported by: `tests/test_cli_mcp.py`, `tests/test_install_example.py`
 - `build_parser` (function) `deploynator/__main__.py:16` `def build_parser()`
-- `preprocess_argv` (function) `deploynator/__main__.py:151` `def preprocess_argv(argv)`
-- `main` (function) `deploynator/__main__.py:185` `def main(argv)`
+- `preprocess_argv` (function) `deploynator/__main__.py:153` `def preprocess_argv(argv)`
+- `main` (function) `deploynator/__main__.py:187` `def main(argv)`
 
 ## deploynator/_app.py
 Depends on: `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_git.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_toml.py`
@@ -20,17 +20,17 @@ Imported by: `deploynator/__init__.py`
 - `DeploynatorApp.__init__` (method) `deploynator/_app.py:19` `def __init__(self, config, workdir)`
 - `DeploynatorApp.auth_login` (method) `deploynator/_app.py:29` `def auth_login(self, platforms)`
 - `DeploynatorApp.auth_status` (method) `deploynator/_app.py:43` `def auth_status(self)`
-- `DeploynatorApp.init_project` (method) `deploynator/_app.py:185` `def init_project(self, project_path, name)`
-- `DeploynatorApp.start_branch` (method) `deploynator/_app.py:262` `def start_branch(self, commit_type, description, project_path, project_name, remote)`
-- `DeploynatorApp.commit` (method) `deploynator/_app.py:318` `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)`
-- `DeploynatorApp.release` (method) `deploynator/_app.py:377` `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...`
-- `DeploynatorApp.generate_docs` (method) `deploynator/_app.py:519` `def generate_docs(self, project_path, project_name)`
-- `DeploynatorApp.status` (method) `deploynator/_app.py:525` `def status(self, project_path, project_name)`
-- `DeploynatorApp.list_projects` (method) `deploynator/_app.py:545` `def list_projects(self, search_path)`
-- `DeploynatorApp.generate_ci` (method) `deploynator/_app.py:550` `def generate_ci(self, project_name, all_projects)`
-- `DeploynatorApp.install_deps` (method) `deploynator/_app.py:566` `def install_deps(self, project_name)`
-- `DeploynatorApp.install_packages` (method) `deploynator/_app.py:577` `def install_packages(self, packages)` -- pip install/upgrade packages (default: deploynator from PyPI).
-- `DeploynatorApp.interactive_menu` (method) `deploynator/_app.py:604` `def interactive_menu(self)`
+- `DeploynatorApp.init_project` (method) `deploynator/_app.py:193` `def init_project(self, project_path, name)`
+- `DeploynatorApp.start_branch` (method) `deploynator/_app.py:270` `def start_branch(self, commit_type, description, project_path, project_name, remote)`
+- `DeploynatorApp.commit` (method) `deploynator/_app.py:326` `def commit(self, commit_type, subject, scope, body, project_path, project_name, dry_run)`
+- `DeploynatorApp.release` (method) `deploynator/_app.py:385` `def release(self, commit_type, subject, scope, body, message, project_name, bump, dry_run, platforms, all_projects...`
+- `DeploynatorApp.generate_docs` (method) `deploynator/_app.py:529` `def generate_docs(self, project_path, project_name)`
+- `DeploynatorApp.status` (method) `deploynator/_app.py:535` `def status(self, project_path, project_name)`
+- `DeploynatorApp.list_projects` (method) `deploynator/_app.py:555` `def list_projects(self, search_path)`
+- `DeploynatorApp.generate_ci` (method) `deploynator/_app.py:560` `def generate_ci(self, project_name, all_projects)`
+- `DeploynatorApp.install_deps` (method) `deploynator/_app.py:576` `def install_deps(self, project_name)`
+- `DeploynatorApp.install_packages` (method) `deploynator/_app.py:587` `def install_packages(self, packages)` -- pip install/upgrade packages (default: deploynator from PyPI).
+- `DeploynatorApp.interactive_menu` (method) `deploynator/_app.py:614` `def interactive_menu(self)`
 
 ## deploynator/_changelog.py
 Depends on: `deploynator/_config.py`, `deploynator/_models.py`
@@ -67,11 +67,11 @@ Imported by: `deploynator/_app.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.
 - `ProjectDiscovery.discover` (method) `deploynator/_deploy.py:42` `def discover(self, search_path)`
 - `ProjectDiscovery.find_by_name` (method) `deploynator/_deploy.py:63` `def find_by_name(self, name, search_path)`
 - `DeployOrchestrator.__init__` (method) `deploynator/_deploy.py:84` `def __init__(self, config)`
-- `DeployOrchestrator.deploy` (method) `deploynator/_deploy.py:113` `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
-- `DeployOrchestrator.generate_workflows` (method) `deploynator/_deploy.py:715` `def generate_workflows(self, project, output_dir)`
-- `DeployOrchestrator.install_dependencies` (method) `deploynator/_deploy.py:782` `def install_dependencies(self, project)`
-- `DeployOrchestrator.integrate_readmenator` (method) `deploynator/_deploy.py:792` `def integrate_readmenator(self, project_path)`
-- `DeployOrchestrator.install_lazygit` (method) `deploynator/_deploy.py:828` `def install_lazygit(self)`
+- `DeployOrchestrator.deploy` (method) `deploynator/_deploy.py:114` `def deploy(self, project, commit_type, subject, scope, body, dry_run, platforms_override, run_tests, run_docs...`
+- `DeployOrchestrator.generate_workflows` (method) `deploynator/_deploy.py:737` `def generate_workflows(self, project, output_dir)`
+- `DeployOrchestrator.install_dependencies` (method) `deploynator/_deploy.py:804` `def install_dependencies(self, project)`
+- `DeployOrchestrator.integrate_readmenator` (method) `deploynator/_deploy.py:814` `def integrate_readmenator(self, project_path)`
+- `DeployOrchestrator.install_lazygit` (method) `deploynator/_deploy.py:850` `def install_lazygit(self)`
 
 ## deploynator/_docs.py
 Depends on: `deploynator/_config.py`, `deploynator/_toml.py`
@@ -230,13 +230,15 @@ Imported by: `deploynator/_deploy.py`, `tests/test_receipt.py`
 - `ReceiptCollector.write` (method) `deploynator/_receipt.py:438` `def write(self, path)` -- Atomic write.
 - `default_receipt_path` (function) `deploynator/_receipt.py:476` `def default_receipt_path(base_dir, project, mode, status, version)` -- Default atomic receipt location: <base_dir>/<receipts_dir>/.
 - `build_receipt_from_result` (function) `deploynator/_receipt.py:491` `def build_receipt_from_result(receipt, result, error)` -- Stay consistent with the DeployResult before writing.
-- `build_plan` (function) `deploynator/_receipt.py:510` `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version)` -- Feasible set from effective config + CLI flags + interface contract.
+- `build_plan` (function) `deploynator/_receipt.py:510` `def build_plan(config, project, toml, platforms_override, run_tests, run_docs, run_pypi, run_deb, version, run_formal)` -- Feasible set from effective config + CLI flags + interface contract.
 
 ## deploynator/_runner.py
 Depends on: `deploynator/_config.py`, `deploynator/_toml.py`
 Imported by: `deploynator/_deploy.py`, `tests/test_runner.py`
 - `TestRunner.__init__` (method) `deploynator/_runner.py:12` `def __init__(self, config)`
 - `TestRunner.run` (method) `deploynator/_runner.py:15` `def run(self, project_path, toml)`
+- `FormalRunner.__init__` (method) `deploynator/_runner.py:65` `def __init__(self, config)`
+- `FormalRunner.run` (method) `deploynator/_runner.py:68` `def run(self, project_path, toml)`
 
 ## deploynator/_semver.py
 Depends on: `deploynator/_config.py`, `deploynator/_models.py`
@@ -255,4 +257,4 @@ Imported by: `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_deploy.
 - `list_make_targets` (function) `deploynator/_toml.py:31` `def list_make_targets(project_path)` -- Lee el Makefile y devuelve sus targets sin ejecutar nada.
 - `looks_like_packaging_project` (function) `deploynator/_toml.py:75` `def looks_like_packaging_project(project_path)` -- Inferencia runtime (multi-proyecto): ¿es un paquete PyPI?
 - `detect_test_commands` (function) `deploynator/_toml.py:101` `def detect_test_commands(project_path)` -- Detecta comandos de test para proyectos C/autotools sin toml.
-- `load_toml_config` (function) `deploynator/_toml.py:217` `def load_toml_config(project_path)`
+- `load_toml_config` (function) `deploynator/_toml.py:221` `def load_toml_config(project_path)`

@@ -24,7 +24,7 @@ flowchart TB
     end
     subgraph lane_2["Tier 3"]
         direction LR
-        n_c0["deploynator: _toml<br/>5 files, 33 symbols<br/>Core / utility"]:::default
+        n_c0["deploynator: _toml<br/>5 files, 36 symbols<br/>Core / utility"]:::default
         n_c3["deploynator: _models<br/>2 files, 36 symbols<br/>Business logic"]:::cycle
     end
     subgraph lane_3["Tier 4 - foundation"]
@@ -87,29 +87,29 @@ flowchart LR
     n_deploynator__app_py__DeploynatorApp["_app.DeploynatorApp<br/>_app.py:18"]:::external
     n_deploynator__config_py__create["_config.Config.create<br/>_config.py:83"]:::external
     n_deploynator__config_py__Config["_config.Config<br/>_config.py:8"]:::external
-    n_deploynator__app_py__list_projects["_app.DeploynatorApp.list_projects<br/>_app.py:545"]:::external
+    n_deploynator__app_py__list_projects["_app.DeploynatorApp.list_projects<br/>_app.py:555"]:::external
     n_deploynator__deploy_py__discover["_deploy.ProjectDiscovery.discover<br/>_deploy.py:42"]:::external
     n_deploynator__deploy_py___load_single["_deploy.ProjectDiscovery._load_single<br/>_deploy.py:70"]:::external
     n_deploynator__models_py__from_dict_138["_models.ProjectConfig.from_dict<br/>_models.py:138"]:::external
-    n_deploynator__app_py__status["_app.DeploynatorApp.status<br/>_app.py:525"]:::external
+    n_deploynator__app_py__status["_app.DeploynatorApp.status<br/>_app.py:535"]:::external
     n_deploynator__git_py__GitOperations["_git.GitOperations<br/>_git.py:9"]:::external
-    n_deploynator__app_py___resolve_project_path["_app.DeploynatorApp._resolve_project_path<br/>_app.py:291"]:::external
+    n_deploynator__app_py___resolve_project_path["_app.DeploynatorApp._resolve_project_path<br/>_app.py:299"]:::external
     n_deploynator__deploy_py__find_by_name["_deploy.ProjectDiscovery.find_by_name<br/>_deploy.py:63"]:::external
-    n_deploynator__deploy_py___resolve_project_path["_deploy.DeployOrchestrator._resolve_project_path<br/>_deploy.py:96"]:::external
-    n_deploynator__app_py___looks_like_path["_app.DeploynatorApp._looks_like_path<br/>_app.py:284"]:::external
+    n_deploynator__deploy_py___resolve_project_path["_deploy.DeployOrchestrator._resolve_project_path<br/>_deploy.py:97"]:::external
+    n_deploynator__app_py___looks_like_path["_app.DeploynatorApp._looks_like_path<br/>_app.py:292"]:::external
     n_deploynator__git_py__current_branch["_git.GitOperations.current_branch<br/>_git.py:243"]:::external
     n_deploynator__git_py__is_dirty["_git.GitOperations.is_dirty<br/>_git.py:255"]:::external
     n_deploynator__git_py__has_remote["_git.GitOperations.has_remote<br/>_git.py:265"]:::external
-    n_deploynator__app_py__release["_app.DeploynatorApp.release<br/>_app.py:377"]:::external
+    n_deploynator__app_py__release["_app.DeploynatorApp.release<br/>_app.py:385"]:::external
     n_deploynator__models_py__from_string_57["_models.CommitType.from_string<br/>_models.py:57"]:::external
-    n_deploynator__toml_py__load_toml_config["_toml.load_toml_config<br/>_toml.py:217"]:::external
+    n_deploynator__toml_py__load_toml_config["_toml.load_toml_config<br/>_toml.py:221"]:::external
     n_deploynator__toml_py___auto_toml_config["_toml._auto_toml_config<br/>Config auto para proyectos sin deploynator.to...<br/>_toml.py:150"]:::external
     n_deploynator__toml_py__detect_test_commands["_toml.detect_test_commands<br/>Detecta comandos de test para proyectos C/aut...<br/>_toml.py:101"]:::external
     n_deploynator__toml_py___has_python_tests["_toml._has_python_tests<br/>_toml.py:63"]:::external
     n_deploynator__toml_py__TomlConfig["_toml.TomlConfig<br/>_toml.py:177"]:::external
     n_deploynator__toml_py__looks_like_packaging_project["_toml.looks_like_packaging_project<br/>Inferencia runtime (multi-proyecto): ¿es un p...<br/>_toml.py:75"]:::external
     n_deploynator__toml_py__list_make_targets["_toml.list_make_targets<br/>Lee el Makefile y devuelve sus targets sin ej...<br/>_toml.py:31"]:::external
-    n_deploynator__toml_py___clamp_timeout["_toml._clamp_timeout<br/>_toml.py:209"]:::external
+    n_deploynator__toml_py___clamp_timeout["_toml._clamp_timeout<br/>_toml.py:213"]:::external
     n_deploynator__models_py__ProjectConfig["_models.ProjectConfig<br/>_models.py:129"]:::external
     n_deploynator__models_py__VersionConfig["_models.VersionConfig<br/>_models.py:114"]:::external
     n_deploynator__models_py__DeployResult["_models.DeployResult<br/>_models.py:276"]:::external
@@ -189,7 +189,7 @@ sequenceDiagram
 
 ### `__main__.main`
 
-`deploynator/__main__.py:185`, score 9: entry-style name `main`; defined in entry file `__main__.py`; called from the `__main__` guard.
+`deploynator/__main__.py:187`, score 9: entry-style name `main`; defined in entry file `__main__.py`; called from the `__main__` guard.
 
 Control flow:
 
@@ -323,38 +323,38 @@ flowchart LR
     classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
     classDef external fill:#1a1530,stroke:#a78bfa,color:#ede9fe;
-    n_deploynator___main___py__main["__main__.main<br/>__main__.py:185"]:::entry
+    n_deploynator___main___py__main["__main__.main<br/>__main__.py:187"]:::entry
     n_deploynator__config_py__create["_config.Config.create<br/>_config.py:83"]:::external
     n_deploynator__config_py__Config["_config.Config<br/>_config.py:8"]:::external
     n_deploynator__app_py__DeploynatorApp["_app.DeploynatorApp<br/>_app.py:18"]:::external
-    n_deploynator__app_py__interactive_menu["_app.DeploynatorApp.interactive_menu<br/>_app.py:604"]:::external
-    n_deploynator___main___py__preprocess_argv["__main__.preprocess_argv<br/>__main__.py:151"]:::default
+    n_deploynator__app_py__interactive_menu["_app.DeploynatorApp.interactive_menu<br/>_app.py:614"]:::external
+    n_deploynator___main___py__preprocess_argv["__main__.preprocess_argv<br/>__main__.py:153"]:::default
     n_deploynator___main___py__build_parser["__main__.build_parser<br/>__main__.py:16"]:::default
     n_deploynator__models_py__valid_types["_models.CommitType.valid_types<br/>_models.py:64"]:::external
-    n_deploynator__app_py__release["_app.DeploynatorApp.release<br/>_app.py:377"]:::external
+    n_deploynator__app_py__release["_app.DeploynatorApp.release<br/>_app.py:385"]:::external
     n_deploynator__models_py__from_string_57["_models.CommitType.from_string<br/>_models.py:57"]:::external
     n_deploynator__deploy_py__discover["_deploy.ProjectDiscovery.discover<br/>_deploy.py:42"]:::external
     n_deploynator__deploy_py___load_single["_deploy.ProjectDiscovery._load_single<br/>_deploy.py:70"]:::external
     n_deploynator__models_py__from_dict_138["_models.ProjectConfig.from_dict<br/>_models.py:138"]:::external
     n_deploynator__deploy_py__find_by_name["_deploy.ProjectDiscovery.find_by_name<br/>_deploy.py:63"]:::external
-    n_deploynator__app_py___looks_like_path["_app.DeploynatorApp._looks_like_path<br/>_app.py:284"]:::external
-    n_deploynator__toml_py__load_toml_config["_toml.load_toml_config<br/>_toml.py:217"]:::external
+    n_deploynator__app_py___looks_like_path["_app.DeploynatorApp._looks_like_path<br/>_app.py:292"]:::external
+    n_deploynator__toml_py__load_toml_config["_toml.load_toml_config<br/>_toml.py:221"]:::external
     n_deploynator__toml_py___auto_toml_config["_toml._auto_toml_config<br/>Config auto para proyectos sin deploynator.to...<br/>_toml.py:150"]:::external
     n_deploynator__toml_py__detect_test_commands["_toml.detect_test_commands<br/>Detecta comandos de test para proyectos C/aut...<br/>_toml.py:101"]:::external
     n_deploynator__toml_py___has_python_tests["_toml._has_python_tests<br/>_toml.py:63"]:::external
     n_deploynator__toml_py__TomlConfig["_toml.TomlConfig<br/>_toml.py:177"]:::external
     n_deploynator__toml_py__looks_like_packaging_project["_toml.looks_like_packaging_project<br/>Inferencia runtime (multi-proyecto): ¿es un p...<br/>_toml.py:75"]:::external
     n_deploynator__toml_py__list_make_targets["_toml.list_make_targets<br/>Lee el Makefile y devuelve sus targets sin ej...<br/>_toml.py:31"]:::external
-    n_deploynator__toml_py___clamp_timeout["_toml._clamp_timeout<br/>_toml.py:209"]:::external
+    n_deploynator__toml_py___clamp_timeout["_toml._clamp_timeout<br/>_toml.py:213"]:::external
     n_deploynator__models_py__ProjectConfig["_models.ProjectConfig<br/>_models.py:129"]:::external
     n_deploynator__models_py__VersionConfig["_models.VersionConfig<br/>_models.py:114"]:::external
     n_deploynator__models_py__DeployResult["_models.DeployResult<br/>_models.py:276"]:::external
     n_deploynator__models_py__from_string["_models.Platform.from_string<br/>_models.py:15"]:::external
-    n_deploynator__app_py___parse_release_message["_app.DeploynatorApp._parse_release_message<br/>Parsea #96;test(module): texto#96; o #96;test(module)...<br/>_app.py:359"]:::external
-    n_deploynator__deploy_py__deploy["_deploy.DeployOrchestrator.deploy<br/>_deploy.py:113"]:::external
+    n_deploynator__app_py___parse_release_message["_app.DeploynatorApp._parse_release_message<br/>Parsea #96;test(module): texto#96; o #96;test(module)...<br/>_app.py:367"]:::external
+    n_deploynator__deploy_py__deploy["_deploy.DeployOrchestrator.deploy<br/>_deploy.py:114"]:::external
     n_deploynator__receipt_py__ReceiptCollector["_receipt.ReceiptCollector<br/>Collects steps, subprocess calls and evidence...<br/>_receipt.py:263"]:::external
     n_deploynator__receipt_py__capture["_receipt.ReceiptCollector.capture<br/>_receipt.py:380"]:::external
-    n_deploynator__deploy_py___deploy_impl["_deploy.DeployOrchestrator._deploy_impl<br/>_deploy.py:180"]:::external
+    n_deploynator__deploy_py___deploy_impl["_deploy.DeployOrchestrator._deploy_impl<br/>_deploy.py:183"]:::external
     n_deploynator___main___py__main -->|"1"| n_deploynator__config_py__create
     n_deploynator__config_py__create -->|"1"| n_deploynator__config_py__Config
     n_deploynator___main___py__main -->|"2"| n_deploynator__app_py__DeploynatorApp

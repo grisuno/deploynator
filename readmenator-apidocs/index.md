@@ -1,6 +1,6 @@
 # deploynator API Reference
 
-> Generated offline by readmenator: 21 modules, 400 documented entities, documentation coverage 12.5% (30/240 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
+> Generated offline by readmenator: 21 modules, 407 documented entities, documentation coverage 12.8% (31/243 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
 
 Navigate: [Interactive architecture and flows](flows.html) | [Architecture and flows (Mermaid)](architecture.md) | [Class hierarchy](classes.md) | [General index](genindex.md) | [Coverage and warnings](COVERAGE.md) | [`api/index.json`](api/index.json) | [HTML browser](index.html)
 
@@ -35,6 +35,6 @@ Languages: py (19), sh (2)
 | [`deploynator._pypi`](modules/deploynator._pypi.py.md) |  | 1 | 7 | 22.2% |
 | [`deploynator._readme`](modules/deploynator._readme.py.md) |  | 0 | 3 | 75.0% |
 | [`deploynator._receipt`](modules/deploynator._receipt.py.md) | Receipt contract: operational trace of a deploynator release. | 5 | 27 | 39.4% |
-| [`deploynator._runner`](modules/deploynator._runner.py.md) |  | 1 | 2 | 0.0% |
+| [`deploynator._runner`](modules/deploynator._runner.py.md) |  | 2 | 4 | 14.3% |
 | [`deploynator._semver`](modules/deploynator._semver.py.md) |  | 1 | 7 | 0.0% |
 | [`deploynator._toml`](modules/deploynator._toml.py.md) |  | 1 | 4 | 50.0% |

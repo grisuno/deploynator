@@ -3,26 +3,27 @@
 Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
 
 - `deploynator` | files=25 | mentions=41 | `app.py`, `deploy.sh`, `deploynator/__init__.py`, `deploynator/__main__.py`, `deploynator/_app.py`, `deploynator/_changelog.py`, `deploynator/_config.py`, `deploynator/_deb.py`, `deploynator/_deploy.py`, `deploynator/_docs.py`
-- `run` | files=16 | mentions=30 | `app.py`, `deploy.sh`, `deploynator/_deb.py`, `deploynator/_docs.py`, `deploynator/_mcp_server.py`, `deploynator/_platforms.py`, `deploynator/_pypi.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `tests/test_deb.py`
+- `run` | files=16 | mentions=31 | `app.py`, `deploy.sh`, `deploynator/_deb.py`, `deploynator/_docs.py`, `deploynator/_mcp_server.py`, `deploynator/_platforms.py`, `deploynator/_pypi.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `tests/test_deb.py`
+- `release` | files=15 | mentions=46 | `deploy.sh`, `deploynator/_app.py`, `deploynator/_changelog.py`, `deploynator/_deploy.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `tests/bdd_test_deploy.py`
 - `deploy` | files=15 | mentions=42 | `deploy.sh`, `deploynator/_deploy.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`, `deploynator/_readme.py`, `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_deploy.py`, `tests/test_init.py`
-- `release` | files=14 | mentions=44 | `deploy.sh`, `deploynator/_app.py`, `deploynator/_changelog.py`, `deploynator/_deploy.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_changelog.py`
-- `project` | files=14 | mentions=23 | `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_deploy.py`, `deploynator/_models.py`, `deploynator/_pypi.py`, `deploynator/_toml.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_deploy.py`, `tests/test_models.py`
+- `project` | files=15 | mentions=26 | `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_deploy.py`, `deploynator/_models.py`, `deploynator/_pypi.py`, `deploynator/_runner.py`, `deploynator/_toml.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_deploy.py`
 - `git` | files=13 | mentions=25 | `deploy.sh`, `deploynator/_git.py`, `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_pypi.py`, `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_git_sync.py`, `tests/test_models.py`
+- `default` | files=12 | mentions=16 | `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `deploynator/_toml.py`, `tests/test_config.py`, `tests/test_install_example.py`, `tests/test_pypi.py`, `tests/test_receipt.py`
 - `config` | files=10 | mentions=29 | `deploynator/_config.py`, `deploynator/_models.py`, `deploynator/_readme.py`, `deploynator/_receipt.py`, `deploynator/_toml.py`, `tests/test_config.py`, `tests/test_git_sync.py`, `tests/test_models.py`, `tests/test_receipt.py`, `tests/test_toml.py`
-- `tag` | files=9 | mentions=17 | `deploynator/_deploy.py`, `deploynator/_git.py`, `deploynator/_mcp_server.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`
-- `default` | files=9 | mentions=12 | `deploynator/_app.py`, `deploynator/_deb.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `deploynator/_toml.py`, `tests/test_config.py`, `tests/test_install_example.py`, `tests/test_pypi.py`, `tests/test_receipt.py`
+- `tag` | files=9 | mentions=18 | `deploynator/_deploy.py`, `deploynator/_git.py`, `deploynator/_mcp_server.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`
+- `failure` | files=9 | mentions=13 | `deploynator/_receipt.py`, `deploynator/_runner.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_install_example.py`, `tests/test_pipeline.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`
 - `current` | files=9 | mentions=11 | `deploy.sh`, `deploynator/_git.py`, `deploynator/_receipt.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_pipeline.py`, `tests/test_readme_footer.py`, `tests/test_receipt.py`, `tests/test_semver.py`
-- `toml` | files=8 | mentions=25 | `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_init.py`, `tests/test_path_deploy.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`
+- `toml` | files=8 | mentions=27 | `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_init.py`, `tests/test_path_deploy.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`
 - `commit` | files=8 | mentions=21 | `deploynator/_app.py`, `deploynator/_git.py`, `deploynator/_mcp_server.py`, `deploynator/_models.py`, `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_config.py`, `tests/test_models.py`
+- `build` | files=8 | mentions=18 | `deploynator/__main__.py`, `deploynator/_deb.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_pypi.py`, `tests/test_receipt.py`
 - `path` | files=8 | mentions=16 | `deploynator/_app.py`, `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_readme.py`, `deploynator/_receipt.py`, `tests/test_config.py`, `tests/test_path_deploy.py`, `tests/test_receipt.py`
-- `failure` | files=8 | mentions=12 | `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_install_example.py`, `tests/test_pipeline.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`
 - `repo` | files=8 | mentions=12 | `deploy.sh`, `deploynator/_deploy.py`, `deploynator/_mcp_server.py`, `deploynator/_platforms.py`, `deploynator/_readme.py`, `deploynator/_receipt.py`, `tests/test_git_sync.py`, `tests/test_receipt.py`
 - `red` | files=8 | mentions=8 | `tests/test_cli_mcp.py`, `tests/test_deb.py`, `tests/test_init.py`, `tests/test_install_example.py`, `tests/test_pipeline.py`, `tests/test_pypi.py`, `tests/test_runner.py`, `tests/test_toml.py`
-- `version` | files=7 | mentions=27 | `deploynator/_models.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_models.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`, `tests/test_semver.py`
+- `version` | files=7 | mentions=28 | `deploynator/_models.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_models.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`, `tests/test_semver.py`
 - `docs` | files=7 | mentions=22 | `deploynator/_app.py`, `deploynator/_docs.py`, `deploynator/_mcp_server.py`, `tests/bdd_test_deploy.py`, `tests/test_pipeline.py`, `tests/test_receipt.py`, `tests/test_runner.py`
 - `bump` | files=7 | mentions=18 | `deploy.sh`, `deploynator/_models.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_models.py`, `tests/test_pipeline.py`, `tests/test_semver.py`
-- `build` | files=7 | mentions=17 | `deploynator/__main__.py`, `deploynator/_deb.py`, `deploynator/_receipt.py`, `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_pypi.py`, `tests/test_receipt.py`
 - `install` | files=7 | mentions=17 | `app.py`, `deploy.sh`, `deploynator/_app.py`, `deploynator/_deploy.py`, `install.sh`, `tests/test_deploy.py`, `tests/test_install_example.py`
+- `command` | files=7 | mentions=15 | `deploynator/_deb.py`, `deploynator/_receipt.py`, `deploynator/_runner.py`, `tests/test_cli_mcp.py`, `tests/test_deb.py`, `tests/test_receipt.py`, `tests/test_runner.py`
 - `file` | files=7 | mentions=14 | `deploynator/_semver.py`, `deploynator/_toml.py`, `tests/bdd_test_deploy.py`, `tests/test_deploy.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`, `tests/test_semver.py`
 - `make` | files=7 | mentions=12 | `deploynator/_deb.py`, `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_git_sync.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`
 - `empty` | files=7 | mentions=10 | `tests/test_changelog.py`, `tests/test_deb.py`, `tests/test_deploy.py`, `tests/test_install_example.py`, `tests/test_pypi.py`, `tests/test_receipt.py`, `tests/test_runner.py`
@@ -30,11 +31,10 @@ Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges 
 - `none` | files=7 | mentions=9 | `deploynator/_app.py`, `deploynator/_pypi.py`, `deploynator/_readme.py`, `deploynator/_toml.py`, `tests/test_models.py`, `tests/test_pypi.py`, `tests/test_semver.py`
 - `valid` | files=7 | mentions=9 | `deploynator/_models.py`, `deploynator/_semver.py`, `tests/test_config.py`, `tests/test_init.py`, `tests/test_models.py`, `tests/test_semver.py`, `tests/test_toml.py`
 - `platform` | files=6 | mentions=20 | `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_models.py`, `tests/test_receipt.py`
-- `runner` | files=6 | mentions=15 | `deploynator/_deb.py`, `deploynator/_docs.py`, `deploynator/_runner.py`, `tests/test_deb.py`, `tests/test_pypi.py`, `tests/test_runner.py`
+- `runner` | files=6 | mentions=17 | `deploynator/_deb.py`, `deploynator/_docs.py`, `deploynator/_runner.py`, `tests/test_deb.py`, `tests/test_pypi.py`, `tests/test_runner.py`
 - `type` | files=6 | mentions=15 | `deploynator/_app.py`, `deploynator/_models.py`, `tests/bdd_test_deploy.py`, `tests/test_changelog.py`, `tests/test_config.py`, `tests/test_models.py`
 - `cli` | files=6 | mentions=13 | `deploynator/_models.py`, `deploynator/_platforms.py`, `deploynator/_receipt.py`, `tests/test_cli_mcp.py`, `tests/test_install_example.py`, `tests/test_models.py`
-- `write` | files=6 | mentions=11 | `deploynator/_changelog.py`, `deploynator/_receipt.py`, `deploynator/_semver.py`, `tests/test_path_deploy.py`, `tests/test_receipt.py`, `tests/test_semver.py`
-- `command` | files=6 | mentions=10 | `deploynator/_deb.py`, `deploynator/_receipt.py`, `tests/test_cli_mcp.py`, `tests/test_deb.py`, `tests/test_receipt.py`, `tests/test_runner.py`
+- `write` | files=6 | mentions=12 | `deploynator/_changelog.py`, `deploynator/_receipt.py`, `deploynator/_semver.py`, `tests/test_path_deploy.py`, `tests/test_receipt.py`, `tests/test_semver.py`
 - `load` | files=6 | mentions=10 | `deploynator/_deploy.py`, `deploynator/_receipt.py`, `deploynator/_toml.py`, `tests/test_deploy.py`, `tests/test_receipt.py`, `tests/test_toml.py`
 - `semver` | files=6 | mentions=10 | `deploynator/_mcp_server.py`, `deploynator/_semver.py`, `tests/bdd_test_deploy.py`, `tests/test_config.py`, `tests/test_pipeline.py`, `tests/test_semver.py`
 - `not` | files=6 | mentions=9 | `deploynator/_receipt.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_deploy.py`, `tests/test_pipeline.py`, `tests/test_receipt.py`
@@ -44,77 +44,77 @@ Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges 
 - `shell` | files=6 | mentions=7 | `deploynator/_deb.py`, `deploynator/_platforms.py`, `tests/test_deb.py`, `tests/test_install_example.py`, `tests/test_pypi.py`, `tests/test_runner.py`
 - `dry` | files=6 | mentions=6 | `app.py`, `deploy.sh`, `deploynator/_mcp_server.py`, `tests/test_path_deploy.py`, `tests/test_pipeline.py`, `tests/test_receipt.py`
 - `create` | files=5 | mentions=18 | `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_git.py`, `deploynator/_platforms.py`, `tests/bdd_test_deploy.py`
+- `formal` | files=5 | mentions=14 | `deploynator/_runner.py`, `tests/test_cli_mcp.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`
 - `packaging` | files=5 | mentions=13 | `deploynator/_pypi.py`, `deploynator/_toml.py`, `tests/test_deb.py`, `tests/test_pypi.py`, `tests/test_toml.py`
+- `when` | files=5 | mentions=13 | `deploynator/_readme.py`, `deploynator/_runner.py`, `tests/bdd_test_deploy.py`, `tests/test_git_sync.py`, `tests/test_readme_footer.py`
 - `format` | files=5 | mentions=9 | `deploynator/_changelog.py`, `deploynator/_models.py`, `tests/bdd_test_deploy.py`, `tests/test_changelog.py`, `tests/test_models.py`
 - `upload` | files=5 | mentions=9 | `deploy.sh`, `deploynator/_deploy.py`, `deploynator/_platforms.py`, `tests/test_deb.py`, `tests/test_pypi.py`
 - `list` | files=5 | mentions=8 | `deploynator/_app.py`, `deploynator/_mcp_server.py`, `deploynator/_toml.py`, `tests/test_cli_mcp.py`, `tests/test_toml.py`
+- `missing` | files=5 | mentions=8 | `tests/test_git_sync.py`, `tests/test_readme_footer.py`, `tests/test_receipt.py`, `tests/test_runner.py`, `tests/test_toml.py`
 - `pipeline` | files=5 | mentions=8 | `deploynator/_mcp_server.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_pipeline.py`, `tests/test_pypi.py`
-- `para` | files=5 | mentions=7 | `deploynator/_deb.py`, `deploynator/_deploy.py`, `deploynator/_pypi.py`, `deploynator/_toml.py`, `tests/bdd_test_deploy.py`
-- `exists` | files=5 | mentions=6 | `deploynator/_git.py`, `deploynator/_readme.py`, `tests/test_cli_mcp.py`, `tests/test_git_sync.py`, `tests/test_install_example.py`
-- `como` | files=5 | mentions=5 | `deploynator/_deb.py`, `deploynator/_platforms.py`, `tests/bdd_test_deploy.py`, `tests/test_deb.py`, `tests/test_install_example.py`
 
 ## Verb Edges
 
 - `project` --depends_on--> `deploynator` (strength 1.00)
-- `deploy` --depends_on--> `deploynator` (strength 0.94)
+- `deploy` --depends_on--> `deploynator` (strength 0.91)
 - `release` --depends_on--> `deploynator` (strength 0.91)
-- `run` --depends_on--> `deploynator` (strength 0.81)
-- `deploynator` --depends_on--> `config` (strength 0.72)
-- `tag` --depends_on--> `deploynator` (strength 0.67)
-- `git` --depends_on--> `deploynator` (strength 0.65)
-- `failure` --depends_on--> `deploynator` (strength 0.61)
-- `path` --depends_on--> `deploynator` (strength 0.59)
-- `project` --depends_on--> `config` (strength 0.59)
-- `run` --depends_on--> `config` (strength 0.56)
-- `deploy` --depends_on--> `config` (strength 0.54)
-- `docs` --depends_on--> `deploynator` (strength 0.54)
-- `red` --depends_on--> `deploynator` (strength 0.54)
-- `toml` --depends_on--> `deploynator` (strength 0.54)
-- `deploynator` --depends_on--> `create` (strength 0.50)
-- `empty` --depends_on--> `deploynator` (strength 0.50)
-- `install` --depends_on--> `deploynator` (strength 0.50)
-- `repo` --depends_on--> `deploynator` (strength 0.50)
-- `default` --depends_on--> `deploynator` (strength 0.48)
-- `deploynator` --depends_on--> `path` (strength 0.48)
-- `release` --depends_on--> `config` (strength 0.48)
-- `name` --depends_on--> `deploynator` (strength 0.46)
-- `upload` --depends_on--> `deploynator` (strength 0.46)
-- `current` --depends_on--> `deploynator` (strength 0.44)
-- `file` --depends_on--> `deploynator` (strength 0.44)
-- `load` --depends_on--> `deploynator` (strength 0.44)
-- `not` --depends_on--> `deploynator` (strength 0.44)
-- `para` --depends_on--> `deploynator` (strength 0.44)
-- `build` --depends_on--> `deploynator` (strength 0.43)
+- `run` --depends_on--> `deploynator` (strength 0.79)
+- `deploynator` --depends_on--> `config` (strength 0.70)
+- `tag` --depends_on--> `deploynator` (strength 0.64)
+- `failure` --depends_on--> `deploynator` (strength 0.62)
+- `git` --depends_on--> `deploynator` (strength 0.62)
+- `project` --depends_on--> `config` (strength 0.61)
+- `default` --depends_on--> `deploynator` (strength 0.59)
+- `path` --depends_on--> `deploynator` (strength 0.57)
+- `run` --depends_on--> `config` (strength 0.54)
+- `deploy` --depends_on--> `config` (strength 0.52)
+- `docs` --depends_on--> `deploynator` (strength 0.52)
+- `red` --depends_on--> `deploynator` (strength 0.52)
+- `toml` --depends_on--> `deploynator` (strength 0.52)
+- `release` --depends_on--> `config` (strength 0.50)
+- `deploynator` --depends_on--> `create` (strength 0.48)
+- `empty` --depends_on--> `deploynator` (strength 0.48)
+- `install` --depends_on--> `deploynator` (strength 0.48)
+- `repo` --depends_on--> `deploynator` (strength 0.48)
+- `deploynator` --depends_on--> `path` (strength 0.46)
+- `build` --depends_on--> `deploynator` (strength 0.45)
+- `name` --depends_on--> `deploynator` (strength 0.45)
+- `upload` --depends_on--> `deploynator` (strength 0.45)
+- `current` --depends_on--> `deploynator` (strength 0.43)
 - `deploynator` --depends_on--> `project` (strength 0.43)
-- `create` --depends_on--> `deploynator` (strength 0.41)
-- `deploy` --depends_on--> `path` (strength 0.41)
+- `file` --depends_on--> `deploynator` (strength 0.43)
+- `load` --depends_on--> `deploynator` (strength 0.43)
+- `not` --depends_on--> `deploynator` (strength 0.43)
+- `command` --depends_on--> `deploynator` (strength 0.41)
+- `default` --depends_on--> `config` (strength 0.41)
 - `deploy` --depends_on--> `project` (strength 0.41)
-- `pipeline` --depends_on--> `deploynator` (strength 0.41)
 - `project` --depends_on--> `create` (strength 0.41)
-- `run` --depends_on--> `path` (strength 0.41)
-- `command` --depends_on--> `deploynator` (strength 0.39)
-- `git` --depends_on--> `config` (strength 0.39)
-- `make` --depends_on--> `deploynator` (strength 0.39)
+- `create` --depends_on--> `deploynator` (strength 0.39)
+- `deploy` --depends_on--> `path` (strength 0.39)
+- `pipeline` --depends_on--> `deploynator` (strength 0.39)
 - `project` --depends_on--> `path` (strength 0.39)
 - `project` --depends_on--> `release` (strength 0.39)
-- `shell` --depends_on--> `deploynator` (strength 0.39)
-- `version` --depends_on--> `deploynator` (strength 0.39)
-- `deploy` --depends_on--> `create` (strength 0.37)
-- `dir` --depends_on--> `deploynator` (strength 0.37)
-- `project` --depends_on--> `name` (strength 0.37)
-- `project` --depends_on--> `para` (strength 0.37)
-- `run` --depends_on--> `create` (strength 0.37)
-- `run` --depends_on--> `project` (strength 0.37)
+- `run` --depends_on--> `path` (strength 0.39)
+- `failure` --depends_on--> `config` (strength 0.38)
+- `git` --depends_on--> `config` (strength 0.38)
+- `make` --depends_on--> `deploynator` (strength 0.38)
+- `shell` --depends_on--> `deploynator` (strength 0.38)
+- `version` --depends_on--> `deploynator` (strength 0.38)
+- `deploy` --depends_on--> `create` (strength 0.36)
+- `dir` --depends_on--> `deploynator` (strength 0.36)
+- `project` --depends_on--> `name` (strength 0.36)
+- `release` --depends_on--> `create` (strength 0.36)
+- `release` --depends_on--> `project` (strength 0.36)
 
 ## Dialectic
 
-- Thesis: `build` centralizes 7 files; Antithesis: `command` pulls 6 files with 4 shared (Jaccard 0.44); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `default` pulls 9 files with 5 shared (Jaccard 0.45); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `dir` pulls 6 files with 4 shared (Jaccard 0.44); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `failure` pulls 8 files with 4 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `load` pulls 6 files with 3 shared (Jaccard 0.30); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `make` pulls 7 files with 4 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `not` pulls 6 files with 3 shared (Jaccard 0.30); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `packaging` pulls 5 files with 3 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `project` pulls 14 files with 5 shared (Jaccard 0.31); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `build` centralizes 7 files; Antithesis: `runner` pulls 6 files with 3 shared (Jaccard 0.30); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `command` pulls 7 files with 5 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `default` pulls 12 files with 6 shared (Jaccard 0.43); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `dir` pulls 6 files with 4 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `failure` pulls 9 files with 5 shared (Jaccard 0.42); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `make` pulls 7 files with 4 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `packaging` pulls 5 files with 3 shared (Jaccard 0.30); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `project` pulls 15 files with 6 shared (Jaccard 0.35); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `run` pulls 16 files with 6 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `runner` pulls 6 files with 4 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `build` centralizes 8 files; Antithesis: `target` pulls 6 files with 4 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

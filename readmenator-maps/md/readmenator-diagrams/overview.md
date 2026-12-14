@@ -44,8 +44,8 @@ deploynator: _toml groups 10 files (py) around _target_regex, list_make_targets,
 - <a href="../deploynator/_toml.py#L75-L100">deploynator/_toml.py::looks_like_packaging_project</a>
 - <a href="../deploynator/_toml.py#L101-L149">deploynator/_toml.py::detect_test_commands</a>
 - <a href="../deploynator/_toml.py#L150-L176">deploynator/_toml.py::_auto_toml_config</a>
-- <a href="../deploynator/_toml.py#L177-L199">deploynator/_toml.py::TomlConfig</a>
-- <a href="../deploynator/_toml.py#L200-L208">deploynator/_toml.py::__post_init__</a>
+- <a href="../deploynator/_toml.py#L177-L202">deploynator/_toml.py::TomlConfig</a>
+- <a href="../deploynator/_toml.py#L203-L212">deploynator/_toml.py::__post_init__</a>
 
 ### deploynator: _mcp_server (2)
 
@@ -74,8 +74,8 @@ deploynator: _receipt groups 7 files (py) around DeploynatorApp, __init__, auth_
 - <a href="../deploynator/_app.py#L43-L53">deploynator/_app.py::auth_status</a>
 - <a href="../deploynator/_app.py#L54-L66">deploynator/_app.py::_auth_github</a>
 - <a href="../deploynator/_app.py#L67-L83">deploynator/_app.py::_auth_gitlab</a>
-- <a href="../deploynator/_app.py#L84-L184">deploynator/_app.py::_auth_bitbucket</a>
-- <a href="../deploynator/_app.py#L185-L261">deploynator/_app.py::init_project</a>
+- <a href="../deploynator/_app.py#L84-L192">deploynator/_app.py::_auth_bitbucket</a>
+- <a href="../deploynator/_app.py#L193-L269">deploynator/_app.py::init_project</a>
 
 ### deploynator: _models (4)
 

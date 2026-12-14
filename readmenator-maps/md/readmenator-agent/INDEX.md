@@ -19,14 +19,14 @@
 | `deploynator/_pypi.py` | prompt_for_credentials: Pide el token PyPI por input oculto solo si hay TTY. | deploynator | 8 | 2 |
 | `deploynator/_readme.py` | footer_block: Return the anchored deploy footer block. | deploynator | 4 | 2 |
 | `deploynator/_receipt.py` | Receipt contract: operational trace of a deploynator release. | deploynator | 43 | 2 |
-| `deploynator/_runner.py` | - | deploynator | 3 | 2 |
+| `deploynator/_runner.py` | FormalRunner: Runs the project's formal verification when [formal] enabled = true. | deploynator | 6 | 2 |
 | `deploynator/_semver.py` | - | deploynator | 9 | 5 |
 | `deploynator/_toml.py` | list_make_targets: Lee el Makefile y devuelve sus targets sin ejecutar nada. | deploynator | 10 | 13 |
 | `install.sh` | - | root | 0 | 0 |
 | `tests/__init__.py` | - | tests | 0 | 0 |
 | `tests/bdd_test_deploy.py` | BDD-style tests for deploynator using behavior-driven patterns. | tests | 10 | 0 |
 | `tests/test_changelog.py` | - | tests | 8 | 0 |
-| `tests/test_cli_mcp.py` | RED: bare = interactive, flags = headless + MCP server. | tests | 11 | 0 |
+| `tests/test_cli_mcp.py` | RED: bare = interactive, flags = headless + MCP server. | tests | 12 | 0 |
 | `tests/test_config.py` | - | tests | 10 | 0 |
 | `tests/test_deb.py` | RED: DebRunner — detecta packaging C, build .deb, upload como asset (espejo PyPI). | tests | 24 | 0 |
 | `tests/test_deploy.py` | - | tests | 11 | 0 |
@@ -34,11 +34,11 @@
 | `tests/test_init.py` | RED: init deja deploy.sh genérico + deploynator.toml starter. | tests | 6 | 0 |
 | `tests/test_install_example.py` | RED: install como pip install + app.py ejemplo de librería. | tests | 12 | 0 |
 | `tests/test_models.py` | - | tests | 44 | 0 |
-| `tests/test_path_deploy.py` | Path-direct deploy + tag prefijos + version_file toml (ReadMenator real). | tests | 10 | 0 |
+| `tests/test_path_deploy.py` | Path-direct deploy + tag prefijos + version_file toml (ReadMenator real). | tests | 12 | 0 |
 | `tests/test_pipeline.py` | RED: pipeline deploy — tests gate + docs non-blocking + bump override + max(file,tag). | tests | 12 | 0 |
 | `tests/test_pypi.py` | RED: PyPI runner — detecta packaging, build limpio, upload twine. | tests | 25 | 0 |
 | `tests/test_readme_footer.py` | Tests for the deploy README footer injector. | tests | 6 | 0 |
-| `tests/test_receipt.py` | - | tests | 47 | 0 |
-| `tests/test_runner.py` | RED: TestRunner + DocsRunner contracts. | tests | 16 | 0 |
+| `tests/test_receipt.py` | - | tests | 50 | 0 |
+| `tests/test_runner.py` | RED: TestRunner + DocsRunner contracts. | tests | 22 | 0 |
 | `tests/test_semver.py` | - | tests | 11 | 0 |
-| `tests/test_toml.py` | RED: TomlConfig contract — deploynator.toml per-project. | tests | 27 | 0 |
+| `tests/test_toml.py` | RED: TomlConfig contract — deploynator.toml per-project. | tests | 30 | 0 |

@@ -3,15 +3,24 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `TestWrite` | class | `tests/test_receipt.py:200` | `class TestWrite` |
+| `_DeployFixture` | class | `tests/test_receipt.py:332` | `class _DeployFixture` |
+| `__init__` | method | `tests/test_receipt.py:333` | `def __init__(self, base)` |
+| `_make_repo` | function | `tests/test_receipt.py:338` | `def _make_repo(base)` |
+| `_project` | method | `tests/test_receipt.py:242` | `def _project(self, platforms)` |
+| `_toml` | method | `tests/test_receipt.py:248` | `def _toml(self)` |
 | `test_collect_secret_values_from_env` | method | `tests/test_receipt.py:41` | `def test_collect_secret_values_from_env(self, monkeypatch)` |
 | `test_command_record_defaults_observed` | method | `tests/test_receipt.py:63` | `def test_command_record_defaults_observed(self)` |
 | `test_default_path_structure` | method | `tests/test_receipt.py:232` | `def test_default_path_structure(self)` |
-| `test_dry_run_trace_writes_plan` | method | `tests/test_receipt.py:322` | `def test_dry_run_trace_writes_plan(self)` |
+| `test_dry_run_trace_writes_plan` | method | `tests/test_receipt.py:359` | `def test_dry_run_trace_writes_plan(self)` |
 | `test_edge_record_fields` | method | `tests/test_receipt.py:68` | `def test_edge_record_fields(self)` |
 | `test_empty_text_unchanged` | method | `tests/test_receipt.py:35` | `def test_empty_text_unchanged(self)` |
-| `test_failed_run_records_guard` | method | `tests/test_receipt.py:351` | `def test_failed_run_records_guard(self)` |
+| `test_failed_run_records_guard` | method | `tests/test_receipt.py:388` | `def test_failed_run_records_guard(self)` |
 | `test_feasible_set_respects_config` | method | `tests/test_receipt.py:252` | `def test_feasible_set_respects_config(self)` |
-| `test_full_run_observed_edges` | method | `tests/test_receipt.py:375` | `def test_full_run_observed_edges(self)` |
+| `test_formal_default_command` | method | `tests/test_receipt.py:306` | `def test_formal_default_command(self)` |
+| `test_formal_disabled_or_skipped_drops_edges` | method | `tests/test_receipt.py:316` | `def test_formal_disabled_or_skipped_drops_edges(self)` |
+| `test_formal_edge_from_toml` | method | `tests/test_receipt.py:294` | `def test_formal_edge_from_toml(self)` |
+| `test_full_run_observed_edges` | method | `tests/test_receipt.py:412` | `def test_full_run_observed_edges(self)` |
 | `test_load_dict_roundtrip` | method | `tests/test_receipt.py:96` | `def test_load_dict_roundtrip(self)` |
 | `test_mark_failure` | method | `tests/test_receipt.py:139` | `def test_mark_failure(self)` |
 | `test_no_match_unchanged` | method | `tests/test_receipt.py:38` | `def test_no_match_unchanged(self)` |
@@ -38,15 +47,21 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `test_write_rejects_symlink` | method | `tests/test_receipt.py:211` | `def test_write_rejects_symlink(self)` |
 | `test_write_rejects_symlink_parent` | method | `tests/test_receipt.py:222` | `def test_write_rejects_symlink_parent(self)` |
 | `TestDocsRunner` | class | `tests/test_runner.py:122` | `class TestDocsRunner` |
+| `TestFormalRunner` | class | `tests/test_runner.py:176` | `class TestFormalRunner` |
 | `TestTestRunner` | class | `tests/test_runner.py:24` | `class TestTestRunner` |
+| `_formal_toml` | function | `tests/test_runner.py:165` | `def _formal_toml(enabled, command, timeout)` |
 | `_toml` | function | `tests/test_runner.py:8` | `def _toml(commands, timeout)` |
 | `test_auto_false_skips` | method | `tests/test_runner.py:144` | `def test_auto_false_skips(self)` |
+| `test_disabled_by_default_is_a_pass` | method | `tests/test_runner.py:177` | `def test_disabled_by_default_is_a_pass(self)` |
 | `test_empty_commands_allow_no_tests_passes` | method | `tests/test_runner.py:59` | `def test_empty_commands_allow_no_tests_passes(self)` |
 | `test_empty_commands_no_tests_dir_fails` | method | `tests/test_runner.py:50` | `def test_empty_commands_no_tests_dir_fails(self)` |
 | `test_empty_string_command_rejected` | method | `tests/test_runner.py:98` | `def test_empty_string_command_rejected(self)` |
+| `test_enabled_failing_command_blocks` | method | `tests/test_runner.py:194` | `def test_enabled_failing_command_blocks(self)` |
+| `test_enabled_passing_command` | method | `tests/test_runner.py:186` | `def test_enabled_passing_command(self)` |
 | `test_failing_command` | method | `tests/test_runner.py:33` | `def test_failing_command(self)` |
 | `test_failing_docs_returns_false` | method | `tests/test_runner.py:130` | `def test_failing_docs_returns_false(self)` |
 | `test_make_target_runs` | method | `tests/test_runner.py:106` | `def test_make_target_runs(self)` |
+| `test_missing_command_fails` | method | `tests/test_runner.py:203` | `def test_missing_command_fails(self)` |
 | `test_multiple_commands_stop_on_first_failure` | method | `tests/test_runner.py:42` | `def test_multiple_commands_stop_on_first_failure(self)` |
 | `test_no_shell_injection` | method | `tests/test_runner.py:74` | `def test_no_shell_injection(self)` |
 | `test_no_shell_injection` | method | `tests/test_runner.py:158` | `def test_no_shell_injection(self)` |
@@ -78,6 +93,9 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `test_detect_falls_back_to_test` | method | `tests/test_toml.py:106` | `def test_detect_falls_back_to_test(self)` |
 | `test_detect_prefers_test_host` | method | `tests/test_toml.py:100` | `def test_detect_prefers_test_host(self)` |
 | `test_detect_test_host_alone_wins` | method | `tests/test_toml.py:181` | `def test_detect_test_host_alone_wins(self)` |
+| `test_formal_section_is_off_by_default` | method | `tests/test_toml.py:221` | `def test_formal_section_is_off_by_default(self)` |
+| `test_formal_section_parsed` | method | `tests/test_toml.py:229` | `def test_formal_section_parsed(self)` |
+| `test_formal_timeout_clamped` | method | `tests/test_toml.py:243` | `def test_formal_timeout_clamped(self)` |
 | `test_frozen` | method | `tests/test_toml.py:78` | `def test_frozen(self)` |
 | `test_list_targets_ignores_recipes` | method | `tests/test_toml.py:91` | `def test_list_targets_ignores_recipes(self)` |
 | `test_load_missing_makefile_uses_make` | method | `tests/test_toml.py:126` | `def test_load_missing_makefile_uses_make(self)` |

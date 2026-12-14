@@ -81,7 +81,7 @@ class DeploynatorApp
 | Name | Type | Default | Description |
 |---|---|---|---|
 | [`DEPLOY_SH_TEMPLATE`](#deploynatorapp-deploy_sh_template) |  | `'#!/bin/bash\n# deploy.sh -- one-liner deploy via deploynator (generic per-repo script).\n# Deployed by deploynator: detects its own directory, ensures tooling,\n# then releases this repo. Usage:\n# ./deploy.sh # patch release (smallest bump)\n# ./deploy.sh feat --dry-run # preview a minor release\n# ./deploy.sh fix --no-test # patch release skipping tests\nset -euo pipefail\n\nDIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"\nTYPE="patch"\nif [ $# -gt 0 ]; then\n TYPE="$1"\n shift\nfi\n\nPIP_BIN="pip"\ncommand -v pip >/dev/null 2>&1 \|\| PIP_BIN="pip3"\n\n# Install or update one package (best effort: works offline with current versions,\n# on PEP 668 systems, and before the PyPI upload via git fallback).\nensure_pkg() {\n if python3 -c "import $1" 2>/dev/null; then\n "$PIP_BIN" install -U "$2" 2>/dev/null \|\| true\n else\n "$PIP_BIN" install "$2" 2>/dev/null \\\n \|\| "$PIP_BIN" install "$3" 2>/dev/null \\\n \|\| "$PIP_BIN" install --break-system-packages "$2" 2>/dev/null \\\n \|\| "$PIP_BIN" install --break-system-packages "$3" 2>/dev/null \\\n \|\| true\n fi\n}\n\nensure_pkg deploynator deploynator "git+https://github.com/grisuno/deploynator.git"\nensure_pkg readmenator readmenator readmenator\nensure_pkg build build build\nensure_pkg twine twine twine\n\nif ! python3 -c "import deploynator" 2>/dev/null; then\n echo "[!] deploynator not available and install failed (offline?)." >&2\n exit 1\nfi\n\nexec python3 -m deploynator release --type "$TYPE" --project "$DIR" "$@"\n'` |  |
-| [`DEPLOY_TOML_TEMPLATE`](#deploynatorapp-deploy_toml_template) |  | `` '# deploynator.toml -- per-project deploy config (created by `deploynator init`).\n# Docs: specify version file, tests, docs and PyPI behaviour for this repo.\n\n[project]\nname = "{name}"\nversion_file = "version.json"\n\n[tests]\ncommands = ["python -m pytest tests/ -q"]\ntimeout_s = 300\nallow_no_tests = false\n\n[docs]\nauto = true\ncommand = "python -m readmenator . --rebuild"\ntimeout_s = 300\n\n[deploy]\nbranch = "main"\nremote = "origin"\n# Default release message when CLI gives no --subject/--message\n# nor trailing words (e.g. message = "chore: nightly sync").\n# CLI always wins over this value.\nmessage = ""\n\n[pypi]\nenabled = true\nrepo = "pypi"\nclean_dist = true\ntimeout_s = 600\n\n[deb]\n# Proyectos C (Makefile): si hay debian/control o un target\n# deb\|package-deb\|dist-deb\|deb-package\|package, construye el .deb\n# y lo sube como asset del release (equivalente PyPI para apt/dpkg).\n# build = "" -> auto (`make <target>` o dpkg-buildpackage).\n# Ej. C explícito: build = "make deb".\nenabled = true\nbuild = ""\noutdir = "dist-deb"\nclean_dist = true\ntimeout_s = 600\nupload_assets = true\n' `` |  |
+| [`DEPLOY_TOML_TEMPLATE`](#deploynatorapp-deploy_toml_template) |  | `` '# deploynator.toml -- per-project deploy config (created by `deploynator init`).\n# Docs: specify version file, tests, docs and PyPI behaviour for this repo.\n\n[project]\nname = "{name}"\nversion_file = "version.json"\n\n[tests]\ncommands = ["python -m pytest tests/ -q"]\ntimeout_s = 300\nallow_no_tests = false\n\n[formal]\n# Pruebas formales (opcionales, apagadas por defecto).\n# enabled = true corre `command` despues de los tests; si falla, el\n# release se bloquea. --no-formal lo apaga en una corrida.\nenabled = false\ncommand = "canything formal ."\ntimeout_s = 600\n\n[docs]\nauto = true\ncommand = "python -m readmenator . --rebuild"\ntimeout_s = 300\n\n[deploy]\nbranch = "main"\nremote = "origin"\n# Default release message when CLI gives no --subject/--message\n# nor trailing words (e.g. message = "chore: nightly sync").\n# CLI always wins over this value.\nmessage = ""\n\n[pypi]\nenabled = true\nrepo = "pypi"\nclean_dist = true\ntimeout_s = 600\n\n[deb]\n# Proyectos C (Makefile): si hay debian/control o un target\n# deb\|package-deb\|dist-deb\|deb-package\|package, construye el .deb\n# y lo sube como asset del release (equivalente PyPI para apt/dpkg).\n# build = "" -> auto (`make <target>` o dpkg-buildpackage).\n# Ej. C explícito: build = "make deb".\nenabled = true\nbuild = ""\noutdir = "dist-deb"\nclean_dist = true\ntimeout_s = 600\nupload_assets = true\n' `` |  |
 
 **Members**
 
@@ -163,7 +163,7 @@ def auth_status(self) -> dict[str, bool]
 
 #### `DeploynatorApp.init_project`
 
-`method` | [deploynator/_app.py:185](../../deploynator/_app.py#L185)
+`method` | [deploynator/_app.py:193](../../deploynator/_app.py#L193)
 
 ```python
 def init_project(self, project_path: str = '', name: str = '') -> str
@@ -186,7 +186,7 @@ def init_project(self, project_path: str = '', name: str = '') -> str
 
 #### `DeploynatorApp.start_branch`
 
-`method` | [deploynator/_app.py:262](../../deploynator/_app.py#L262)
+`method` | [deploynator/_app.py:270](../../deploynator/_app.py#L270)
 
 ```python
 def start_branch(self, commit_type: str, description: str, project_path: str = '', project_name: str = '', remote: bool = False) -> str
@@ -212,7 +212,7 @@ def start_branch(self, commit_type: str, description: str, project_path: str = '
 
 #### `DeploynatorApp.commit`
 
-`method` | [deploynator/_app.py:318](../../deploynator/_app.py#L318)
+`method` | [deploynator/_app.py:326](../../deploynator/_app.py#L326)
 
 ```python
 def commit(self, commit_type: str, subject: str, scope: str = '', body: str = '', project_path: str = '', project_name: str = '', dry_run: bool = False) -> str
@@ -240,10 +240,10 @@ def commit(self, commit_type: str, subject: str, scope: str = '', body: str = ''
 
 #### `DeploynatorApp.release`
 
-`method` | [deploynator/_app.py:377](../../deploynator/_app.py#L377)
+`method` | [deploynator/_app.py:385](../../deploynator/_app.py#L385)
 
 ```python
-def release(self, commit_type: str = 'release', subject: str = '', scope: str = '', body: str = '', message: str = '', project_name: str = '', bump: str = '', dry_run: bool = False, platforms: list[str] | None = None, all_projects: bool = False, no_test: bool = False, no_docs: bool = False, no_pypi: bool = False, no_deb: bool = False, verbose: bool = False, receipt_path: str | None = None, trace: bool = False) -> list[DeployResult]
+def release(self, commit_type: str = 'release', subject: str = '', scope: str = '', body: str = '', message: str = '', project_name: str = '', bump: str = '', dry_run: bool = False, platforms: list[str] | None = None, all_projects: bool = False, no_test: bool = False, no_docs: bool = False, no_pypi: bool = False, no_deb: bool = False, no_formal: bool = False, verbose: bool = False, receipt_path: str | None = None, trace: bool = False) -> list[DeployResult]
 ```
 
 **Parameters**
@@ -264,6 +264,7 @@ def release(self, commit_type: str = 'release', subject: str = '', scope: str = 
 | `no_docs` | `bool` | `False` |  |
 | `no_pypi` | `bool` | `False` |  |
 | `no_deb` | `bool` | `False` |  |
+| `no_formal` | `bool` | `False` |  |
 | `verbose` | `bool` | `False` |  |
 | `receipt_path` | `str \| None` | `None` |  |
 | `trace` | `bool` | `False` |  |
@@ -278,7 +279,7 @@ def release(self, commit_type: str = 'release', subject: str = '', scope: str = 
 
 #### `DeploynatorApp.generate_docs`
 
-`method` | [deploynator/_app.py:519](../../deploynator/_app.py#L519)
+`method` | [deploynator/_app.py:529](../../deploynator/_app.py#L529)
 
 ```python
 def generate_docs(self, project_path: str = '', project_name: str = '') -> bool
@@ -301,7 +302,7 @@ def generate_docs(self, project_path: str = '', project_name: str = '') -> bool
 
 #### `DeploynatorApp.status`
 
-`method` | [deploynator/_app.py:525](../../deploynator/_app.py#L525)
+`method` | [deploynator/_app.py:535](../../deploynator/_app.py#L535)
 
 ```python
 def status(self, project_path: str = '', project_name: str = '') -> dict
@@ -324,7 +325,7 @@ def status(self, project_path: str = '', project_name: str = '') -> dict
 
 #### `DeploynatorApp.list_projects`
 
-`method` | [deploynator/_app.py:545](../../deploynator/_app.py#L545)
+`method` | [deploynator/_app.py:555](../../deploynator/_app.py#L555)
 
 ```python
 def list_projects(self, search_path: str = '') -> list[ProjectConfig]
@@ -346,7 +347,7 @@ def list_projects(self, search_path: str = '') -> list[ProjectConfig]
 
 #### `DeploynatorApp.generate_ci`
 
-`method` | [deploynator/_app.py:550](../../deploynator/_app.py#L550)
+`method` | [deploynator/_app.py:560](../../deploynator/_app.py#L560)
 
 ```python
 def generate_ci(self, project_name: str = '', all_projects: bool = False) -> list[str]
@@ -369,7 +370,7 @@ def generate_ci(self, project_name: str = '', all_projects: bool = False) -> lis
 
 #### `DeploynatorApp.install_deps`
 
-`method` | [deploynator/_app.py:566](../../deploynator/_app.py#L566)
+`method` | [deploynator/_app.py:576](../../deploynator/_app.py#L576)
 
 ```python
 def install_deps(self, project_name: str = '') -> dict[str, bool]
@@ -391,7 +392,7 @@ def install_deps(self, project_name: str = '') -> dict[str, bool]
 
 #### `DeploynatorApp.install_packages`
 
-`method` | [deploynator/_app.py:577](../../deploynator/_app.py#L577)
+`method` | [deploynator/_app.py:587](../../deploynator/_app.py#L587)
 
 ```python
 def install_packages(self, packages: list[str] | None = None) -> dict[str, bool]
@@ -413,7 +414,7 @@ pip install/upgrade packages (default: deploynator from PyPI).
 
 #### `DeploynatorApp.interactive_menu`
 
-`method` | [deploynator/_app.py:604](../../deploynator/_app.py#L604)
+`method` | [deploynator/_app.py:614](../../deploynator/_app.py#L614)
 
 ```python
 def interactive_menu(self) -> None

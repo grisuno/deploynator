@@ -41,16 +41,17 @@
 - Language: py
 - Symbols:
   - `TestCliMode` (class, line 4) `class TestCliMode`
-  - `TestMCPServer` (class, line 35) `class TestMCPServer`
+  - `TestMCPServer` (class, line 42) `class TestMCPServer`
   - `test_bare_invokes_interactive` (method, line 5) `def test_bare_invokes_interactive(self, monkeypatch)`
   - `test_explicit_interactive_still_works` (method, line 15) `def test_explicit_interactive_still_works(self)`
   - `test_release_flags_headless` (method, line 20) `def test_release_flags_headless(self)`
-  - `test_serve_command_exists` (method, line 29) `def test_serve_command_exists(self)`
-  - `_server` (method, line 36) `def _server(self, tmp)`
-  - `test_initialize_and_list` (method, line 43) `def test_initialize_and_list(self, tmp_path)`
-  - `test_call_status_and_projects` (method, line 55) `def test_call_status_and_projects(self, tmp_path)`
-  - `test_unknown_tool_errors` (method, line 71) `def test_unknown_tool_errors(self, tmp_path)`
-  - `test_resources_list` (method, line 82) `def test_resources_list(self, tmp_path)`
+  - `test_release_no_formal_flag` (method, line 29) `def test_release_no_formal_flag(self)`
+  - `test_serve_command_exists` (method, line 36) `def test_serve_command_exists(self)`
+  - `_server` (method, line 43) `def _server(self, tmp)`
+  - `test_initialize_and_list` (method, line 50) `def test_initialize_and_list(self, tmp_path)`
+  - `test_call_status_and_projects` (method, line 62) `def test_call_status_and_projects(self, tmp_path)`
+  - `test_unknown_tool_errors` (method, line 78) `def test_unknown_tool_errors(self, tmp_path)`
+  - `test_resources_list` (method, line 89) `def test_resources_list(self, tmp_path)`
 - Depends on: `deploynator/__init__.py`, `deploynator/__main__.py`, `deploynator/_config.py`, `deploynator/_mcp_server.py`
 
 ## tests/test_config.py
@@ -216,16 +217,18 @@
 - Layer: testing
 - Language: py
 - Symbols:
-  - `_git_init` (function, line 7) `def _git_init(tmp)`
-  - `TestTagPrefixes` (class, line 17) `class TestTagPrefixes`
-  - `TestTomlVersionFile` (class, line 37) `class TestTomlVersionFile`
-  - `TestPathDirectRelease` (class, line 51) `class TestPathDirectRelease`
-  - `test_release_v_prefix` (method, line 18) `def test_release_v_prefix(self)`
-  - `test_v_prefix` (method, line 27) `def test_v_prefix(self)`
-  - `test_write_pyproject_toml` (method, line 38) `def test_write_pyproject_toml(self)`
-  - `test_release_by_path_dry_run` (method, line 52) `def test_release_by_path_dry_run(self)`
-  - `test_no_platforms_pushes_to_origin` (method, line 63) `def test_no_platforms_pushes_to_origin(self)`
-  - `test_name_wins_over_cwd_subdir` (method, line 94) `def test_name_wins_over_cwd_subdir(self)`
+  - `_git_init` (function, line 8) `def _git_init(tmp)`
+  - `TestTagPrefixes` (class, line 18) `class TestTagPrefixes`
+  - `TestTomlVersionFile` (class, line 38) `class TestTomlVersionFile`
+  - `TestTagCollision` (class, line 52) `class TestTagCollision`
+  - `TestPathDirectRelease` (class, line 85) `class TestPathDirectRelease`
+  - `test_release_v_prefix` (method, line 19) `def test_release_v_prefix(self)`
+  - `test_v_prefix` (method, line 28) `def test_v_prefix(self)`
+  - `test_write_pyproject_toml` (method, line 39) `def test_write_pyproject_toml(self)`
+  - `test_collision_bumps_version_before_write` (method, line 53) `def test_collision_bumps_version_before_write(self)`
+  - `test_release_by_path_dry_run` (method, line 86) `def test_release_by_path_dry_run(self)`
+  - `test_no_platforms_pushes_to_origin` (method, line 97) `def test_no_platforms_pushes_to_origin(self)`
+  - `test_name_wins_over_cwd_subdir` (method, line 128) `def test_name_wins_over_cwd_subdir(self)`
 - Depends on: `deploynator/__init__.py`, `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_models.py`, `deploynator/_semver.py`
 
 ## tests/test_pipeline.py
@@ -303,9 +306,9 @@
   - `TestCapture` (class, line 153) `class TestCapture`
   - `TestWrite` (class, line 200) `class TestWrite`
   - `TestBuildPlan` (class, line 241) `class TestBuildPlan`
-  - `_DeployFixture` (class, line 295) `class _DeployFixture`
-  - `_make_repo` (function, line 301) `def _make_repo(base)`
-  - `TestDeployReceipts` (class, line 321) `class TestDeployReceipts`
+  - `_DeployFixture` (class, line 332) `class _DeployFixture`
+  - `_make_repo` (function, line 338) `def _make_repo(base)`
+  - `TestDeployReceipts` (class, line 358) `class TestDeployReceipts`
   - `test_replaces_secret` (method, line 31) `def test_replaces_secret(self)`
   - `test_empty_text_unchanged` (method, line 35) `def test_empty_text_unchanged(self)`
   - `test_no_match_unchanged` (method, line 38) `def test_no_match_unchanged(self)`
@@ -339,10 +342,13 @@
   - `test_override_changes_evidence_and_confidence` (method, line 268) `def test_override_changes_evidence_and_confidence(self)`
   - `test_test_docs_edges_from_toml` (method, line 278) `def test_test_docs_edges_from_toml(self)`
   - `test_no_test_docs_flag_drops_edges` (method, line 288) `def test_no_test_docs_flag_drops_edges(self)`
-  - `__init__` (method, line 296) `def __init__(self, base)`
-  - `test_dry_run_trace_writes_plan` (method, line 322) `def test_dry_run_trace_writes_plan(self)`
-  - `test_failed_run_records_guard` (method, line 351) `def test_failed_run_records_guard(self)`
-  - `test_full_run_observed_edges` (method, line 375) `def test_full_run_observed_edges(self)`
+  - `test_formal_edge_from_toml` (method, line 294) `def test_formal_edge_from_toml(self)`
+  - `test_formal_default_command` (method, line 306) `def test_formal_default_command(self)`
+  - `test_formal_disabled_or_skipped_drops_edges` (method, line 316) `def test_formal_disabled_or_skipped_drops_edges(self)`
+  - `__init__` (method, line 333) `def __init__(self, base)`
+  - `test_dry_run_trace_writes_plan` (method, line 359) `def test_dry_run_trace_writes_plan(self)`
+  - `test_failed_run_records_guard` (method, line 388) `def test_failed_run_records_guard(self)`
+  - `test_full_run_observed_edges` (method, line 412) `def test_full_run_observed_edges(self)`
 - Depends on: `deploynator/_config.py`, `deploynator/_deploy.py`, `deploynator/_models.py`, `deploynator/_receipt.py`, `deploynator/_toml.py`
 
 ## tests/test_runner.py
@@ -353,6 +359,8 @@
   - `_toml` (function, line 8) `def _toml(commands, timeout)`
   - `TestTestRunner` (class, line 24) `class TestTestRunner`
   - `TestDocsRunner` (class, line 122) `class TestDocsRunner`
+  - `_formal_toml` (function, line 165) `def _formal_toml(enabled, command, timeout)`
+  - `TestFormalRunner` (class, line 176) `class TestFormalRunner`
   - `test_passing_command` (method, line 25) `def test_passing_command(self)`
   - `test_failing_command` (method, line 33) `def test_failing_command(self)`
   - `test_multiple_commands_stop_on_first_failure` (method, line 42) `def test_multiple_commands_stop_on_first_failure(self)`
@@ -366,6 +374,10 @@
   - `test_failing_docs_returns_false` (method, line 130) `def test_failing_docs_returns_false(self)`
   - `test_auto_false_skips` (method, line 144) `def test_auto_false_skips(self)`
   - `test_no_shell_injection` (method, line 158) `def test_no_shell_injection(self)`
+  - `test_disabled_by_default_is_a_pass` (method, line 177) `def test_disabled_by_default_is_a_pass(self)`
+  - `test_enabled_passing_command` (method, line 186) `def test_enabled_passing_command(self)`
+  - `test_enabled_failing_command_blocks` (method, line 194) `def test_enabled_failing_command_blocks(self)`
+  - `test_missing_command_fails` (method, line 203) `def test_missing_command_fails(self)`
 - Depends on: `deploynator/_config.py`, `deploynator/_docs.py`, `deploynator/_runner.py`, `deploynator/_toml.py`
 
 ## tests/test_semver.py
@@ -417,4 +429,7 @@
   - `test_auto_pypi_enabled_for_packaging` (method, line 194) `def test_auto_pypi_enabled_for_packaging(self)`
   - `test_auto_pypi_disabled_for_plain_c` (method, line 204) `def test_auto_pypi_disabled_for_plain_c(self)`
   - `test_looks_like_packaging_setup_py` (method, line 212) `def test_looks_like_packaging_setup_py(self)`
+  - `test_formal_section_is_off_by_default` (method, line 221) `def test_formal_section_is_off_by_default(self)`
+  - `test_formal_section_parsed` (method, line 229) `def test_formal_section_parsed(self)`
+  - `test_formal_timeout_clamped` (method, line 243) `def test_formal_timeout_clamped(self)`
 - Depends on: `deploynator/_toml.py`

@@ -39,6 +39,7 @@ flowchart LR
     n_deploynator__docs_py__DocsRunner___init__["_docs.DocsRunner.__init__"]
     n_deploynator__git_py__GitOperations___init__["_git.GitOperations.__init__"]
     n_deploynator__pypi_py__PyPIRunner___init__["_pypi.PyPIRunner.__init__"]
+    n_deploynator__runner_py__FormalRunner___init__["_runner.FormalRunner.__init__"]
     n_deploynator__runner_py__TestRunner___init__["_runner.TestRunner.__init__"]
     n_deploynator__semver_py__SemverManager___init__["_semver.SemverManager.__init__"]
     n_deploynator__deploy_py__DeployOrchestrator_deploy(["DeployOrchestrator.deploy"])
@@ -61,6 +62,7 @@ flowchart LR
     n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__docs_py__DocsRunner___init__
     n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__git_py__GitOperations___init__
     n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__pypi_py__PyPIRunner___init__
+    n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__runner_py__FormalRunner___init__
     n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__runner_py__TestRunner___init__
     n_deploynator__deploy_py__DeployOrchestrator___init__ -.-> n_deploynator__semver_py__SemverManager___init__
     n_deploynator__deploy_py__DeployOrchestrator_deploy -.-> n_deploynator__models_py__DeployResult
@@ -195,7 +197,7 @@ def __init__(self, config: Config) -> None
 |---|---|---|---|
 | `config` | `Config` |  |  |
 
-*Calls:* [`ChangelogGenerator.__init__`](deploynator._changelog.py.md#changeloggenerator-__init__), [`DebRunner.__init__`](deploynator._deb.py.md#debrunner-__init__), [`ProjectDiscovery.__init__`](#projectdiscovery-__init__), [`DocsRunner.__init__`](deploynator._docs.py.md#docsrunner-__init__), [`GitOperations.__init__`](deploynator._git.py.md#gitoperations-__init__), [`PyPIRunner.__init__`](deploynator._pypi.py.md#pypirunner-__init__), [`TestRunner.__init__`](deploynator._runner.py.md#testrunner-__init__), [`SemverManager.__init__`](deploynator._semver.py.md#semvermanager-__init__)
+*Calls:* [`ChangelogGenerator.__init__`](deploynator._changelog.py.md#changeloggenerator-__init__), [`DebRunner.__init__`](deploynator._deb.py.md#debrunner-__init__), [`ProjectDiscovery.__init__`](#projectdiscovery-__init__), [`DocsRunner.__init__`](deploynator._docs.py.md#docsrunner-__init__), [`GitOperations.__init__`](deploynator._git.py.md#gitoperations-__init__), [`PyPIRunner.__init__`](deploynator._pypi.py.md#pypirunner-__init__), [`FormalRunner.__init__`](deploynator._runner.py.md#formalrunner-__init__), [`TestRunner.__init__`](deploynator._runner.py.md#testrunner-__init__), [`SemverManager.__init__`](deploynator._semver.py.md#semvermanager-__init__)
 
 *Called by:* [`DeploynatorApp.__init__`](deploynator._app.py.md#deploynatorapp-__init__)
 
@@ -203,10 +205,10 @@ def __init__(self, config: Config) -> None
 
 #### `DeployOrchestrator.deploy`
 
-`method` | [deploynator/_deploy.py:113](../../deploynator/_deploy.py#L113)
+`method` | [deploynator/_deploy.py:114](../../deploynator/_deploy.py#L114)
 
 ```python
-def deploy(self, project: ProjectConfig, commit_type: CommitType, subject: str, scope: str = '', body: str = '', dry_run: bool = False, platforms_override: list[Platform] | None = None, run_tests: bool = True, run_docs: bool = True, force_bump: str | None = None, run_pypi: bool = True, run_deb: bool = True, verbose: bool = False, receipt_path: str | None = None, trace: bool = False) -> DeployResult
+def deploy(self, project: ProjectConfig, commit_type: CommitType, subject: str, scope: str = '', body: str = '', dry_run: bool = False, platforms_override: list[Platform] | None = None, run_tests: bool = True, run_docs: bool = True, force_bump: str | None = None, run_pypi: bool = True, run_deb: bool = True, run_formal: bool = True, verbose: bool = False, receipt_path: str | None = None, trace: bool = False) -> DeployResult
 ```
 
 **Parameters**
@@ -225,6 +227,7 @@ def deploy(self, project: ProjectConfig, commit_type: CommitType, subject: str, 
 | `force_bump` | `str \| None` | `None` |  |
 | `run_pypi` | `bool` | `True` |  |
 | `run_deb` | `bool` | `True` |  |
+| `run_formal` | `bool` | `True` |  |
 | `verbose` | `bool` | `False` |  |
 | `receipt_path` | `str \| None` | `None` |  |
 | `trace` | `bool` | `False` |  |
@@ -239,7 +242,7 @@ def deploy(self, project: ProjectConfig, commit_type: CommitType, subject: str, 
 
 #### `DeployOrchestrator.generate_workflows`
 
-`method` | [deploynator/_deploy.py:715](../../deploynator/_deploy.py#L715)
+`method` | [deploynator/_deploy.py:737](../../deploynator/_deploy.py#L737)
 
 ```python
 def generate_workflows(self, project: ProjectConfig, output_dir: str = '.github/workflows') -> list[str]
@@ -260,7 +263,7 @@ def generate_workflows(self, project: ProjectConfig, output_dir: str = '.github/
 
 #### `DeployOrchestrator.install_dependencies`
 
-`method` | [deploynator/_deploy.py:782](../../deploynator/_deploy.py#L782)
+`method` | [deploynator/_deploy.py:804](../../deploynator/_deploy.py#L804)
 
 ```python
 def install_dependencies(self, project: ProjectConfig) -> dict[str, bool]
@@ -282,7 +285,7 @@ def install_dependencies(self, project: ProjectConfig) -> dict[str, bool]
 
 #### `DeployOrchestrator.integrate_readmenator`
 
-`method` | [deploynator/_deploy.py:792](../../deploynator/_deploy.py#L792)
+`method` | [deploynator/_deploy.py:814](../../deploynator/_deploy.py#L814)
 
 ```python
 def integrate_readmenator(self, project_path: str) -> bool
@@ -308,7 +311,7 @@ def integrate_readmenator(self, project_path: str) -> bool
 
 #### `DeployOrchestrator.install_lazygit`
 
-`method` | [deploynator/_deploy.py:828](../../deploynator/_deploy.py#L828)
+`method` | [deploynator/_deploy.py:850](../../deploynator/_deploy.py#L850)
 
 ```python
 def install_lazygit(self) -> bool

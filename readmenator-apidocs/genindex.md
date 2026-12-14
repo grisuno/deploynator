@@ -107,6 +107,7 @@
 - [`DebRunner`](modules/deploynator._deb.py.md#debrunner) class in `deploynator._deb`
 - [`default_branch`](modules/deploynator._config.py.md#config-default_branch) attribute of `Config` in `deploynator._config`
 - [`DEFAULT_DOCS_COMMAND`](modules/deploynator._toml.py.md#default_docs_command) constant in `deploynator._toml`
+- [`DEFAULT_FORMAL_COMMAND`](modules/deploynator._runner.py.md#default_formal_command) constant in `deploynator._runner`
 - [`default_receipt_path`](modules/deploynator._receipt.py.md#default_receipt_path) function in `deploynator._receipt`
 - [`default_remote`](modules/deploynator._config.py.md#config-default_remote) attribute of `Config` in `deploynator._config`
 - [`DEFAULT_TEST_COMMANDS`](modules/deploynator._toml.py.md#default_test_commands) constant in `deploynator._toml`
@@ -169,6 +170,10 @@
 - [`FOOTER_END`](modules/deploynator._readme.py.md#footer_end) constant in `deploynator._readme`
 - [`footer_line`](modules/deploynator._readme.py.md#footer_line) function in `deploynator._readme`
 - [`FOOTER_START`](modules/deploynator._readme.py.md#footer_start) constant in `deploynator._readme`
+- [`formal_command`](modules/deploynator._toml.py.md#tomlconfig-formal_command) attribute of `TomlConfig` in `deploynator._toml`
+- [`formal_enabled`](modules/deploynator._toml.py.md#tomlconfig-formal_enabled) attribute of `TomlConfig` in `deploynator._toml`
+- [`formal_timeout_s`](modules/deploynator._toml.py.md#tomlconfig-formal_timeout_s) attribute of `TomlConfig` in `deploynator._toml`
+- [`FormalRunner`](modules/deploynator._runner.py.md#formalrunner) class in `deploynator._runner`
 - [`format`](modules/deploynator._models.py.md#commitmessage-format) method of `CommitMessage` in `deploynator._models`
 - [`format_for_release`](modules/deploynator._changelog.py.md#changeloggenerator-format_for_release) method of `ChangelogGenerator` in `deploynator._changelog`
 - [`from_dict`](modules/deploynator._models.py.md#platformconfig-from_dict) classmethod of `PlatformConfig` in `deploynator._models`
@@ -224,6 +229,7 @@
 - [`__init__`](modules/deploynator._deploy.py.md#deployorchestrator-__init__) constructor of `DeployOrchestrator` in `deploynator._deploy`
 - [`__init__`](modules/deploynator._app.py.md#deploynatorapp-__init__) constructor of `DeploynatorApp` in `deploynator._app`
 - [`__init__`](modules/deploynator._docs.py.md#docsrunner-__init__) constructor of `DocsRunner` in `deploynator._docs`
+- [`__init__`](modules/deploynator._runner.py.md#formalrunner-__init__) constructor of `FormalRunner` in `deploynator._runner`
 - [`__init__`](modules/deploynator._git.py.md#gitoperations-__init__) constructor of `GitOperations` in `deploynator._git`
 - [`__init__`](modules/deploynator._mcp_server.py.md#mcprequest-__init__) constructor of `MCPRequest` in `deploynator._mcp_server`
 - [`__init__`](modules/deploynator._mcp_server.py.md#mcpresource-__init__) constructor of `MCPResource` in `deploynator._mcp_server`
@@ -405,6 +411,7 @@
 - [`response`](modules/deploynator._mcp_server.py.md#mcprequest-response) method of `MCPRequest` in `deploynator._mcp_server`
 - [`run`](modules/deploynator._deb.py.md#debrunner-run) method of `DebRunner` in `deploynator._deb`
 - [`run`](modules/deploynator._docs.py.md#docsrunner-run) method of `DocsRunner` in `deploynator._docs`
+- [`run`](modules/deploynator._runner.py.md#formalrunner-run) method of `FormalRunner` in `deploynator._runner`
 - [`run`](modules/deploynator._mcp_server.py.md#mcpserver-run) method of `MCPServer` in `deploynator._mcp_server`
 - [`run`](modules/deploynator._pypi.py.md#pypirunner-run) method of `PyPIRunner` in `deploynator._pypi`
 - [`run`](modules/deploynator._runner.py.md#testrunner-run) method of `TestRunner` in `deploynator._runner`

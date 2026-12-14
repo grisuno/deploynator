@@ -11,6 +11,16 @@ pip install .
 deploynator release --type feat --project my-app
 ```
 
+## Documentation
+
+| Topic | Doc |
+| --- | --- |
+| Install, first release, library use | [docs/quickstart.md](docs/quickstart.md) |
+| Every command and release flag | [docs/commands.md](docs/commands.md) |
+| `deploynator.toml` reference | [docs/configuration.md](docs/configuration.md) |
+| Step-by-step release, semver, tag collisions | [docs/release-flow.md](docs/release-flow.md) |
+| Tests, layout, self-deployment, MCP | [docs/development.md](docs/development.md) |
+
 ## Features
 
 | Feature | Description |

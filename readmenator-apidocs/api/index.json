@@ -3,20 +3,20 @@
  "format": "jsonl",
  "meta": {
   "modules": 21,
-  "entities": 400,
+  "entities": 407,
   "languages": {
    "py": 19,
    "sh": 2
   },
   "kinds": {
-   "attribute": 137,
-   "class": 34,
+   "attribute": 140,
+   "class": 35,
    "classmethod": 12,
-   "constant": 23,
-   "constructor": 17,
+   "constant": 24,
+   "constructor": 18,
    "enum": 2,
    "function": 18,
-   "method": 130,
+   "method": 131,
    "module": 21,
    "property": 4,
    "staticmethod": 2
@@ -27,15 +27,15 @@
  },
  "coverage": {
   "overall": {
-   "documented": 30,
-   "total": 240,
-   "percent": 12.5
+   "documented": 31,
+   "total": 243,
+   "percent": 12.8
   },
   "by_kind": {
    "class": {
-    "documented": 3,
-    "total": 34,
-    "percent": 8.8
+    "documented": 4,
+    "total": 35,
+    "percent": 11.4
    },
    "classmethod": {
     "documented": 0,
@@ -44,7 +44,7 @@
    },
    "constructor": {
     "documented": 0,
-    "total": 17,
+    "total": 18,
     "percent": 0.0
    },
    "enum": {
@@ -59,7 +59,7 @@
    },
    "method": {
     "documented": 12,
-    "total": 130,
+    "total": 131,
     "percent": 9.2
    },
    "module": {
@@ -165,9 +165,9 @@
     "percent": 39.4
    },
    "deploynator/_runner.py": {
-    "documented": 0,
-    "total": 4,
-    "percent": 0.0
+    "documented": 1,
+    "total": 7,
+    "percent": 14.3
    },
    "deploynator/_semver.py": {
     "documented": 0,
@@ -275,7 +275,7 @@
   {
    "uid": "deploynator/_runner.py",
    "path": "modules/deploynator._runner.py.jsonl",
-   "entities": 4
+   "entities": 8
   },
   {
    "uid": "deploynator/_semver.py",
@@ -285,7 +285,7 @@
   {
    "uid": "deploynator/_toml.py",
    "path": "modules/deploynator._toml.py.jsonl",
-   "entities": 33
+   "entities": 36
   },
   {
    "uid": "install.sh",
@@ -295,7 +295,7 @@
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 207
+  "total": 208
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

@@ -16,6 +16,7 @@ Project types nested under the project types they derive from. External bases ar
 - [`DeployResult`](modules/deploynator._models.py.md#deployresult) class in `deploynator._models`
 - [`DocsRunner`](modules/deploynator._docs.py.md#docsrunner) class in `deploynator._docs`
 - [`EdgeRecord`](modules/deploynator._receipt.py.md#edgerecord) class in `deploynator._receipt`
+- [`FormalRunner`](modules/deploynator._runner.py.md#formalrunner) class in `deploynator._runner`
 - [`GitOperations`](modules/deploynator._git.py.md#gitoperations) class in `deploynator._git`
 - [`MCPRequest`](modules/deploynator._mcp_server.py.md#mcprequest) class in `deploynator._mcp_server`
 - [`MCPResource`](modules/deploynator._mcp_server.py.md#mcpresource) class in `deploynator._mcp_server`

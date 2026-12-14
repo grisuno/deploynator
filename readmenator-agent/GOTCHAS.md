@@ -30,12 +30,12 @@ Editing these files can break the listed number of dependents. Run their tests a
 ## Hotspots (complexity + centrality)
 
 - `deploynator/_config.py` -- complexity: 0.1, centrality: 1.0, combined: 0.6
-- `deploynator/_app.py` -- complexity: 0.7, centrality: 0.5, combined: 0.6
+- `deploynator/_app.py` -- complexity: 0.7, centrality: 0.5, combined: 0.5
 - `deploynator/_deploy.py` -- complexity: 0.5, centrality: 0.6, combined: 0.5
-- `deploynator/_receipt.py` -- complexity: 0.9, centrality: 0.2, combined: 0.5
-- `deploynator/_models.py` -- complexity: 0.6, centrality: 0.4, combined: 0.4
-- `deploynator/_toml.py` -- complexity: 0.2, centrality: 0.5, combined: 0.4
-- `deploynator/_platforms.py` -- complexity: 0.8, centrality: 0.1, combined: 0.4
-- `deploynator/_mcp_server.py` -- complexity: 0.7, centrality: 0.2, combined: 0.4
+- `deploynator/_toml.py` -- complexity: 0.2, centrality: 0.6, combined: 0.4
+- `deploynator/_receipt.py` -- complexity: 0.9, centrality: 0.2, combined: 0.4
+- `deploynator/_models.py` -- complexity: 0.5, centrality: 0.4, combined: 0.4
+- `deploynator/_platforms.py` -- complexity: 0.7, centrality: 0.1, combined: 0.4
+- `deploynator/_mcp_server.py` -- complexity: 0.6, centrality: 0.2, combined: 0.4
 - `deploynator/_git.py` -- complexity: 0.5, centrality: 0.1, combined: 0.3
 - `deploynator/_pypi.py` -- complexity: 0.2, centrality: 0.3, combined: 0.3

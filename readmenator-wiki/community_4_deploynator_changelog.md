@@ -53,7 +53,7 @@ This community groups 6 file(s) rooted at `deploynator` with dominant language p
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 7
-- Cross-boundary resolved imports (EXTRACTED): 83
+- Cross-boundary resolved imports (EXTRACTED): 88
 
 ## Connections
 
@@ -69,6 +69,7 @@ This community groups 6 file(s) rooted at `deploynator` with dominant language p
 - [taint high] `deploynator/_app.py` -> `deploynator/_config.py` via `subprocess` (1 hops)
 - [taint high] `deploynator/_app.py` -> `deploynator/_readme.py` via `subprocess` (2 hops)
 - [taint high] `deploynator/_app.py` -> `deploynator/_changelog.py` via `subprocess` (2 hops)
+- [taint high] `deploynator/_app.py` -> `deploynator/_config.py` via `subprocess` (1 hops)
 
 ## Open Questions
 
